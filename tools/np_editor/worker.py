@@ -95,6 +95,17 @@ def rule_params(text):
     for st in STYLE_NAMES:
         if st in t:
             p["style"] = st
+    if any(w in t for w in ["no text", "text mat", "text nahi", "likho mat", "no subtitle", "subtitle mat", "बिना टेक्स्ट"]):
+        p["autotext"] = False
+    if any(w in t for w in ["no sound effect", "no sfx", "sound mat", "sound nahi", "effect sound mat"]):
+        p["sfx"] = "off"
+    elif "no meme" in t or "meme mat" in t or "meme nahi" in t:
+        p["sfx"] = "light"
+    elif "meme" in t or "मीम" in t or "funny" in t or "comedy" in t:
+        p["sfx"] = "meme"
+    m = re.search(r"title\s*[:=-]\s*(.+)", text or "", re.I)
+    if m:
+        p["title"] = m.group(1).strip()[:60]
     return p
 
 
@@ -107,7 +118,8 @@ def ai_params(text):
            "duration (seconds), pace (0.5-2, >1 = faster cuts), zoom (0-3 multiplier), shake (0-3), flash (true/false), "
            "color (one of natural, vivid, warm, cool, bw, dark, retro, soft, dreamy, teal, punchy), slowmo (\"some\" or \"all\"), "
            "order (\"smart\" or \"mine\"), style (one of " + ", ".join(STYLE_NAMES) + "), texts (list of short lines to show on the video, "
-           "only if the user asks for text). Reply with JSON only.\nRequest: " + text[:600])
+           "only if the user asks for text), autotext (false if the user wants NO text/subtitles), sfx (\"off\" = no sound effects, "
+           "\"light\" = effects without meme sounds, \"meme\" = funny meme sounds), title (exact title if the user gives one). Reply with JSON only.\nRequest: " + text[:600])
     for key in keys:
         try:
             body = json.dumps({"contents": [{"parts": [{"text": ask}]}],
@@ -147,16 +159,43 @@ def edit(job):
         refarg = ["--ref", str(wd / j["ref"])] if j.get("ref") else []
         if refarg:
             download(job, j["ref"], wd / j["ref"])
-        cmd = [sys.executable, str(HERE / "refmatch.py"), *refarg, "--params", str(wd / "params.json"), "--clips", *clips, "--music", music,
+        own = []
+        if music == "own" and j.get("own"):
+            download(job, j["own"], wd / j["own"]); own = ["--own-music", str(wd / j["own"])]
+        auto, title = None, ""
+        if not refarg and params.get("autopilot", True) is not False:
+            # no reference: the AI decides best parts, title, subtitles / lines and sound effects
+            try:
+                subprocess.run([sys.executable, str(HERE / "autopilot.py"), "--clips", *clips, "--params", str(wd / "params.json"),
+                                "--out", str(wd / "x.mp4"), "--plan-out", str(wd / "plan.json")], check=True)
+                auto = json.loads((wd / "plan.json").read_text(encoding="utf-8"))
+            except Exception as e:  # noqa: BLE001
+                print("autopilot plan failed:", e)
+        cmd = None
+        if auto and auto.get("talking"):
+            r = subprocess.run([sys.executable, str(HERE / "autopilot.py"), "--clips", *clips, "--params", str(wd / "params.json"),
+                                "--plan", str(wd / "plan.json"), "--out", str(wd / "result.mp4"), "--preview", str(wd / "preview.mp4"),
+                                "--report", str(wd / "report.json"), *own])
+            if r.returncode != 0:
+                print("autopilot render failed, using the normal editor"); auto = None
+        if not (auto and auto.get("talking")):
+            if auto and params.get("autotext", True) is not False:
+                title = params.get("title") or auto.get("title") or ""
+                if not j.get("texts") and auto.get("texts"):
+                    j["texts"] = [str(x)[:80] for x in auto["texts"]][:12]
+            cmd = [sys.executable, str(HERE / "refmatch.py"), *refarg, "--params", str(wd / "params.json"), "--clips", *clips, "--music", music,
                "--out", str(wd / "result.mp4"), "--preview", str(wd / "preview.mp4"), "--seed", str(j.get("seed", 1)),
                "--shorter", str(j.get("shorter", 1.0)), "--report", str(wd / "report.json")]
-        texts = [t for t in (j.get("texts") or []) if str(t).strip()]
-        if texts:
-            (wd / "texts.json").write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
-            cmd += ["--texts", str(wd / "texts.json")]
-        if music == "own" and j.get("own"):
-            download(job, j["own"], wd / j["own"]); cmd += ["--own-music", str(wd / j["own"])]
-        subprocess.run(cmd, check=True)
+        if cmd:
+            texts = [t for t in (j.get("texts") or []) if str(t).strip()]
+            if texts:
+                (wd / "texts.json").write_text(json.dumps(texts, ensure_ascii=False), encoding="utf-8")
+                cmd += ["--texts", str(wd / "texts.json")]
+            subprocess.run(cmd + own, check=True)
+            if title:
+                (wd / "result.mp4").rename(wd / "result_nt.mp4")
+                subprocess.run([sys.executable, str(HERE / "autopilot.py"), "--clips", "x", "--title-on", str(wd / "result_nt.mp4"),
+                                "--title-text", title, "--out", str(wd / "result.mp4"), "--preview", str(wd / "preview.mp4")], check=True)
         out = wd / "result.mp4"
         res(job, "start")                                       # clears any half upload
         with open(out, "rb") as f:
@@ -174,7 +213,9 @@ def edit(job):
         cap = (f"✅ <b>Your video is ready!</b>\n"
                f"⏱ {rep.get('duration', '?')}s · {rep.get('width', '')}x{rep.get('height', '')} HD · {mb:.1f} MB · {rep.get('shots', '?')} cuts\n"
                f"🎨 Style: {rep.get('style', 'reference')}"
-               + (f" · ✍️ {rep['text_lines']} text lines" if rep.get("text_lines") else "") +
+               + (f" · ✍️ {rep['text_lines']} text lines" if rep.get("text_lines") else "")
+               + (f"\n📝 Title: {rep['title']}" if rep.get("title") else (f"\n📝 Title: {title}" if title else ""))
+               + (f"\n🔊 Sounds: {', '.join(rep['sounds'])}" if rep.get("sounds") else "") +
                "\n👇 Tap <b>Download HD</b> (link valid 3 days)")
         if music in ("ref", "own"):
             cap += "\n\n⚠️ <i>Check the music copyright before posting on any platform.</i>"
