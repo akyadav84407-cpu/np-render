@@ -55,7 +55,7 @@ def build(data):
         if not items:
             continue
         blocks.append(f'<div class="blk sec keep">{esc(lst.get("title", ""))}</div>')
-        blocks += [f'<div class="blk li2">• {esc(x)}</div>' for x in items]
+        blocks += [f'<div class="blk li2"><span class="k">{i + 1}.</span> {esc(x)}</div>' for i, x in enumerate(items)]
     title = esc(data.get("kind_label", "CURRENT AFFAIRS"))
     date = esc(data.get("date_label", ""))
     src = "\n".join(blocks)
@@ -97,7 +97,8 @@ li::before {{ content: ''; position: absolute; left: 2px; top: 9px; width: 6px; 
 .g li::before {{ background: none; border: 1.5px solid #111; width: 5px; height: 5px; }}
 .sec {{ font: 700 calc(19px * var(--s)) 'Poppins'; color: {NAVY}; border-bottom: 2.5px solid {NAVY}; padding-bottom: 3px; margin: 4px 0 7px; }}
 .ol, .li2 {{ font-size: calc(15.2px * var(--s)); line-height: 1.36; margin-bottom: 5px; }}
-.ol .k {{ font-weight: 700; color: {NAVY}; }}
+.ol .k, .li2 .k {{ font-weight: 700; color: {NAVY}; }}
+.li2 b, .ol b {{ color: {NAVY}; }}
 </style></head><body>
 <div id="src">{src}</div>
 <div id="pages"></div>

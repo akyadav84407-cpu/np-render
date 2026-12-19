@@ -49,6 +49,10 @@ economic terms, designations stay in ENGLISH (Roman script): write 'Ministry of 
 the words should be English. Never write the same thing twice in two languages. Mark the key fact of each point with **double stars**.
 No 'exam angle', no exam names, no filler, no repetition."""
 
+LISTRULE = """LIST RULES (Overview lists): only entries that can really be asked in an exam (no filler, no repeats, skip weak items); one line each;
+same Hinglish style as above (Hindi connecting words in Devanagari, names/places/terms in English); put the key word of every entry
+(winner, rank, name, scheme, date) in **double stars** so it stands out; sports: event – place – **winner/medal**; important days: **date** – day – theme."""
+
 LIST_KEYS = ["Sports Results", "Indices & Rankings", "Appointments & Resignations", "Awards & Honours", "Summits, Conferences & Events",
              "Books & Authors", "Schemes, Missions & Launches", "Agreements & MoUs", "Defence Exercises", "Important Days", "Obituaries"]
 SCHEMA = """Return ONLY JSON:
@@ -195,12 +199,13 @@ def weekly(date):
     d = llm.ask_json(
         f"Make the Naukari Pakki WEEKLY CURRENT AFFAIRS sheet for {start:%d %b}–{date:%d %b %Y} from these daily sheets. Select the most "
         "important items of the week — this is a REVISION sheet: 25-30 detailed topics (more if the week really had more important "
-        "news), each with exactly 3-4 dense current-affairs points AND exactly 2 Static GK lines (5-6 lines per topic, never more), plus "
+        "news). Shorten each daily topic to its essentials: exactly 3 dense current-affairs points (who/what/where/when + the key "
+        "number) AND exactly 2 Static GK lines that give the background, i.e. 5 lines per topic, never more; plus "
         "every remaining useful fact as one-liners (12-20). Merge follow-ups of the same story into "
         "one topic with the latest status. Use only facts present below. Also return 'lists' = the week's OVERVIEW lists: clean, "
         "de-duplicated one-line entries for each category below that has items (sports events with place, winners and medal tally; "
         "indices/rankings with India's rank; appointments; awards; summits; books; schemes; MoUs; defence exercises; important days).\n"
-        f"{STYLE}\n{SCHEMA}\nAlso include \"lists\":[{{\"title\":\"category\",\"items\":[\"...\"]}}].\n\n"
+        f"{STYLE}\n{LISTRULE}\n{SCHEMA}\nAlso include \"lists\":[{{\"title\":\"category\",\"items\":[\"...\"]}}].\n\n"
         "LIST ITEMS COLLECTED FROM THE DAILIES:\n" + json.dumps(lists, ensure_ascii=False) + "\n\nDAILY SHEETS:\n" + _digest(rows))
     d = _norm(d)
     if not d.get("lists"):
@@ -244,8 +249,8 @@ def monthly(date):
         lp = _norm(llm.ask_json(
             f"Clean these {start:%B %Y} OVERVIEW lists for a monthly current-affairs PDF: merge duplicates, keep one clear line per entry "
             "(sports: event – place – winners / India's medal tally; rankings: index – publisher – India's rank; appointments: person – post; "
-            "etc.), drop trivial items, keep the same categories. Use only these facts. Same Hinglish style. "
-            'Return ONLY JSON {"lists":[{"title":"category","items":["..."]}]}\n' + json.dumps(lists, ensure_ascii=False)))
+            "etc.), drop trivial items, keep the same categories. Use only these facts. Same Hinglish style. " +
+            LISTRULE + "\n" + STYLE + '\nReturn ONLY JSON {"lists":[{"title":"category","items":["..."]}]}\n' + json.dumps(lists, ensure_ascii=False)))
         out_lists = lp.get("lists") or []
     except Exception as e:  # noqa: BLE001
         log("monthly lists clean-up failed:", e)
@@ -298,7 +303,7 @@ def to_html(kind, date, d):
         o.append("<h2>One Liners</h2><ul>" + "".join(f"<li>{b(x)}</li>" for x in d["one_liners"]) + "</ul>")
     for lst in d.get("lists", []):
         if lst.get("items"):
-            o.append(f"<h2>{html.escape(lst.get('title', ''))}</h2><ul>" + "".join(f"<li>{b(x)}</li>" for x in lst["items"]) + "</ul>")
+            o.append(f"<h2>{html.escape(lst.get('title', ''))}</h2><ol>" + "".join(f"<li>{b(x)}</li>" for x in lst["items"]) + "</ol>")
     if d.get("seo_keywords"):
         o.append("<p><em>Related: " + html.escape(", ".join(d["seo_keywords"][:8])) + "</em></p>")
     return "\n".join(o)
