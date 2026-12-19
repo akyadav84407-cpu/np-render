@@ -1,0 +1,58 @@
+name: Current Affairs (daily PDF + website)
+on:
+  schedule:
+    - cron: "11 23 * * *"    # 04:41 IST: daily sheet online by ~05:00 (+ weekly on Sunday)
+    - cron: "41 23 * * *"    # backup tries (a made sheet is never made twice)
+    - cron: "31 0 * * *"
+    - cron: "51 1 * * *"
+    - cron: "41 15 28-31 * *" # monthly PDF on the last day of the month
+  workflow_dispatch:
+    inputs:
+      kind: {description: "auto / daily / weekly / monthly / publish", default: "auto"}
+      date: {description: "YYYY-MM-DD (empty = today)", default: ""}
+      file: {description: "for publish: ca/data/daily/2026-12-08.json", default: ""}
+permissions:
+  contents: write
+concurrency: {group: current-affairs, cancel-in-progress: false}
+jobs:
+  ca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      VF_BOT_TOKEN: ${{ secrets.VF_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keys from the website server
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, urllib.request
+          sig = hashlib.sha256(("vfbot|" + os.environ["VF_BOT_TOKEN"]).encode()).hexdigest()
+          j = json.load(urllib.request.urlopen(urllib.request.Request("https://naukaripakki.in/vfbot/keys.php", headers={"X-VF-Sig": sig}), timeout=30))
+          g = j.get("gemini") or []
+          vals = {"GEMINI_API_KEY": g[0] if g else "", "GEMINI_API_KEY_2": g[1] if len(g) > 1 else "", "GROQ_API_KEY": j.get("groq", ""), "VF_ADMIN_ID": j.get("admin", "")}
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              for k, v in vals.items():
+                  if v:
+                      if k != "VF_ADMIN_ID":
+                          print(f"::add-mask::{v}")       # never shown in the public log
+                      f.write(f"{k}={v}\n")
+          print("keys:", ", ".join(k for k, v in vals.items() if v))
+          PY
+          echo "keys loaded"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-core fonts-noto-color-emoji >/dev/null
+          pip install -q -r requirements.txt playwright && python -m playwright install --with-deps chromium >/dev/null
+      - name: Make and publish
+        run: |
+          K="${{ github.event.inputs.kind }}"; [ -z "$K" ] && K=auto
+          if [ "$K" = publish ]; then python ca/make.py publish --file "${{ github.event.inputs.file }}" > /tmp/ca.log 2>&1;
+          else python ca/make.py $K ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }} > /tmp/ca.log 2>&1; fi; R=$?
+          grep -E "published|ok|error|Error|Traceback" /tmp/ca.log | grep -v "https://" | tail -15; exit $R
+      - name: Save sheets
+        if: always()
+        run: |
+          git config user.name "video-factory-bot"; git config user.email "bot@users.noreply.github.com"
+          git add ca/data
+          git diff --cached --quiet || (git commit -qm "current affairs $(date -u +%F)" && git pull --rebase -q && git push -q)

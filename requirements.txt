@@ -1,2 +1,5 @@
-flask>=3.0
-gunicorn>=22
+requests>=2.31
+PyYAML>=6.0
+edge-tts>=7.0
+numpy>=1.26
+pillow>=10.4
