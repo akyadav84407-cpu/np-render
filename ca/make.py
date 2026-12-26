@@ -399,7 +399,7 @@ def publish(kind, date, d):
         files["png_en"] = (f"{slug}-english.png", open(out / "en" / f"{date.isoformat()}.png", "rb"), "image/png")
     try:
         r = http("POST", "https://naukaripakki.in/quizbot/ca_upload.php", headers={"X-VF-Sig": notify._sig()},
-                 data={"meta": json.dumps(meta, ensure_ascii=False)}, files=files, timeout=240, retries=1)
+                 data={"meta": json.dumps(meta, ensure_ascii=False)}, files=files, timeout=480, retries=1)
     finally:
         for f in files.values():
             f[1].close()

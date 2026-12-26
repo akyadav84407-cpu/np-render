@@ -49,7 +49,7 @@ jobs:
           K="${{ github.event.inputs.kind }}"; [ -z "$K" ] && K=auto
           if [ "$K" = publish ]; then python ca/make.py publish --file "${{ github.event.inputs.file }}" > /tmp/ca.log 2>&1;
           else python ca/make.py $K ${{ github.event.inputs.date && format('--date {0}', github.event.inputs.date) || '' }} > /tmp/ca.log 2>&1; fi; R=$?
-          grep -E "published|ok|error|Error|Traceback" /tmp/ca.log | grep -v "https://" | tail -15; exit $R
+          grep -E "published|ok|error|Error|Traceback|failed" /tmp/ca.log | grep -v "https://" | tail -15; tail -6 /tmp/ca.log | cut -c1-300; exit $R
       - name: Save sheets
         if: always()
         run: |
