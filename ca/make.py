@@ -56,7 +56,7 @@ same Hinglish style as above (Hindi connecting words in Devanagari, names/places
 LIST_KEYS = ["Sports Results", "Indices & Rankings", "Appointments & Resignations", "Awards & Honours", "Summits, Conferences & Events",
              "Books & Authors", "Schemes, Missions & Launches", "Agreements & MoUs", "Defence Exercises", "Important Days", "Obituaries"]
 SCHEMA = """Return ONLY JSON:
-{"topics":[{"title":"short English+Hindi heading (max 70 chars)","icon":"1 fitting emoji","points":["..."],"static_gk":["**Name:** explanation that says how it connects to this news"]}],
+{"topics":[{"title":"short English+Hindi heading (max 70 chars)","icon":"1 fitting emoji","image":"exact English name of the main place / monument / object / mission / spacecraft / animal / plant / event in this news, as titled on Wikipedia (e.g. Chilika Lake, INS Vikrant, Chandrayaan-3); NEVER a person; empty string if nothing visual fits","points":["..."],"static_gk":["**Name:** explanation that says how it connects to this news"]}],
  "one_liners":["one complete fact per line"],
  "list_items":{"Sports Results":["event – place – winner/medals, one line each"],"Indices & Rankings":["index – by whom – India's rank / top"],
    "Appointments & Resignations":["who – post"],"Awards & Honours":["award – to whom – for what"],"Summits, Conferences & Events":["name – place – dates"],

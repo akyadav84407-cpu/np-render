@@ -8,6 +8,7 @@ Blocks are packed into the two columns page by page in the browser, so any lengt
 usage: python ca/render.py ca/data/daily/2026-12-08.json out/
 """
 import base64
+import sys as _s; _s.path.insert(0, str(__import__("pathlib").Path(__file__).parent))
 import html
 import json
 import sys
@@ -31,6 +32,9 @@ def topic_blocks(i, t):
     """A topic is split into small blocks (heading + first point together, then one block per line), so a topic can
     continue in the next column / page and no column is left with an empty gap at the bottom."""
     icon = f'<div class="ic">{t.get("icon", "")}</div>' if t.get("icon") else ""
+    if t.get("img"):          # small picture beside the text; the emoji stays as fallback if the picture must go to save a page
+        icon = (f'<figure class="ti"><img src="data:image/jpeg;base64,{t["img"]["b64"]}" alt="{esc(t.get("image", ""))}">'
+                f'<figcaption>{esc(t["img"]["credit"])}</figcaption></figure>' + icon.replace('class="ic"', 'class="ic alt"'))
     pts, gk = list(t.get("points", [])), list(t.get("static_gk", []))
     out = []
     first = f'<ul class="p"><li>{esc(pts.pop(0))}</li></ul>' if pts else ""
@@ -89,6 +93,10 @@ footer b {{ color: {NAVY}; font-weight: 700; letter-spacing: .5px; }}
 :root {{ --s: 1; }}
 h2 {{ font: 700 calc(18.5px * var(--s)) 'Poppins'; color: {NAVY}; line-height: 1.22; border-bottom: 1.5px solid {NAVY}; padding-bottom: 3px; margin-bottom: 6px; display: flex; gap: 8px; }}
 h2 .n {{ flex: none; min-width: 26px; height: 26px; padding: 0 4px; border-radius: 13px; background: {NAVY}; color: #fff; font-size: 14px; display: grid; place-items: center; margin-top: 1px; }}
+.ti {{ float: right; width: var(--iw); margin: 2px 0 4px 10px; }} .ti img {{ width: 100%; max-height: calc(var(--iw) * .8); object-fit: cover; border-radius: 6px; border: 1px solid #d5dbe6; display: block; }}
+.ti figcaption {{ font: 400 9px 'Hind'; color: #777; line-height: 1.15; margin-top: 1px; overflow: hidden; max-height: 21px; }}
+.ic.alt {{ display: none; }} .noimg .ti {{ display: none; }} .noimg .ic.alt {{ display: block; }}
+:root {{ --iw: 150px; }}
 .ic {{ float: right; width: 54px; height: 54px; margin: 2px 0 4px 8px; font-size: 36px; line-height: 54px; text-align: center; border: 1px solid #d5dbe6; border-radius: 8px; font-family: 'Noto Color Emoji'; }}
 ul {{ list-style: none; }}
 li {{ position: relative; padding-left: 15px; font-size: calc(15.4px * var(--s)); line-height: 1.36; margin-bottom: 2.5px; }}
@@ -137,7 +145,17 @@ async function layout() {{
     const last = pages.lastElementChild, used = [...last.querySelectorAll('.col')].reduce((a, c) => a + [...c.children].reduce((h, e) => h + e.offsetHeight, 0), 0);
     return {{ n: pages.children.length, fill: used / (2 * {colh}) }};
   }}
-  let r = run(1);
+  // pictures must never add a page: measure without them first, then shrink / drop pictures until the count is the same
+  const figs = blocks.filter(b => b.querySelector('.ti'));
+  await Promise.all([...document.images].map(i => i.decode ? i.decode().catch(() => 0) : 0));
+  const show = (k, w) => {{ document.documentElement.style.setProperty('--iw', w + 'px'); figs.forEach((b, j) => b.classList.toggle('noimg', j >= k)); }};
+  let r;
+  if (figs.length) {{
+    show(0, 150); const n0 = run(1).n; let ok = false;
+    for (const w of [150, 125, 100]) {{ show(figs.length, w); r = run(1); if (r.n <= n0) {{ ok = true; break; }} }}
+    for (let k = figs.length - 1; !ok && k >= 0; k--) {{ show(k, 100); r = run(1); if (r.n <= n0) ok = true; }}
+    window.__imgs = ok ? figs.filter(b => !b.classList.contains('noimg')).length : 0;
+  }} else r = run(1);
   if (r.n > 1 && r.fill < 0.45) {{                     // last page almost empty: slightly smaller text to save a page
     let ok = false;
     for (const sc of [0.96, 0.92, 0.89]) {{ const t = run(sc); if (t.n < r.n) {{ ok = true; break; }} }}
@@ -156,6 +174,12 @@ def main():
     src, out = Path(sys.argv[1]), Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
     data = json.loads(src.read_text(encoding="utf-8"))
+    try:
+        from images import attach
+        kind = "monthly" if "MONTHLY" in data.get("kind_label", "") else "weekly" if "WEEKLY" in data.get("kind_label", "") else "daily"
+        attach(data, kind)
+    except Exception as e:
+        print("images off:", e)
     page = out / (src.stem + ".html")
     page.write_text(build(data), encoding="utf-8")
     from playwright.sync_api import sync_playwright
@@ -166,7 +190,7 @@ def main():
         pg.wait_for_function("window.__pages > 0", timeout=60000)
         pg.wait_for_timeout(600)
         n = pg.evaluate("window.__pages")
-        print("pages:", n)
+        print("pages:", n, "pictures:", pg.evaluate("window.__imgs || 0"))
         if n > 2:                                    # long monthly / weekly sheets: lighter picture for phones
             pg.close()
             pg = b.new_page(viewport={"width": PW, "height": PH}, device_scale_factor=1.3)
