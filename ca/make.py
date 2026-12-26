@@ -291,10 +291,68 @@ def seo(kind, date, d):
     return title, slug, excerpt
 
 
+EN_RULE = ("Translate every string in this JSON into clear, simple, exam-oriented ENGLISH for Indian government-job aspirants - no Hindi "
+           "or Devanagari words at all. Keep every name, number and date exactly; keep the **double stars** around the same key facts; "
+           "keep emojis; keep every array with exactly the same number of items in the same order. Return ONLY the same JSON shape.")
+DEVA = re.compile("[\u0900-\u097F]")
+
+
+def _tr_list(rows):
+    """Translates a list of strings in chunks; returns a list of the same length."""
+    out = []
+    for i in range(0, len(rows), 40):
+        part = rows[i:i + 40]
+        if not any(DEVA.search(x) for x in part):
+            out += part
+            continue
+        r = llm.ask_json(EN_RULE + '\nShape: {"items":[...]}\n' + json.dumps({"items": part}, ensure_ascii=False))
+        r = r.get("items") if isinstance(r, dict) else r
+        if not isinstance(r, list) or len(r) != len(part):
+            raise RuntimeError("english list mismatch")
+        out += [str(x) for x in r]
+    return out
+
+
+def to_english(d):
+    """Full-English copy of a sheet (same structure, pictures and lists), for readers who want English only."""
+    e = json.loads(json.dumps(d, ensure_ascii=False))
+    tops = e.get("topics", [])
+    for i in range(0, len(tops), 4):
+        part = [{"title": t.get("title", ""), "points": t.get("points", []), "static_gk": t.get("static_gk", [])} for t in tops[i:i + 4]]
+        r = llm.ask_json(EN_RULE + '\nShape: {"topics":[{"title":"","points":[],"static_gk":[]}]}\n' + json.dumps({"topics": part}, ensure_ascii=False))
+        r = r.get("topics") if isinstance(r, dict) else r
+        if not isinstance(r, list) or len(r) != len(part):
+            raise RuntimeError("english topics mismatch")
+        for j, x in enumerate(r):
+            t = tops[i + j]
+            if isinstance(x.get("title"), str) and x["title"].strip():
+                t["title"] = x["title"].strip()
+            for k in ("points", "static_gk"):
+                v = x.get(k)
+                if isinstance(v, list) and len(v) == len(t.get(k) or []):
+                    t[k] = [str(y) for y in v]
+                elif t.get(k):
+                    raise RuntimeError(f"english {k} mismatch")
+    if e.get("one_liners"):
+        e["one_liners"] = _tr_list(e["one_liners"])
+    for lst in e.get("lists", []):
+        if lst.get("items"):
+            lst["items"] = _tr_list(lst["items"])
+    text = json.dumps([e.get("topics"), e.get("one_liners"), e.get("lists")], ensure_ascii=False)
+    if len(DEVA.findall(text)) > len(text) * 0.03:
+        raise RuntimeError("english copy still has Hindi")
+    e["lang"] = "en"
+    return e
+
+
 def to_html(kind, date, d):
     b = lambda t: re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", html.escape(t))  # noqa: E731
-    o = [f"<p>{html.escape(kind.capitalize())} Current Affairs – {html.escape(label_for(kind, date))}. नीचे सभी important topics, "
-         "उनसे जुड़ा Static GK और one-liners दिए हैं; पूरा sheet <strong>Read</strong> या <strong>PDF Download</strong> से खोलें।</p>"]
+    if d.get("lang") == "en":
+        o = [f"<p>{html.escape(kind.capitalize())} Current Affairs – {html.escape(label_for(kind, date))} in English: all important topics, "
+             "their Static GK links and one-liners. Open the full sheet with <strong>Read in English</strong> or the <strong>English PDF</strong>.</p>"]
+    else:
+        o = [f"<p>{html.escape(kind.capitalize())} Current Affairs – {html.escape(label_for(kind, date))}. नीचे सभी important topics, "
+             "उनसे जुड़ा Static GK और one-liners दिए हैं; पूरा sheet <strong>Read</strong> या <strong>PDF Download</strong> से खोलें।</p>"]
     for i, t in enumerate(d["topics"], 1):
         o.append(f"<h2>{i}. {b(t['title'])}</h2><ul>" + "".join(f"<li>{b(p)}</li>" for p in t["points"]) + "</ul>")
         if t.get("static_gk"):
@@ -319,10 +377,32 @@ def publish(kind, date, d):
     subprocess.run([sys.executable, str(ROOT / "ca" / "render.py"), str(path), str(out)], check=True)
     title, slug, excerpt = seo(kind, date, d)
     meta = {"type": kind, "date": date.isoformat(), "title": title, "slug": slug, "excerpt": excerpt, "html": to_html(kind, date, d)}
-    with open(out / f"{date.isoformat()}.pdf", "rb") as pdf, open(out / f"{date.isoformat()}.png", "rb") as png:
+    # full-English copy (optional: if it fails, the Hinglish sheet is still published)
+    en_ok = False
+    try:
+        epath = DATA / kind / "en" / f"{date.isoformat()}.json"
+        if epath.exists():
+            e = json.loads(epath.read_text(encoding="utf-8"))
+        else:
+            e = to_english(d)
+            epath.parent.mkdir(parents=True, exist_ok=True)
+            epath.write_text(json.dumps(e, ensure_ascii=False, indent=1), encoding="utf-8")
+        subprocess.run([sys.executable, str(ROOT / "ca" / "render.py"), str(epath), str(out / "en")], check=True)
+        meta["html_en"] = to_html(kind, date, e)
+        en_ok = True
+    except Exception as ex:  # noqa: BLE001
+        log("english copy failed:", str(ex)[:300])
+    files = {"pdf": (f"{slug}.pdf", open(out / f"{date.isoformat()}.pdf", "rb"), "application/pdf"),
+             "png": (f"{slug}.png", open(out / f"{date.isoformat()}.png", "rb"), "image/png")}
+    if en_ok:
+        files["pdf_en"] = (f"{slug}-english.pdf", open(out / "en" / f"{date.isoformat()}.pdf", "rb"), "application/pdf")
+        files["png_en"] = (f"{slug}-english.png", open(out / "en" / f"{date.isoformat()}.png", "rb"), "image/png")
+    try:
         r = http("POST", "https://naukaripakki.in/quizbot/ca_upload.php", headers={"X-VF-Sig": notify._sig()},
-                 data={"meta": json.dumps(meta, ensure_ascii=False)},
-                 files={"pdf": (f"{slug}.pdf", pdf, "application/pdf"), "png": (f"{slug}.png", png, "image/png")}, timeout=180, retries=1)
+                 data={"meta": json.dumps(meta, ensure_ascii=False)}, files=files, timeout=240, retries=1)
+    finally:
+        for f in files.values():
+            f[1].close()
     res = r.json()
     log("published:", res)
     if not res.get("ok"):
