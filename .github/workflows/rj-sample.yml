@@ -1,0 +1,39 @@
+name: RJ voice sample
+on:
+  push:
+    branches: [rj-voice-sample]
+    paths: [samples/rj_sample.py, .github/workflows/rj-sample.yml]
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      VF_BOT_TOKEN: ${{ secrets.VF_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Keys from the website server
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, urllib.request
+          sig = hashlib.sha256(("vfbot|" + os.environ["VF_BOT_TOKEN"]).encode()).hexdigest()
+          j = json.load(urllib.request.urlopen(urllib.request.Request("https://naukaripakki.in/vfbot/keys.php", headers={"X-VF-Sig": sig}), timeout=30))
+          g = j.get("gemini") or []
+          vals = {"GEMINI_API_KEY": g[0] if g else "", "GEMINI_API_KEY_2": g[1] if len(g) > 1 else "", "GROQ_API_KEY": j.get("groq", ""), "VF_ADMIN_ID": j.get("admin", "")}
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              for k, v in vals.items():
+                  if v:
+                      if k != "VF_ADMIN_ID":
+                          print(f"::add-mask::{v}")       # never shown in the public log
+                      f.write(f"{k}={v}\n")
+          print("keys:", ", ".join(k for k, v in vals.items() if v))
+          PY
+          echo "keys loaded"
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.txt && python samples/rj_sample.py
+      - name: Save sample
+        run: |
+          git config user.name "video-factory-bot"; git config user.email "bot@users.noreply.github.com"
+          git add samples/rj_sample.mp3 && git commit -qm "RJ voice sample" && git push -q
