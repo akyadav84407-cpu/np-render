@@ -1,0 +1,4247 @@
+[
+{
+"n": 1,
+"sec": "Physics",
+"fig": "q1",
+"q_en": "Consider a water tank shown in the figure. It has one wall at x = L and can be taken to be very wide in the z direction. When filled with a liquid of surface tension S and density ρ, the liquid surface makes angle θ₀ (θ₀ << 1) with the x-axis at x = L. If y(x) is the height of the surface then the equation for y(x) is: (take θ(x) = sin θ(x) = tan θ(x) = dy/dx, g is the acceleration due to gravity)",
+"q_hi": "चित्र में दिखाए गए पानी के टैंक पर विचार कीजिए। इसकी एक दीवार x = L पर है और z दिशा में इसे बहुत चौड़ा माना जा सकता है। पृष्ठ तनाव S तथा घनत्व ρ वाले द्रव से भरने पर द्रव का पृष्ठ x = L पर x-अक्ष से कोण θ₀ (θ₀ << 1) बनाता है। यदि y(x) पृष्ठ की ऊँचाई है, तो y(x) का समीकरण है: (θ(x) = sin θ(x) = tan θ(x) = dy/dx लें, g गुरुत्वीय त्वरण है)",
+"o": [
+"d²y/dx² = (ρg/S) x",
+"d²y/dx² = (ρg/S) y",
+"d²y/dx² = √(ρg/S)",
+"dy/dx = √(ρg/S) x"
+],
+"oh": [
+"d²y/dx² = (ρg/S) x",
+"d²y/dx² = (ρg/S) y",
+"d²y/dx² = √(ρg/S)",
+"dy/dx = √(ρg/S) x"
+],
+"e_en": "For a thin strip of surface of width dx (unit length in z), the vertical component of surface tension changes by S·d(sinθ) = S·(d²y/dx²)dx. This must balance the hydrostatic pressure difference ρg·y acting over dx. So S·y'' = ρg·y ⇒ d²y/dx² = (ρg/S)y. Options with x or a constant have wrong dimensions/physics.",
+"e_hi": "पृष्ठ की dx चौड़ी पट्टी पर पृष्ठ तनाव के ऊर्ध्व घटक में परिवर्तन S·(d²y/dx²)dx होता है, जो द्रवस्थैतिक दाब ρg·y को संतुलित करता है। अतः S·y'' = ρgy ⇒ d²y/dx² = (ρg/S)y।",
+"ans": [
+2
+]
+},
+{
+"n": 2,
+"sec": "Physics",
+"q_en": "A microscope has an objective of focal length 2 cm, eyepiece of focal length 4 cm and the tube length of 40 cm. If the distance of distinct vision of eye is 25 cm, the magnification in the microscope is",
+"q_hi": "एक सूक्ष्मदर्शी के अभिदृश्यक की फोकस दूरी 2 cm, नेत्रिका की फोकस दूरी 4 cm तथा नली की लंबाई 40 cm है। यदि स्पष्ट दृष्टि की न्यूनतम दूरी 25 cm है, तो सूक्ष्मदर्शी का आवर्धन है",
+"o": [
+"100",
+"125",
+"150",
+"250"
+],
+"e_en": "Compound microscope (normal adjustment): m = (L/f₀)(D/fₑ) = (40/2)(25/4) = 20 × 6.25 = 125.",
+"e_hi": "संयुक्त सूक्ष्मदर्शी: m = (L/f₀)(D/fₑ) = (40/2)(25/4) = 20 × 6.25 = 125।",
+"oh": [
+"100",
+"125",
+"150",
+"250"
+],
+"ans": [
+2
+]
+},
+{
+"n": 3,
+"sec": "Physics",
+"q_en": "An electron (mass 9×10⁻³¹ kg and charge 1.6×10⁻¹⁹ C) moving with speed c/100 (c = speed of light) is injected into a magnetic field B of magnitude 9×10⁻⁴ T perpendicular to its direction of motion. We wish to apply a uniform electric field E together with the magnetic field so that the electron does not deflect from its path. Then (speed of light c = 3×10⁸ m s⁻¹)",
+"q_hi": "एक इलेक्ट्रॉन (द्रव्यमान 9×10⁻³¹ kg, आवेश 1.6×10⁻¹⁹ C) चाल c/100 से गति करते हुए, अपनी गति की दिशा के लंबवत 9×10⁻⁴ T परिमाण वाले चुंबकीय क्षेत्र B में प्रवेश करता है। हम चुंबकीय क्षेत्र के साथ एक समान विद्युत क्षेत्र E लगाना चाहते हैं ताकि इलेक्ट्रॉन अपने पथ से विचलित न हो। तब (c = 3×10⁸ m s⁻¹)",
+"o": [
+"E is perpendicular to B and its magnitude is 27×10⁴ V m⁻¹",
+"E is perpendicular to B and its magnitude is 27×10² V m⁻¹",
+"E is parallel to B and its magnitude is 27×10² V m⁻¹",
+"E is parallel to B and its magnitude is 27×10⁴ V m⁻¹"
+],
+"oh": [
+"E, B के लंबवत है और इसका परिमाण 27×10⁴ V m⁻¹ है",
+"E, B के लंबवत है और इसका परिमाण 27×10² V m⁻¹ है",
+"E, B के समांतर है और इसका परिमाण 27×10² V m⁻¹ है",
+"E, B के समांतर है और इसका परिमाण 27×10⁴ V m⁻¹ है"
+],
+"e_en": "No deflection ⇒ qE = qvB with E ⊥ B (and ⊥ v). v = 3×10⁶ m/s, so E = vB = 3×10⁶ × 9×10⁻⁴ = 2.7×10³ = 27×10² V/m. A field parallel to B cannot cancel the magnetic force (which is ⊥ B).",
+"e_hi": "विचलन न हो ⇒ qE = qvB, E ⊥ B। v = 3×10⁶ m/s, E = vB = 3×10⁶ × 9×10⁻⁴ = 27×10² V/m। B के समांतर E चुंबकीय बल (जो B के लंबवत है) को निरस्त नहीं कर सकता।",
+"ans": [
+2
+]
+},
+{
+"n": 4,
+"sec": "Physics",
+"q_en": "There are two inclined surfaces of equal length (L) and same angle of inclination 45° with the horizontal. One of them is rough and the other is perfectly smooth. A given body takes 2 times as much time to slide down on rough surface than on the smooth surface. The coefficient of kinetic friction (μk) between the object and the rough surface is close to",
+"q_hi": "समान लंबाई (L) तथा क्षैतिज से समान झुकाव कोण 45° वाले दो आनत तल हैं। इनमें से एक खुरदरा तथा दूसरा पूर्णतः चिकना है। एक दी गई वस्तु खुरदरे तल पर फिसलने में चिकने तल की तुलना में 2 गुना समय लेती है। वस्तु तथा खुरदरे तल के बीच गतिज घर्षण गुणांक (μk) लगभग है",
+"o": [
+"0.25",
+"0.40",
+"0.5",
+"0.75"
+],
+"e_en": "L = ½at² ⇒ a ∝ 1/t². t_rough = 2t_smooth ⇒ a_rough = a_smooth/4. g(sin45° − μcos45°) = (g sin45°)/4 ⇒ 1 − μ = 1/4 ⇒ μ = 0.75.",
+"e_hi": "L = ½at² ⇒ a ∝ 1/t²। समय दोगुना ⇒ त्वरण 1/4। g(sin45° − μcos45°) = g sin45°/4 ⇒ 1 − μ = 1/4 ⇒ μ = 0.75।",
+"oh": [
+"0.25",
+"0.40",
+"0.5",
+"0.75"
+],
+"ans": [
+4
+]
+},
+{
+"n": 5,
+"sec": "Physics",
+"q_en": "The kinetic energies of two similar cars A and B are 100 J and 225 J respectively. On applying brakes, car A stops after 1000 m and car B stops after 1500 m. If F_A and F_B are the forces applied by the brakes on cars A and B, respectively, then the ratio F_A/F_B is",
+"q_hi": "दो समान कारों A तथा B की गतिज ऊर्जाएँ क्रमशः 100 J तथा 225 J हैं। ब्रेक लगाने पर कार A, 1000 m के बाद तथा कार B, 1500 m के बाद रुकती है। यदि F_A तथा F_B क्रमशः कारों A तथा B पर ब्रेक द्वारा लगाए गए बल हैं, तो अनुपात F_A/F_B है",
+"o": [
+"3/2",
+"2/3",
+"1/3",
+"1/2"
+],
+"e_en": "Work–energy theorem: F·d = KE ⇒ F = KE/d. F_A = 100/1000 = 0.1 N, F_B = 225/1500 = 0.15 N ⇒ F_A/F_B = 2/3.",
+"e_hi": "कार्य-ऊर्जा प्रमेय: F·d = KE ⇒ F_A = 100/1000 = 0.1 N, F_B = 225/1500 = 0.15 N ⇒ अनुपात = 2/3।",
+"oh": [
+"3/2",
+"2/3",
+"1/3",
+"1/2"
+],
+"ans": [
+2
+]
+},
+{
+"n": 6,
+"sec": "Physics",
+"fig": [
+3,
+270,
+575,
+1105,
+1170
+],
+"q_en": "The current passing through the battery in the given circuit, is:",
+"q_hi": "दिए गए परिपथ में बैटरी से प्रवाहित धारा है:",
+"o": [
+"2.0 A",
+"0.5 A",
+"2.5 A",
+"1.5 A"
+],
+"e_en": "Between B and E: AB = 5 Ω, BD = 2.5 Ω (C–D is a wire), AE = 3 Ω (via F), DE = 1.5 Ω, AD = 6 Ω. Since 5/2.5 = 3/1.5, the Wheatstone bridge is balanced and the 6 Ω carries no current. R_BE = (5+3) ∥ (2.5+1.5) = 8 ∥ 4 = 8/3 Ω. Series with 1.5 Ω, 5.5 Ω and 1/3 Ω: R = 8/3 + 1/3 + 7 = 10 Ω. I = 5/10 = 0.5 A.",
+"e_hi": "B और E के बीच: AB = 5 Ω, BD = 2.5 Ω, AE = 3 Ω, DE = 1.5 Ω, AD = 6 Ω। 5/2.5 = 3/1.5, अतः व्हीटस्टोन सेतु संतुलित है, 6 Ω में धारा शून्य। R_BE = 8 ∥ 4 = 8/3 Ω। कुल R = 8/3 + 1/3 + 1.5 + 5.5 = 10 Ω, I = 5/10 = 0.5 A।",
+"oh": [
+"2.0 A",
+"0.5 A",
+"2.5 A",
+"1.5 A"
+],
+"ans": [
+2
+]
+},
+{
+"n": 7,
+"sec": "Physics",
+"fig": [
+3,
+250,
+1830,
+715,
+2290
+],
+"q_en": "A bob of heavy mass m is suspended by a light string of length l. The bob is given a horizontal velocity v₀ as shown in figure. If the string gets slack at some point P making an angle θ from the horizontal, the ratio of the speed v of the bob at point P to its initial speed v₀ is:",
+"q_hi": "द्रव्यमान m का एक भारी गोलक लंबाई l की हल्की डोरी से लटका है। गोलक को चित्रानुसार क्षैतिज वेग v₀ दिया जाता है। यदि डोरी क्षैतिज से θ कोण बनाते बिंदु P पर ढीली हो जाती है, तो बिंदु P पर गोलक की चाल v तथा प्रारंभिक चाल v₀ का अनुपात है:",
+"o": [
+"(sin θ)^(1/2)",
+"(1/(2 + 3 sin θ))^(1/2)",
+"(cos θ/(2 + 3 sin θ))^(1/2)",
+"(sin θ/(2 + 3 sin θ))^(1/2)"
+],
+"e_en": "At P (height l(1+sinθ) above the lowest point), tension = 0 ⇒ mg sinθ = mv²/l ⇒ v² = gl sinθ. Energy: v₀² = v² + 2gl(1 + sinθ) = gl(2 + 3 sinθ). So v/v₀ = [sinθ/(2 + 3sinθ)]^(1/2).",
+"e_hi": "P पर तनाव = 0 ⇒ mg sinθ = mv²/l ⇒ v² = gl sinθ। ऊर्जा संरक्षण: v₀² = v² + 2gl(1 + sinθ) = gl(2 + 3sinθ)। अतः v/v₀ = [sinθ/(2 + 3sinθ)]^(1/2)।",
+"oh": [
+"(sin θ)^(1/2)",
+"(1/(2 + 3 sin θ))^(1/2)",
+"(cos θ/(2 + 3 sin θ))^(1/2)",
+"(sin θ/(2 + 3 sin θ))^(1/2)"
+],
+"ans": [
+4
+]
+},
+{
+"n": 8,
+"sec": "Physics",
+"fig": [
+3,
+1320,
+690,
+2100,
+1100
+],
+"q_en": "The output (Y) of the given logic implementation is similar to the output of an/a ______ gate.",
+"q_hi": "दिए गए तर्क परिपथ का निर्गत (Y) किस गेट के निर्गत के समान है?",
+"o": [
+"AND",
+"NAND",
+"OR",
+"NOR"
+],
+"e_en": "Y = NOR(A,B) · NAND(A,B). NOR = 1 only when A = B = 0, and then NAND = 1 too, so Y = 1 only for A = B = 0 ⇒ Y = (A + B)' — a NOR gate.",
+"e_hi": "Y = NOR(A,B)·NAND(A,B)। NOR = 1 केवल A = B = 0 पर, तब NAND भी 1 है। अतः Y = (A + B)' — NOR गेट।",
+"oh": [
+"AND",
+"NAND",
+"OR",
+"NOR"
+],
+"ans": [
+4
+]
+},
+{
+"n": 9,
+"sec": "Physics",
+"q_en": "The electric field in a plane electromagnetic wave is given by E_z = 60 cos(5x + 1.5×10⁹ t) V/m. Then expression for the corresponding magnetic field is (here subscripts denote the direction of the field):",
+"q_hi": "एक समतल विद्युतचुंबकीय तरंग में विद्युत क्षेत्र E_z = 60 cos(5x + 1.5×10⁹ t) V/m है। संगत चुंबकीय क्षेत्र का व्यंजक है (यहाँ पादाक्षर क्षेत्र की दिशा दर्शाते हैं):",
+"o": [
+"B_y = 2×10⁻⁷ cos(5x + 1.5×10⁹ t) T",
+"B_x = 2×10⁻⁷ cos(5x + 1.5×10⁹ t) T",
+"B_z = 60 cos(5x + 1.5×10⁹ t) T",
+"B_y = 60 sin(5x + 1.5×10⁹ t) T"
+],
+"e_en": "Wave travels along x (−x direction); E is along z, so B must be ⊥ to both ⇒ along y, in phase with E. B₀ = E₀/c = 60/(3×10⁸) = 2×10⁻⁷ T. (Check: ω/k = 1.5×10⁹/5 = 3×10⁸ m/s.)",
+"e_hi": "तरंग x-अक्ष के अनुदिश चलती है, E, z दिशा में ⇒ B, y दिशा में तथा समान कला में। B₀ = E₀/c = 60/(3×10⁸) = 2×10⁻⁷ T।",
+"oh": [
+"B_y = 2×10⁻⁷ cos(5x + 1.5×10⁹ t) T",
+"B_x = 2×10⁻⁷ cos(5x + 1.5×10⁹ t) T",
+"B_z = 60 cos(5x + 1.5×10⁹ t) T",
+"B_y = 60 sin(5x + 1.5×10⁹ t) T"
+],
+"ans": [
+1
+]
+},
+{
+"n": 10,
+"sec": "Physics",
+"q_en": "A ball of mass 0.5 kg is dropped from a height of 40 m. The ball hits the ground and rises to a height of 10 m. The impulse imparted to the ball during its collision with the ground is (Take g = 9.8 m/s²)",
+"q_hi": "0.5 kg द्रव्यमान की एक गेंद 40 m ऊँचाई से गिराई जाती है। गेंद भूमि से टकराकर 10 m ऊँचाई तक उठती है। टक्कर के दौरान गेंद को दिया गया आवेग है (g = 9.8 m/s²)",
+"o": [
+"21 N s",
+"7 N s",
+"0",
+"84 N s"
+],
+"e_en": "Speed before impact = √(2×9.8×40) = 28 m/s (down); after = √(2×9.8×10) = 14 m/s (up). Impulse = m(v₂ + v₁) = 0.5 × 42 = 21 N s.",
+"e_hi": "टक्कर से पहले चाल = √(2×9.8×40) = 28 m/s, बाद में = √(2×9.8×10) = 14 m/s (विपरीत दिशा)। आवेग = 0.5 × (28 + 14) = 21 N s।",
+"oh": [
+"21 N s",
+"7 N s",
+"0",
+"84 N s"
+],
+"ans": [
+1
+]
+},
+{
+"n": 11,
+"sec": "Physics",
+"fig": [
+4,
+230,
+735,
+1220,
+880
+],
+"q_en": "AB is a part of an electrical circuit (see figure). The potential difference \"V_A − V_B\", at the instant when current i = 2 A and is increasing at a rate of 1 amp/second is:",
+"q_hi": "AB एक विद्युत परिपथ का भाग है (चित्र देखें)। जिस क्षण धारा i = 2 A है तथा 1 ऐम्पियर/सेकंड की दर से बढ़ रही है, उस क्षण विभवांतर \"V_A − V_B\" है:",
+"o": [
+"5 volt",
+"6 volt",
+"9 volt",
+"10 volt"
+],
+"e_en": "Going from A to B along i: drop across inductor = L di/dt = 1×1 = 1 V, drop across 2 Ω = iR = 4 V, and drop across the 5 V cell (as connected) = 5 V. V_A − V_B = 1 + 5 + 4 = 10 V.",
+"e_hi": "A से B की ओर: प्रेरक पर पात = L di/dt = 1 V, 2 Ω पर पात = 4 V, तथा सेल पर 5 V का पात। V_A − V_B = 1 + 5 + 4 = 10 V।",
+"oh": [
+"5 volt",
+"6 volt",
+"9 volt",
+"10 volt"
+],
+"ans": [
+4
+]
+},
+{
+"n": 12,
+"sec": "Physics",
+"q_en": "A 2 amp current is flowing through two different small circular copper coils having radii ratio 1:2. The ratio of their respective magnetic moments will be",
+"q_hi": "2 ऐम्पियर धारा दो भिन्न छोटी वृत्ताकार ताँबे की कुंडलियों से प्रवाहित हो रही है जिनकी त्रिज्याओं का अनुपात 1:2 है। उनके चुंबकीय आघूर्णों का अनुपात होगा",
+"o": [
+"1:4",
+"1:2",
+"2:1",
+"4:1"
+],
+"e_en": "Magnetic moment μ = I·A = I·πr². Same current ⇒ μ ∝ r² ⇒ μ₁:μ₂ = 1²:2² = 1:4.",
+"e_hi": "μ = I·πr²। धारा समान ⇒ μ ∝ r² ⇒ 1:4।",
+"oh": [
+"1:4",
+"1:2",
+"2:1",
+"4:1"
+],
+"ans": [
+1
+]
+},
+{
+"n": 13,
+"sec": "Physics",
+"q_en": "In a certain camera, a combination of four similar thin convex lenses are arranged axially in contact. Then the power of the combination and the total magnification in comparison to the power (p) and magnification (m) for each lens will be, respectively",
+"q_hi": "एक कैमरे में चार समान पतले उत्तल लेंस अक्षीय रूप से संपर्क में रखे गए हैं। तब प्रत्येक लेंस की क्षमता (p) तथा आवर्धन (m) की तुलना में संयोजन की क्षमता तथा कुल आवर्धन क्रमशः होंगे",
+"o": [
+"4p and 4m",
+"p⁴ and 4m",
+"4p and m⁴",
+"p⁴ and m⁴"
+],
+"oh": [
+"4p तथा 4m",
+"p⁴ तथा 4m",
+"4p तथा m⁴",
+"p⁴ तथा m⁴"
+],
+"e_en": "Powers of thin lenses in contact add: P = p + p + p + p = 4p. For a multi-lens system the overall magnification is the product of individual magnifications: m × m × m × m = m⁴ (official NTA key).",
+"e_hi": "संपर्क में पतले लेंसों की क्षमताएँ जुड़ती हैं: P = 4p। कुल आवर्धन प्रत्येक आवर्धन का गुणनफल होता है: m⁴ (NTA आधिकारिक उत्तर)।",
+"ans": [
+3
+]
+},
+{
+"n": 14,
+"sec": "Physics",
+"q_en": "An oxygen cylinder of volume 30 litre has 18.20 moles of oxygen. After some oxygen is withdrawn from the cylinder, its gauge pressure drops to 11 atmospheric pressure at temperature 27°C. The mass of the oxygen withdrawn from the cylinder is nearly equal to: [Given, R = 100/12 J mol⁻¹ K⁻¹, molecular mass of O₂ = 32, 1 atm pressure = 1.01×10⁵ N/m²]",
+"q_hi": "30 लीटर आयतन वाले ऑक्सीजन सिलेंडर में 18.20 मोल ऑक्सीजन है। कुछ ऑक्सीजन निकालने के बाद 27°C ताप पर इसका गेज दाब घटकर 11 वायुमंडलीय दाब हो जाता है। सिलेंडर से निकाली गई ऑक्सीजन का द्रव्यमान लगभग है: [R = 100/12 J mol⁻¹ K⁻¹, O₂ का आण्विक द्रव्यमान = 32, 1 atm = 1.01×10⁵ N/m²]",
+"o": [
+"0.125 kg",
+"0.144 kg",
+"0.116 kg",
+"0.156 kg"
+],
+"e_en": "Absolute pressure = gauge + 1 atm = 12 atm = 12.12×10⁵ Pa. n = PV/RT = (12.12×10⁵ × 0.030)/((100/12)×300) = 36360/2500 ≈ 14.54 mol. Withdrawn = 18.20 − 14.54 = 3.66 mol ⇒ mass = 3.66 × 32 ≈ 117 g ≈ 0.116 kg. (Using 11 atm directly gives the wrong option 0.144 kg.)",
+"e_hi": "निरपेक्ष दाब = गेज + 1 atm = 12 atm। n = PV/RT = (12.12×10⁵ × 0.030)/(2500) ≈ 14.54 mol। निकाली गई = 3.66 mol ⇒ द्रव्यमान ≈ 3.66 × 32 ≈ 0.116 kg।",
+"oh": [
+"0.125 kg",
+"0.144 kg",
+"0.116 kg",
+"0.156 kg"
+],
+"ans": [
+3
+]
+},
+{
+"n": 15,
+"sec": "Physics",
+"q_en": "In some appropriate units, time (t) and position (x) relation of a moving particle is given by t = x² + x. The acceleration of the particle is",
+"q_hi": "किसी उपयुक्त मात्रक में, एक गतिमान कण के समय (t) तथा स्थिति (x) का संबंध t = x² + x है। कण का त्वरण है",
+"o": [
+"−2/(x + 2)³",
+"−2/(2x + 1)³",
+"+2/(x + 1)³",
+"+2/(2x + 1)"
+],
+"e_en": "dt/dx = 2x + 1 ⇒ v = 1/(2x + 1). a = v·dv/dx = [1/(2x+1)]·[−2/(2x+1)²] = −2/(2x + 1)³.",
+"e_hi": "dt/dx = 2x + 1 ⇒ v = 1/(2x + 1)। a = v·dv/dx = −2/(2x + 1)³।",
+"oh": [
+"−2/(x + 2)³",
+"−2/(2x + 1)³",
+"+2/(x + 1)³",
+"+2/(2x + 1)"
+],
+"ans": [
+2
+]
+},
+{
+"n": 16,
+"sec": "Physics",
+"q_en": "To an ac power supply of 220 V at 50 Hz, a resistor of 20 Ω, a capacitor of reactance 25 Ω and an inductor of reactance 45 Ω are connected in series. The corresponding current in the circuit and the phase angle between the current and the voltage is, respectively",
+"q_hi": "220 V, 50 Hz की ac आपूर्ति से 20 Ω का प्रतिरोधक, 25 Ω प्रतिघात का संधारित्र तथा 45 Ω प्रतिघात का प्रेरक श्रेणी में जुड़े हैं। परिपथ में धारा तथा धारा और वोल्टता के बीच कलांतर क्रमशः हैं",
+"o": [
+"7.8 A and 30°",
+"7.8 A and 45°",
+"15.6 A and 30°",
+"15.6 A and 45°"
+],
+"oh": [
+"7.8 A तथा 30°",
+"7.8 A तथा 45°",
+"15.6 A तथा 30°",
+"15.6 A तथा 45°"
+],
+"e_en": "X_L − X_C = 20 Ω, Z = √(20² + 20²) = 20√2 ≈ 28.3 Ω. I = 220/28.3 ≈ 7.8 A. tanφ = 20/20 = 1 ⇒ φ = 45°.",
+"e_hi": "X_L − X_C = 20 Ω, Z = 20√2 ≈ 28.3 Ω, I = 220/28.3 ≈ 7.8 A, tanφ = 1 ⇒ φ = 45°।",
+"ans": [
+2
+]
+},
+{
+"n": 17,
+"sec": "Physics",
+"q_en": "The Sun rotates around its centre once in 27 days. What will be the period of revolution if the Sun were to expand to twice its present radius without any external influence? Assume the Sun to be a sphere of uniform density.",
+"q_hi": "सूर्य अपने केंद्र के परितः 27 दिनों में एक बार घूर्णन करता है। यदि बिना किसी बाह्य प्रभाव के सूर्य फैलकर अपनी वर्तमान त्रिज्या का दोगुना हो जाए, तो घूर्णन आवर्तकाल क्या होगा? सूर्य को एकसमान घनत्व का गोला मानें।",
+"o": [
+"100 days",
+"105 days",
+"115 days",
+"108 days"
+],
+"oh": [
+"100 दिन",
+"105 दिन",
+"115 दिन",
+"108 दिन"
+],
+"e_en": "No external torque ⇒ angular momentum conserved: Iω = const, I = (2/5)MR². R → 2R ⇒ I → 4I ⇒ ω → ω/4 ⇒ T → 4T = 4 × 27 = 108 days.",
+"e_hi": "बाह्य बल-आघूर्ण शून्य ⇒ कोणीय संवेग संरक्षित। R दोगुना ⇒ I चार गुना ⇒ T चार गुना = 108 दिन।",
+"ans": [
+4
+]
+},
+{
+"n": 18,
+"sec": "Physics",
+"q_en": "A model for quantized motion of an electron in a uniform magnetic field B states that the flux passing through the orbit of the electron is n(h/e) where n is an integer, h is Planck's constant and e is the magnitude of electron's charge. According to the model, the magnetic moment of an electron in its lowest energy state will be (m is the mass of the electron)",
+"q_hi": "एकसमान चुंबकीय क्षेत्र B में इलेक्ट्रॉन की क्वांटीकृत गति के एक मॉडल के अनुसार इलेक्ट्रॉन की कक्षा से गुजरने वाला फ्लक्स n(h/e) है, जहाँ n पूर्णांक, h प्लांक नियतांक तथा e इलेक्ट्रॉन के आवेश का परिमाण है। इस मॉडल के अनुसार निम्नतम ऊर्जा अवस्था में इलेक्ट्रॉन का चुंबकीय आघूर्ण होगा (m इलेक्ट्रॉन का द्रव्यमान है)",
+"o": [
+"he/(πm)",
+"he/(2πm)",
+"heB/(πm)",
+"heB/(2πm)"
+],
+"e_en": "Lowest state n = 1: B·πr² = h/e ⇒ r² = h/(πeB). Circular motion r = mv/(eB) ⇒ v = eBr/m. μ = I·A = (ev/2πr)·πr² = evr/2 = e²Br²/(2m) = e²B·h/(2m·πeB) = he/(2πm). B cancels.",
+"e_hi": "n = 1: B·πr² = h/e ⇒ r² = h/(πeB)। v = eBr/m। μ = evr/2 = e²Br²/(2m) = he/(2πm)।",
+"oh": [
+"he/(πm)",
+"he/(2πm)",
+"heB/(πm)",
+"heB/(2πm)"
+],
+"ans": [
+2
+]
+},
+{
+"n": 19,
+"sec": "Physics",
+"fig": [
+5,
+240,
+2570,
+1030,
+2820
+],
+"q_en": "Three identical heat conducting rods are connected in series as shown in the figure. The rods on the sides have thermal conductivity 2K while that in the middle has thermal conductivity K. The left end of the combination is maintained at temperature 3T and the right end at T. The rods are thermally insulated from outside. In steady state, temperature at the left junction is T₁ and that at the right junction is T₂. The ratio T₁/T₂ is",
+"q_hi": "तीन सर्वसम ऊष्मा चालक छड़ें चित्रानुसार श्रेणी में जुड़ी हैं। किनारे की छड़ों की ऊष्मा चालकता 2K तथा बीच वाली की K है। संयोजन का बायाँ सिरा 3T तथा दायाँ सिरा T ताप पर रखा गया है। छड़ें बाहर से ऊष्मारोधी हैं। स्थायी अवस्था में बाएँ जोड़ का ताप T₁ तथा दाएँ जोड़ का T₂ है। अनुपात T₁/T₂ है",
+"o": [
+"3/2",
+"4/3",
+"5/3",
+"5/4"
+],
+"e_en": "Thermal resistance R ∝ 1/K: R₁ = R₃ = r, R₂ = 2r ⇒ total 4r for ΔT = 2T, so drop per r = T/2. T₁ = 3T − T/2 = 5T/2; T₂ = T₁ − T = 3T/2. T₁/T₂ = 5/3.",
+"e_hi": "ऊष्मीय प्रतिरोध ∝ 1/K: r, 2r, r ⇒ कुल 4r पर 2T पात, प्रति r पात T/2। T₁ = 5T/2, T₂ = 3T/2 ⇒ 5/3।",
+"oh": [
+"3/2",
+"4/3",
+"5/3",
+"5/4"
+],
+"ans": [
+3
+]
+},
+{
+"n": 20,
+"sec": "Physics",
+"q_en": "The plates of a parallel plate capacitor are separated by d. Two slabs of different dielectric constant K₁ and K₂ with thickness (3/8)d and d/2, respectively are inserted in the capacitor. Due to this, the capacitance becomes two times larger than when there is nothing between the plates. If K₁ = 1.25 K₂, the value of K₁ is:",
+"q_hi": "एक समांतर प्लेट संधारित्र की प्लेटों के बीच दूरी d है। भिन्न परावैद्युतांक K₁ तथा K₂ वाली दो पट्टिकाएँ जिनकी मोटाई क्रमशः (3/8)d तथा d/2 है, संधारित्र में डाली जाती हैं। इससे धारिता, प्लेटों के बीच कुछ न होने की तुलना में दोगुनी हो जाती है। यदि K₁ = 1.25 K₂ है, तो K₁ का मान है:",
+"o": [
+"2.66",
+"2.33",
+"1.60",
+"1.33"
+],
+"e_en": "Remaining air gap = d − 3d/8 − d/2 = d/8. C = ε₀A/[d/8 + 3d/(8K₁) + d/(2K₂)] = 2ε₀A/d ⇒ 1/8 + 3/(8K₁) + 1/(2K₂) = 1/2. With K₂ = K₁/1.25: 0.375/K₁ + 0.625/K₁ = 3/8 ⇒ K₁ = 8/3 ≈ 2.66.",
+"e_hi": "शेष वायु अंतराल = d/8। 1/8 + 3/(8K₁) + 1/(2K₂) = 1/2, K₂ = K₁/1.25 ⇒ 1/K₁ = 3/8 ⇒ K₁ ≈ 2.66।",
+"oh": [
+"2.66",
+"2.33",
+"1.60",
+"1.33"
+],
+"ans": [
+1
+]
+},
+{
+"n": 21,
+"sec": "Physics",
+"q_en": "Two cities X and Y are connected by a regular bus service with a bus leaving in either direction every T min. A girl is driving scooty with a speed of 60 km/h in the direction X to Y notices that a bus goes past her every 30 minutes in the direction of her motion, and every 10 minutes in the opposite direction. Choose the correct option for the period T of the bus service and the speed (assumed constant) of the buses.",
+"q_hi": "दो शहर X तथा Y नियमित बस सेवा से जुड़े हैं जिसमें प्रत्येक दिशा में हर T मिनट पर एक बस चलती है। X से Y की दिशा में 60 km/h की चाल से स्कूटी चला रही एक लड़की देखती है कि उसकी गति की दिशा में हर 30 मिनट पर तथा विपरीत दिशा में हर 10 मिनट पर एक बस उसके पास से गुजरती है। बस सेवा का आवर्तकाल T तथा बसों की चाल (नियत) के लिए सही विकल्प चुनिए।",
+"o": [
+"9 min, 40 km/h",
+"25 min, 100 km/h",
+"10 min, 90 km/h",
+"15 min, 120 km/h"
+],
+"e_en": "Distance between successive buses = vT. Same direction: vT = (v − 60)·30; opposite: vT = (v + 60)·10 ⇒ 3(v − 60) = v + 60 ⇒ v = 120 km/h. Then 120·T = 180·10 ⇒ T = 15 min.",
+"e_hi": "बसों के बीच दूरी = vT। vT = (v − 60)·30 = (v + 60)·10 ⇒ v = 120 km/h, T = 15 मिनट।",
+"oh": [
+"9 min, 40 km/h",
+"25 min, 100 km/h",
+"10 min, 90 km/h",
+"15 min, 120 km/h"
+],
+"ans": [
+4
+]
+},
+{
+"n": 22,
+"sec": "Physics",
+"q_en": "A uniform rod of mass 20 kg and length 5 m leans against a smooth vertical wall making an angle of 60° with it. The other end rests on a rough horizontal floor. The friction force that the floor exerts on the rod is (take g = 10 m/s²)",
+"q_hi": "20 kg द्रव्यमान तथा 5 m लंबाई की एक एकसमान छड़ चिकनी ऊर्ध्वाधर दीवार से 60° कोण बनाते हुए टिकी है। दूसरा सिरा खुरदरे क्षैतिज फर्श पर है। फर्श द्वारा छड़ पर लगाया गया घर्षण बल है (g = 10 m/s²)",
+"o": [
+"100 N",
+"100√3 N",
+"200 N",
+"200√3 N"
+],
+"e_en": "Friction f = wall reaction N_w. Torque about the floor end: N_w·L cos60° = mg·(L/2) sin60° ⇒ N_w = (mg/2) tan60° = 100√3 N.",
+"e_hi": "घर्षण = दीवार की प्रतिक्रिया N_w। फर्श वाले सिरे के परितः आघूर्ण: N_w·L cos60° = mg(L/2)sin60° ⇒ f = (mg/2)tan60° = 100√3 N।",
+"oh": [
+"100 N",
+"100√3 N",
+"200 N",
+"200√3 N"
+],
+"ans": [
+2
+]
+},
+{
+"n": 23,
+"sec": "Physics",
+"fig": "q23",
+"q_en": "In an oscillating spring mass system, a spring is connected to a box filled with sand. As the box oscillates, sand leaks slowly out of the box vertically so that the average frequency ω(t) and average amplitude A(t) of the system change with time t. Which one of the following options schematically depicts these changes correctly?",
+"q_hi": "एक दोलनशील स्प्रिंग-द्रव्यमान निकाय में स्प्रिंग रेत से भरे एक डिब्बे से जुड़ी है। डिब्बे के दोलन करते समय रेत धीरे-धीरे ऊर्ध्वाधर रूप से बाहर रिसती है जिससे निकाय की औसत आवृत्ति ω(t) तथा औसत आयाम A(t) समय t के साथ बदलते हैं। निम्न में से कौन-सा विकल्प इन परिवर्तनों को सही रूप से दर्शाता है?",
+"o": [
+"ω(t) increases and saturates; A(t) remains constant",
+"ω(t) increases and saturates; A(t) decreases and saturates",
+"ω(t) increases and saturates; A(t) increases and saturates",
+"ω(t) decreases and saturates; A(t) decreases and saturates"
+],
+"oh": [
+"ω(t) बढ़कर स्थिर; A(t) नियत रहता है",
+"ω(t) बढ़कर स्थिर; A(t) घटकर स्थिर",
+"ω(t) बढ़कर स्थिर; A(t) बढ़कर स्थिर",
+"ω(t) घटकर स्थिर; A(t) घटकर स्थिर"
+],
+"e_en": "ω = √(k/m): as sand leaks, m decreases ⇒ ω increases, levelling off when the box is empty. The leaking sand carries away kinetic energy, so the oscillation energy ½kA² decreases ⇒ A decreases and then becomes steady. Hence graph (2) (official NTA key).",
+"e_hi": "ω = √(k/m): रेत निकलने से m घटता है ⇒ ω बढ़ता है और डिब्बा खाली होने पर स्थिर। रिसती रेत ऊर्जा ले जाती है ⇒ ½kA² घटता है ⇒ A घटकर स्थिर। अतः ग्राफ (2)।",
+"ans": [
+2
+]
+},
+{
+"n": 24,
+"sec": "Physics",
+"q_en": "A balloon is made of a material of surface tension S and its inflation outlet (from where gas is filled in it) has small area A. It is filled with a gas of density ρ and takes a spherical shape of radius R. When the gas is allowed to flow freely out of it, its radius r changes from R to 0 (zero) in time T. If the speed v(r) of gas coming out of the balloon depends on r as rᵃ and T ∝ S^α A^β ρ^γ R^δ then",
+"q_hi": "एक गुब्बारा पृष्ठ तनाव S वाले पदार्थ का बना है तथा इसके भरने के द्वार (जहाँ से गैस भरी जाती है) का क्षेत्रफल A छोटा है। इसे घनत्व ρ की गैस से भरने पर यह त्रिज्या R का गोलाकार लेता है। जब गैस को स्वतंत्र रूप से बाहर निकलने दिया जाता है, तो इसकी त्रिज्या r, समय T में R से 0 हो जाती है। यदि बाहर निकलती गैस की चाल v(r), rᵃ के अनुसार r पर निर्भर करती है तथा T ∝ S^α A^β ρ^γ R^δ, तो",
+"o": [
+"a = 1/2, α = 1/2, β = −1, γ = +1, δ = 3/2",
+"a = −1/2, α = −1/2, β = −1, γ = −1/2, δ = 5/2",
+"a = −1/2, α = −1/2, β = −1, γ = 1/2, δ = 7/2",
+"a = 1/2, α = 1/2, β = −1/2, γ = 1/2, δ = 7/2"
+],
+"e_en": "Excess pressure (two surfaces) ΔP = 4S/r = ½ρv² ⇒ v = √(8S/ρr) ∝ r^(−1/2) ⇒ a = −1/2. Outflow: −d(4πr³/3)/dt = Av ⇒ 4πr² dr ∝ A√(S/ρ) r^(−1/2) dt ⇒ T ∝ R^(7/2)·S^(−1/2)·A^(−1)·ρ^(1/2). So α = −1/2, β = −1, γ = 1/2, δ = 7/2.",
+"e_hi": "अतिरिक्त दाब ΔP = 4S/r = ½ρv² ⇒ v ∝ r^(−1/2), a = −1/2। 4πr²(dr/dt) = Av ⇒ T ∝ S^(−1/2) A^(−1) ρ^(1/2) R^(7/2)।",
+"oh": [
+"a = 1/2, α = 1/2, β = −1, γ = +1, δ = 3/2",
+"a = −1/2, α = −1/2, β = −1, γ = −1/2, δ = 5/2",
+"a = −1/2, α = −1/2, β = −1, γ = 1/2, δ = 7/2",
+"a = 1/2, α = 1/2, β = −1/2, γ = 1/2, δ = 7/2"
+],
+"ans": [
+3
+]
+},
+{
+"n": 25,
+"sec": "Physics",
+"q_en": "Consider the diameter of a spherical object being measured with the help of a Vernier callipers. Suppose its 10 Vernier Scale Divisions (V.S.D.) are equal to its 9 Main Scale Divisions (M.S.D.). The least division in the M.S. is 0.1 cm and the zero of V.S. is at x = 0.1 cm when the jaws of Vernier callipers are closed. If the main scale reading for the diameter is M = 5 cm and the number of coinciding vernier division is 8, the measured diameter after zero error correction, is",
+"q_hi": "एक गोलाकार वस्तु का व्यास वर्नियर कैलिपर्स से मापा जा रहा है। इसके 10 वर्नियर पैमाना भाग (V.S.D.) 9 मुख्य पैमाना भागों (M.S.D.) के बराबर हैं। मुख्य पैमाने का न्यूनतम भाग 0.1 cm है तथा जबड़े बंद होने पर V.S. का शून्य x = 0.1 cm पर है। यदि व्यास के लिए मुख्य पैमाना पाठ M = 5 cm तथा संपाती वर्नियर भाग 8 है, तो शून्य त्रुटि संशोधन के बाद मापा गया व्यास है",
+"o": [
+"5.18 cm",
+"5.08 cm",
+"4.98 cm",
+"5.00 cm"
+],
+"e_en": "LC = 1 MSD − 1 VSD = 0.1 − 0.09 = 0.01 cm. Observed = 5 + 8×0.01 = 5.08 cm. Zero error = +0.1 cm ⇒ true diameter = 5.08 − 0.10 = 4.98 cm.",
+"e_hi": "अल्पतमांक = 0.1 − 0.09 = 0.01 cm। पाठ = 5 + 0.08 = 5.08 cm। शून्य त्रुटि +0.1 cm ⇒ व्यास = 4.98 cm।",
+"oh": [
+"5.18 cm",
+"5.08 cm",
+"4.98 cm",
+"5.00 cm"
+],
+"ans": [
+3
+]
+},
+{
+"n": 26,
+"sec": "Physics",
+"q_en": "A parallel plate capacitor made of circular plates is being charged such that the surface charge density on its plates is increasing at a constant rate with time. The magnetic field arising due to displacement current is:",
+"q_hi": "वृत्ताकार प्लेटों वाला एक समांतर प्लेट संधारित्र इस प्रकार आवेशित हो रहा है कि प्लेटों पर पृष्ठ आवेश घनत्व समय के साथ नियत दर से बढ़ रहा है। विस्थापन धारा के कारण उत्पन्न चुंबकीय क्षेत्र है:",
+"o": [
+"zero at all places",
+"constant between the plates and zero outside the plates",
+"non-zero everywhere with maximum at the imaginary cylindrical surface connecting peripheries of the plates",
+"zero between the plates and non-zero outside"
+],
+"oh": [
+"सभी स्थानों पर शून्य",
+"प्लेटों के बीच नियत तथा प्लेटों के बाहर शून्य",
+"सर्वत्र अशून्य, प्लेटों की परिधियों को जोड़ने वाले काल्पनिक बेलनाकार पृष्ठ पर अधिकतम",
+"प्लेटों के बीच शून्य तथा बाहर अशून्य"
+],
+"e_en": "Displacement current density is uniform between the plates. Ampère–Maxwell law: inside (r < R) B = μ₀ε₀(dE/dt)r/2 ∝ r; outside (r > R) B ∝ 1/r. So B is non-zero everywhere (except on the axis) and is maximum at r = R, the cylindrical surface joining the plate edges.",
+"e_hi": "प्लेटों के बीच विस्थापन धारा घनत्व एकसमान है। भीतर B ∝ r, बाहर B ∝ 1/r ⇒ r = R (प्लेटों की परिधि वाले बेलनाकार पृष्ठ) पर अधिकतम, अन्यत्र अशून्य।",
+"ans": [
+3
+]
+},
+{
+"n": 27,
+"sec": "Physics",
+"q_en": "An unpolarized light beam travelling in air is incident on a medium of refractive index 1.73 at Brewster's angle. Then",
+"q_hi": "वायु में चल रहा एक अध्रुवित प्रकाश पुंज अपवर्तनांक 1.73 वाले माध्यम पर ब्रूस्टर कोण पर आपतित होता है। तब",
+"o": [
+"reflected light is completely polarized and the angle of reflection is close to 60°",
+"reflected light is partially polarized and the angle of reflection is close to 30°",
+"both reflected and transmitted light are perfectly polarized with angles of reflection and refraction close to 60° and 30°, respectively",
+"transmitted light is completely polarized with angle of refraction close to 30°"
+],
+"oh": [
+"परावर्तित प्रकाश पूर्णतः ध्रुवित है तथा परावर्तन कोण लगभग 60° है",
+"परावर्तित प्रकाश आंशिक ध्रुवित है तथा परावर्तन कोण लगभग 30° है",
+"परावर्तित तथा पारगमित दोनों प्रकाश पूर्णतः ध्रुवित हैं, परावर्तन व अपवर्तन कोण क्रमशः लगभग 60° व 30°",
+"पारगमित प्रकाश पूर्णतः ध्रुवित है तथा अपवर्तन कोण लगभग 30° है"
+],
+"e_en": "tan i_B = μ = 1.73 = √3 ⇒ i_B = 60° = angle of reflection. At Brewster's angle only the reflected light is completely (plane) polarized; the refracted light (r = 30°) is only partially polarized.",
+"e_hi": "tan i_B = √3 ⇒ i_B = 60° = परावर्तन कोण। ब्रूस्टर कोण पर केवल परावर्तित प्रकाश पूर्णतः ध्रुवित होता है; अपवर्तित (30°) आंशिक ध्रुवित।",
+"ans": [
+1
+]
+},
+{
+"n": 28,
+"sec": "Physics",
+"q_en": "Two identical charged conducting spheres A and B have their centres separated by a certain distance. Charge on each sphere is q and the force of repulsion between them is F. A third identical uncharged conducting sphere is brought in contact with sphere A first and then with B and finally removed from both. New force of repulsion between spheres A and B (Radii of A and B are negligible compared to the distance of separation so that for calculating force between them they can be considered as point charges) is best given as:",
+"q_hi": "दो सर्वसम आवेशित चालक गोलों A तथा B के केंद्र एक निश्चित दूरी पर हैं। प्रत्येक पर आवेश q है तथा उनके बीच प्रतिकर्षण बल F है। एक तीसरा सर्वसम अनावेशित चालक गोला पहले A से, फिर B से स्पर्श कराकर हटा लिया जाता है। A तथा B के बीच नया प्रतिकर्षण बल है (गोलों को बिंदु आवेश मानें):",
+"o": [
+"3F/5",
+"2F/3",
+"F/2",
+"3F/8"
+],
+"e_en": "After touching A: A = q/2, C = q/2. C touches B: (q + q/2)/2 = 3q/4 each. New force ∝ (q/2)(3q/4) = (3/8)q² ⇒ F' = 3F/8.",
+"e_hi": "A को स्पर्श: A = q/2। फिर B: (q + q/2)/2 = 3q/4। F' ∝ (q/2)(3q/4) ⇒ F' = 3F/8।",
+"oh": [
+"3F/5",
+"2F/3",
+"F/2",
+"3F/8"
+],
+"ans": [
+4
+]
+},
+{
+"n": 29,
+"sec": "Physics",
+"q_en": "A container has two chambers of volumes V₁ = 2 litres and V₂ = 3 litres separated by a partition made of a thermal insulator. The chambers contains n₁ = 5 and n₂ = 4 moles of ideal gas at pressures p₁ = 1 atm and p₂ = 2 atm, respectively. When the partition is removed, the mixture attains an equilibrium pressure of:",
+"q_hi": "एक पात्र में V₁ = 2 लीटर तथा V₂ = 3 लीटर आयतन के दो कक्ष ऊष्मारोधी विभाजक से अलग हैं। कक्षों में क्रमशः n₁ = 5 तथा n₂ = 4 मोल आदर्श गैस p₁ = 1 atm तथा p₂ = 2 atm दाब पर है। विभाजक हटाने पर मिश्रण का साम्य दाब है:",
+"o": [
+"1.3 atm",
+"1.6 atm",
+"1.4 atm",
+"1.8 atm"
+],
+"e_en": "Isolated system: total internal energy conserved. U = (f/2)nRT = (f/2)pV ⇒ p(V₁ + V₂) = p₁V₁ + p₂V₂ ⇒ p = (2 + 6)/5 = 1.6 atm.",
+"e_hi": "कुल आंतरिक ऊर्जा संरक्षित, U ∝ pV ⇒ p(V₁+V₂) = p₁V₁ + p₂V₂ ⇒ p = 8/5 = 1.6 atm।",
+"oh": [
+"1.3 atm",
+"1.6 atm",
+"1.4 atm",
+"1.8 atm"
+],
+"ans": [
+2
+]
+},
+{
+"n": 30,
+"sec": "Physics",
+"q_en": "A particle of mass m is moving around the origin with a constant force F pulling it towards the origin. If Bohr model is used to describe its motion, the radius r of the nᵗʰ orbit and the particle's speed v in the orbit depend on n as",
+"q_hi": "द्रव्यमान m का एक कण मूलबिंदु के परितः गति कर रहा है तथा एक नियत बल F इसे मूलबिंदु की ओर खींचता है। यदि इसकी गति बोर मॉडल से वर्णित की जाए, तो nवीं कक्षा की त्रिज्या r तथा कक्षा में चाल v, n पर किस प्रकार निर्भर करते हैं",
+"o": [
+"r ∝ n^(1/3); v ∝ n^(1/3)",
+"r ∝ n^(1/3); v ∝ n^(2/3)",
+"r ∝ n^(2/3); v ∝ n^(1/3)",
+"r ∝ n^(4/3); v ∝ n^(−1/3)"
+],
+"e_en": "F = mv²/r ⇒ v² ∝ r. Bohr: mvr = nh/2π ⇒ v r ∝ n ⇒ r^(3/2) ∝ n ⇒ r ∝ n^(2/3) and v ∝ r^(1/2) ∝ n^(1/3).",
+"e_hi": "F = mv²/r ⇒ v² ∝ r। mvr ∝ n ⇒ r^(3/2) ∝ n ⇒ r ∝ n^(2/3), v ∝ n^(1/3)।",
+"oh": [
+"r ∝ n^(1/3); v ∝ n^(1/3)",
+"r ∝ n^(1/3); v ∝ n^(2/3)",
+"r ∝ n^(2/3); v ∝ n^(1/3)",
+"r ∝ n^(4/3); v ∝ n^(−1/3)"
+],
+"ans": [
+3
+]
+},
+{
+"n": 31,
+"sec": "Physics",
+"q_en": "The radius of Martian orbit around the Sun is about 4 times the radius of the orbit of Mercury. The Martian year is 687 Earth days. Then which of the following is the length of 1 year on Mercury?",
+"q_hi": "सूर्य के परितः मंगल की कक्षा की त्रिज्या बुध की कक्षा की त्रिज्या की लगभग 4 गुनी है। मंगल का एक वर्ष 687 पृथ्वी दिवस है। तब बुध पर 1 वर्ष की लंबाई है?",
+"o": [
+"88 earth days",
+"225 earth days",
+"172 earth days",
+"124 earth days"
+],
+"oh": [
+"88 पृथ्वी दिवस",
+"225 पृथ्वी दिवस",
+"172 पृथ्वी दिवस",
+"124 पृथ्वी दिवस"
+],
+"e_en": "Kepler's third law T² ∝ r³: T_Me = T_Ma × (1/4)^(3/2) = 687/8 ≈ 86 days — closest to 88 earth days.",
+"e_hi": "T² ∝ r³: T = 687 × (1/4)^(3/2) = 687/8 ≈ 86 दिन ≈ 88 दिन।",
+"ans": [
+1
+]
+},
+{
+"n": 32,
+"sec": "Physics",
+"q_en": "A body weighs 48 N on the surface of the earth. The gravitational force experienced by the body due to the earth at a height equal to one-third the radius of the earth from its surface is:",
+"q_hi": "एक वस्तु का पृथ्वी की सतह पर भार 48 N है। सतह से पृथ्वी की त्रिज्या के एक-तिहाई के बराबर ऊँचाई पर वस्तु पर पृथ्वी का गुरुत्वीय बल है:",
+"o": [
+"16 N",
+"27 N",
+"32 N",
+"36 N"
+],
+"e_en": "F = mg·R²/(R + h)² = 48 × [R/(4R/3)]² = 48 × 9/16 = 27 N.",
+"e_hi": "F = 48 × [R/(4R/3)]² = 48 × 9/16 = 27 N।",
+"oh": [
+"16 N",
+"27 N",
+"32 N",
+"36 N"
+],
+"ans": [
+2
+]
+},
+{
+"n": 33,
+"sec": "Physics",
+"q_en": "A wire of resistance R is cut into 8 equal pieces. From these pieces two equivalent resistances are made by adding four of these together in parallel. Then these two sets are added in series. The net effective resistance of the combination is:",
+"q_hi": "प्रतिरोध R के एक तार को 8 बराबर टुकड़ों में काटा जाता है। इनमें से चार-चार को समांतर में जोड़कर दो तुल्य प्रतिरोध बनाए जाते हैं। फिर इन दोनों समूहों को श्रेणी में जोड़ा जाता है। संयोजन का कुल प्रभावी प्रतिरोध है:",
+"o": [
+"R/64",
+"R/32",
+"R/16",
+"R/8"
+],
+"e_en": "Each piece = R/8. Four in parallel = (R/8)/4 = R/32. Two such sets in series = 2 × R/32 = R/16.",
+"e_hi": "प्रत्येक टुकड़ा R/8; चार समांतर = R/32; दो श्रेणी में = R/16।",
+"oh": [
+"R/64",
+"R/32",
+"R/16",
+"R/8"
+],
+"ans": [
+3
+]
+},
+{
+"n": 34,
+"sec": "Physics",
+"q_en": "De-Broglie wavelength of an electron orbiting in the n = 2 state of hydrogen atom is close to (Given Bohr radius = 0.052 nm)",
+"q_hi": "हाइड्रोजन परमाणु की n = 2 अवस्था में परिक्रमा कर रहे इलेक्ट्रॉन की दे-ब्रॉग्ली तरंगदैर्ध्य लगभग है (बोर त्रिज्या = 0.052 nm)",
+"o": [
+"0.067 nm",
+"0.67 nm",
+"1.67 nm",
+"2.67 nm"
+],
+"e_en": "Bohr condition: 2πr = nλ. r₂ = n²a₀ = 4 × 0.052 = 0.208 nm ⇒ λ = 2πr/n = 2π(0.208)/2 ≈ 0.65 nm ≈ 0.67 nm.",
+"e_hi": "2πr = nλ, r₂ = 4 × 0.052 = 0.208 nm ⇒ λ = 2π(0.208)/2 ≈ 0.67 nm।",
+"oh": [
+"0.067 nm",
+"0.67 nm",
+"1.67 nm",
+"2.67 nm"
+],
+"ans": [
+2
+]
+},
+{
+"n": 35,
+"sec": "Physics",
+"q_en": "An electric dipole with dipole moment 5×10⁻⁶ C m is aligned with the direction of a uniform electric field of magnitude 4×10⁵ N/C. The dipole is then rotated through an angle of 60° with respect to the electric field. The change in the potential energy of the dipole is:",
+"q_hi": "द्विध्रुव आघूर्ण 5×10⁻⁶ C m वाला एक विद्युत द्विध्रुव 4×10⁵ N/C परिमाण के एकसमान विद्युत क्षेत्र की दिशा में संरेखित है। फिर द्विध्रुव को क्षेत्र के सापेक्ष 60° घुमाया जाता है। द्विध्रुव की स्थितिज ऊर्जा में परिवर्तन है:",
+"o": [
+"0.8 J",
+"1.0 J",
+"1.2 J",
+"1.5 J"
+],
+"e_en": "U = −pE cosθ. ΔU = pE(cos0° − cos60°) = 5×10⁻⁶ × 4×10⁵ × (1 − 0.5) = 2 × 0.5 = 1.0 J.",
+"e_hi": "ΔU = pE(1 − cos60°) = 2 × 0.5 = 1.0 J।",
+"oh": [
+"0.8 J",
+"1.0 J",
+"1.2 J",
+"1.5 J"
+],
+"ans": [
+2
+]
+},
+{
+"n": 36,
+"sec": "Physics",
+"fig": [
+8,
+380,
+1590,
+1200,
+2265
+],
+"q_en": "A constant voltage of 50 V is maintained between the points A and B of the circuit shown in the figure. The current through the branch CD of the circuit is:",
+"q_hi": "चित्र में दिखाए परिपथ के बिंदुओं A तथा B के बीच 50 V की नियत वोल्टता रखी गई है। परिपथ की शाखा CD से धारा है:",
+"o": [
+"1.5 A",
+"2.0 A",
+"2.5 A",
+"3.0 A"
+],
+"e_en": "CD is a plain wire, so C and D are at the same potential. A–C/D: 1 Ω ∥ 3 Ω = 0.75 Ω; C/D–B: 2 Ω ∥ 4 Ω = 4/3 Ω. Total = 25/12 Ω ⇒ I = 50 × 12/25 = 24 A. V_AC = 24 × 0.75 = 18 V ⇒ I(1 Ω) = 18 A. V_CB = 32 V ⇒ I(2 Ω) = 16 A. Current in CD = 18 − 16 = 2 A (from C to D).",
+"e_hi": "CD तार है, C व D समविभव। 1∥3 = 0.75 Ω, 2∥4 = 4/3 Ω, कुल 25/12 Ω ⇒ I = 24 A। 1 Ω में 18 A, 2 Ω में 16 A ⇒ CD में 2 A।",
+"oh": [
+"1.5 A",
+"2.0 A",
+"2.5 A",
+"3.0 A"
+],
+"ans": [
+2
+]
+},
+{
+"n": 37,
+"sec": "Physics",
+"q_en": "A photon and an electron (mass m) have the same energy E. The ratio (λ_photon/λ_electron) of their de Broglie wavelengths is: (c is the speed of light)",
+"q_hi": "एक फोटॉन तथा एक इलेक्ट्रॉन (द्रव्यमान m) की ऊर्जा E समान है। उनकी दे-ब्रॉग्ली तरंगदैर्ध्यों का अनुपात (λ_photon/λ_electron) है: (c प्रकाश की चाल है)",
+"o": [
+"√(E/2m)",
+"c√(2mE)",
+"c√(2m/E)",
+"(1/c)√(E/2m)"
+],
+"e_en": "λ_photon = hc/E; λ_electron = h/√(2mE). Ratio = (hc/E)·√(2mE)/h = c√(2m/E).",
+"e_hi": "λ_ph = hc/E, λ_e = h/√(2mE) ⇒ अनुपात = c√(2m/E)।",
+"oh": [
+"√(E/2m)",
+"c√(2mE)",
+"c√(2m/E)",
+"(1/c)√(E/2m)"
+],
+"ans": [
+3
+]
+},
+{
+"n": 38,
+"sec": "Physics",
+"fig": "q38",
+"q_en": "Which of the following options represent the variation of photoelectric current with property of light shown on the x-axis? A. Photoelectric current vs intensity of light: straight line through origin. B. Photoelectric current vs intensity of light: horizontal line (constant). C. Photoelectric current vs frequency of light: straight line through origin. D. Photoelectric current vs frequency of light: zero up to a value, then increasing linearly.",
+"q_hi": "निम्न में से कौन-से विकल्प x-अक्ष पर दर्शाए प्रकाश के गुण के साथ प्रकाशविद्युत धारा के परिवर्तन को दर्शाते हैं? A. धारा बनाम तीव्रता: मूलबिंदु से गुजरती सरल रेखा। B. धारा बनाम तीव्रता: क्षैतिज रेखा। C. धारा बनाम आवृत्ति: मूलबिंदु से गुजरती सरल रेखा। D. धारा बनाम आवृत्ति: एक मान तक शून्य, फिर रैखिक वृद्धि।",
+"o": [
+"A only",
+"A and C",
+"A and D",
+"B and D"
+],
+"oh": [
+"केवल A",
+"A तथा C",
+"A तथा D",
+"B तथा D"
+],
+"e_en": "Photoelectric current (saturation) is directly proportional to intensity ⇒ A is correct, B wrong. Above threshold, current does not depend on frequency (only stopping potential/KE does) ⇒ C and D are wrong. Answer: A only.",
+"e_hi": "प्रकाशविद्युत धारा तीव्रता के अनुक्रमानुपाती ⇒ A सही। देहली के ऊपर धारा आवृत्ति पर निर्भर नहीं करती (केवल निरोधी विभव करता है) ⇒ C, D गलत। उत्तर: केवल A।",
+"ans": [
+1
+]
+},
+{
+"n": 39,
+"sec": "Physics",
+"fig": "q39",
+"q_en": "A sphere of radius R is cut from a larger solid sphere of radius 2R as shown in the figure. The ratio of the moment of inertia of the smaller sphere to that of the rest part of the sphere about the Y-axis is:",
+"q_hi": "चित्रानुसार त्रिज्या 2R वाले एक बड़े ठोस गोले से त्रिज्या R का एक गोला काटा जाता है। Y-अक्ष के परितः छोटे गोले तथा गोले के शेष भाग के जड़त्व आघूर्णों का अनुपात है:",
+"o": [
+"7/8",
+"7/40",
+"7/57",
+"7/64"
+],
+"e_en": "Let small sphere mass = m ⇒ big sphere mass = 8m. Y-axis passes through the big centre; small centre is at distance R. I_small = (2/5)mR² + mR² = (7/5)mR². I_big = (2/5)(8m)(2R)² = (64/5)mR². I_rest = (64 − 7)/5 mR² = (57/5)mR². Ratio = 7/57.",
+"e_hi": "छोटे का द्रव्यमान m ⇒ बड़े का 8m। I_छोटा = (2/5)mR² + mR² = (7/5)mR²। I_बड़ा = (64/5)mR²। शेष = (57/5)mR² ⇒ अनुपात 7/57।",
+"oh": [
+"7/8",
+"7/40",
+"7/57",
+"7/64"
+],
+"ans": [
+3
+]
+},
+{
+"n": 40,
+"sec": "Physics",
+"fig": [
+9,
+260,
+2190,
+1040,
+2620
+],
+"q_en": "A full wave rectifier circuit with diodes (D₁) and (D₂) is shown in the figure. If input supply voltage V_in = 220 sin(100πt) volt, then at t = 15 msec",
+"q_hi": "डायोड (D₁) तथा (D₂) वाला एक पूर्ण तरंग दिष्टकारी परिपथ चित्र में दिखाया गया है। यदि निवेशी वोल्टता V_in = 220 sin(100πt) वोल्ट है, तो t = 15 msec पर",
+"o": [
+"D₁ is forward biased, D₂ is reverse biased",
+"D₁ is reverse biased, D₂ is forward biased",
+"D₁ and D₂ both are forward biased",
+"D₁ and D₂ both are reverse biased"
+],
+"oh": [
+"D₁ अग्र अभिनत, D₂ पश्च अभिनत",
+"D₁ पश्च अभिनत, D₂ अग्र अभिनत",
+"D₁ तथा D₂ दोनों अग्र अभिनत",
+"D₁ तथा D₂ दोनों पश्च अभिनत"
+],
+"e_en": "At t = 15 ms, 100πt = 1.5π ⇒ V_in = 220 sin(1.5π) = −220 V (negative half cycle). In a centre-tap full-wave rectifier exactly one diode conducts in each half cycle, so one diode is forward biased and the other reverse biased. Because the figure does not fix which end of the secondary is positive, NTA's final key accepts both option (1) and option (2).",
+"e_hi": "t = 15 ms पर V_in = 220 sin(1.5π) = −220 V (ऋणात्मक अर्ध चक्र)। केंद्र-टैप पूर्ण तरंग दिष्टकारी में प्रत्येक अर्ध चक्र में एक डायोड अग्र तथा दूसरा पश्च अभिनत होता है। NTA की अंतिम उत्तर कुंजी में विकल्प (1) तथा (2) दोनों सही माने गए हैं।",
+"ans": [
+1,
+2
+]
+},
+{
+"n": 41,
+"sec": "Physics",
+"q_en": "Two gases A and B are filled at the same pressure in separate cylinders with movable pistons of radius r_A and r_B, respectively. On supplying an equal amount of heat to both the systems reversibly under constant pressure, the pistons of gas A and B are displaced by 16 cm and 9 cm, respectively. If the change in their internal energy is the same, then the ratio r_A/r_B is equal to",
+"q_hi": "दो गैसें A तथा B समान दाब पर अलग-अलग सिलेंडरों में भरी हैं जिनके गतिशील पिस्टनों की त्रिज्याएँ क्रमशः r_A तथा r_B हैं। नियत दाब पर दोनों निकायों को उत्क्रमणीय रूप से समान ऊष्मा देने पर A तथा B के पिस्टन क्रमशः 16 cm तथा 9 cm विस्थापित होते हैं। यदि उनकी आंतरिक ऊर्जा में परिवर्तन समान है, तो अनुपात r_A/r_B है",
+"o": [
+"4/3",
+"3/4",
+"2/√3",
+"√3/2"
+],
+"e_en": "Q and ΔU are equal ⇒ work W = Q − ΔU is equal. W = P·πr²·x ⇒ r_A²·16 = r_B²·9 ⇒ r_A/r_B = 3/4.",
+"e_hi": "Q व ΔU समान ⇒ कार्य समान। W = P·πr²·x ⇒ r_A²×16 = r_B²×9 ⇒ r_A/r_B = 3/4।",
+"oh": [
+"4/3",
+"3/4",
+"2/√3",
+"√3/2"
+],
+"ans": [
+2
+]
+},
+{
+"n": 42,
+"sec": "Physics",
+"q_en": "A physical quantity P is related to four observations a, b, c and d as follows: P = a³b²/(c√d). The percentage errors of measurement in a, b, c and d are 1%, 3%, 2%, and 4% respectively. The percentage error in the quantity P is",
+"q_hi": "एक भौतिक राशि P चार प्रेक्षणों a, b, c तथा d से इस प्रकार संबंधित है: P = a³b²/(c√d)। a, b, c तथा d के मापन में प्रतिशत त्रुटियाँ क्रमशः 1%, 3%, 2% तथा 4% हैं। राशि P में प्रतिशत त्रुटि है",
+"o": [
+"10%",
+"2%",
+"13%",
+"15%"
+],
+"e_en": "ΔP/P = 3(1%) + 2(3%) + 1(2%) + ½(4%) = 3 + 6 + 2 + 2 = 13%.",
+"e_hi": "ΔP/P = 3×1 + 2×3 + 2 + ½×4 = 13%।",
+"oh": [
+"10%",
+"2%",
+"13%",
+"15%"
+],
+"ans": [
+3
+]
+},
+{
+"n": 43,
+"sec": "Physics",
+"q_en": "The intensity of transmitted light when a polaroid sheet, placed between two crossed polaroids at 22.5° from the polarization axis of one of the polaroid, is (I₀ is the intensity of polarised light after passing through the first polaroid):",
+"q_hi": "दो क्रॉसित पोलरॉइडों के बीच, एक पोलरॉइड के ध्रुवण अक्ष से 22.5° पर एक पोलरॉइड शीट रखने पर पारगमित प्रकाश की तीव्रता है (I₀ पहले पोलरॉइड से निकलने के बाद ध्रुवित प्रकाश की तीव्रता है):",
+"o": [
+"I₀/2",
+"I₀/4",
+"I₀/8",
+"I₀/16"
+],
+"e_en": "Malus' law twice: I = I₀cos²22.5°·cos²(90° − 22.5°) = I₀cos²22.5°·sin²22.5° = (I₀/4)sin²45° = I₀/8.",
+"e_hi": "मैलस नियम दो बार: I = I₀cos²22.5°·sin²22.5° = (I₀/4)sin²45° = I₀/8।",
+"oh": [
+"I₀/2",
+"I₀/4",
+"I₀/8",
+"I₀/16"
+],
+"ans": [
+3
+]
+},
+{
+"n": 44,
+"sec": "Physics",
+"q_en": "Two identical point masses P and Q, suspended from two separate massless springs of spring constants k₁ and k₂ respectively, oscillate vertically. If their maximum speeds are the same, the ratio (A_Q/A_P) of the amplitude A_Q of mass Q to the amplitude A_P of mass P is:",
+"q_hi": "दो सर्वसम बिंदु द्रव्यमान P तथा Q क्रमशः स्प्रिंग नियतांक k₁ तथा k₂ वाली दो अलग द्रव्यमानरहित स्प्रिंगों से लटके हैं और ऊर्ध्वाधर दोलन करते हैं। यदि उनकी अधिकतम चालें समान हैं, तो Q के आयाम A_Q तथा P के आयाम A_P का अनुपात (A_Q/A_P) है:",
+"o": [
+"k₂/k₁",
+"k₁/k₂",
+"√(k₂/k₁)",
+"√(k₁/k₂)"
+],
+"e_en": "v_max = Aω = A√(k/m). Equal v_max and equal m ⇒ A ∝ 1/√k. A_Q/A_P = √(k₁/k₂).",
+"e_hi": "v_max = A√(k/m) समान ⇒ A ∝ 1/√k ⇒ A_Q/A_P = √(k₁/k₂)।",
+"oh": [
+"k₂/k₁",
+"k₁/k₂",
+"√(k₂/k₁)",
+"√(k₁/k₂)"
+],
+"ans": [
+4
+]
+},
+{
+"n": 45,
+"sec": "Physics",
+"q_en": "A pipe open at both ends has a fundamental frequency f in air. The pipe is now dipped vertically in a water drum to half of its length. The fundamental frequency of the air column is now equal to:",
+"q_hi": "दोनों सिरों पर खुले एक पाइप की वायु में मूल आवृत्ति f है। अब पाइप को पानी के ड्रम में उसकी आधी लंबाई तक ऊर्ध्वाधर डुबोया जाता है। अब वायु स्तंभ की मूल आवृत्ति है:",
+"o": [
+"f/2",
+"f",
+"3f/2",
+"2f"
+],
+"e_en": "Open pipe: f = v/2L. Half dipped ⇒ closed pipe of length L/2: f' = v/(4·L/2) = v/2L = f.",
+"e_hi": "खुला पाइप f = v/2L। आधा डुबोने पर L/2 लंबाई का बंद पाइप: f' = v/(4·L/2) = f।",
+"oh": [
+"f/2",
+"f",
+"3f/2",
+"2f"
+],
+"ans": [
+2
+]
+},
+{
+"n": 46,
+"sec": "Chemistry",
+"q_en": "The ratio of the wavelengths of the light absorbed by a Hydrogen atom when it undergoes n = 2 → n = 3 and n = 4 → n = 6 transitions, respectively, is",
+"q_hi": "हाइड्रोजन परमाणु द्वारा क्रमशः n = 2 → n = 3 तथा n = 4 → n = 6 संक्रमणों में अवशोषित प्रकाश की तरंगदैर्ध्यों का अनुपात है",
+"o": [
+"1/36",
+"1/16",
+"1/9",
+"1/4"
+],
+"e_en": "1/λ = R(1/n₁² − 1/n₂²). For 2→3: 1/4 − 1/9 = 5/36. For 4→6: 1/16 − 1/36 = 5/144. λ₁/λ₂ = (5/144)/(5/36) = 1/4.",
+"e_hi": "1/λ ∝ (1/n₁² − 1/n₂²)। 2→3: 5/36; 4→6: 5/144। λ₁/λ₂ = (5/144)/(5/36) = 1/4।",
+"oh": [
+"1/36",
+"1/16",
+"1/9",
+"1/4"
+],
+"ans": [
+4
+]
+},
+{
+"n": 47,
+"sec": "Chemistry",
+"q_en": "Which of the following statements are true? A. Unlike Ga that has a very high melting point, Cs has a very low melting point. B. On Pauling scale, the electronegativity values of N and Cl are not the same. C. Ar, K⁺, Cl⁻, Ca²⁺, and S²⁻ are all isoelectronic species. D. The correct order of the first ionization enthalpies of Na, Mg, Al, and Si is Si > Al > Mg > Na. E. The atomic radius of Cs is greater than that of Li and Rb. Choose the correct answer from the options given below:",
+"q_hi": "निम्न में से कौन-से कथन सत्य हैं? A. Ga जिसका गलनांक बहुत उच्च है, के विपरीत Cs का गलनांक बहुत निम्न है। B. पॉलिंग पैमाने पर N तथा Cl के विद्युतऋणात्मकता मान समान नहीं हैं। C. Ar, K⁺, Cl⁻, Ca²⁺ तथा S²⁻ सभी समइलेक्ट्रॉनिक स्पीशीज हैं। D. Na, Mg, Al तथा Si की प्रथम आयनन एन्थैल्पी का सही क्रम Si > Al > Mg > Na है। E. Cs की परमाणु त्रिज्या Li तथा Rb से अधिक है। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"A, B, and E only",
+"C and E only",
+"C and D only",
+"A, C, and E only"
+],
+"oh": [
+"केवल A, B तथा E",
+"केवल C तथा E",
+"केवल C तथा D",
+"केवल A, C तथा E"
+],
+"e_en": "A false: Ga itself has a very low m.p. (~30 °C). B false: both N and Cl have EN = 3.0. C true: all have 18 electrons. D false: Mg > Al (Mg 3s² is stable), correct order Si > Mg > Al > Na. E true: radius increases down the group, Cs > Rb > Li. Answer: C and E.",
+"e_hi": "A गलत: Ga का गलनांक बहुत कम (~30 °C)। B गलत: N व Cl दोनों का EN = 3.0। C सही: सभी में 18 इलेक्ट्रॉन। D गलत: सही क्रम Si > Mg > Al > Na। E सही: Cs > Rb > Li। उत्तर: C तथा E।",
+"ans": [
+2
+]
+},
+{
+"n": 48,
+"sec": "Chemistry",
+"q_en": "Match List I with List II. List I (Ion): A. Co²⁺ B. Mg²⁺ C. Pb²⁺ D. Al³⁺. List II (Group Number in Cation Analysis): I. Group-I II. Group-III III. Group-IV IV. Group-VI. Choose the correct answer from the options given below:",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I (आयन): A. Co²⁺ B. Mg²⁺ C. Pb²⁺ D. Al³⁺। सूची II (धनायन विश्लेषण में समूह संख्या): I. समूह-I II. समूह-III III. समूह-IV IV. समूह-VI। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-IV, C-I, D-II",
+"A-III, B-II, C-IV, D-I",
+"A-III, B-II, C-I, D-IV"
+],
+"e_en": "Co²⁺ – Group IV (sulphide in ammoniacal medium); Mg²⁺ – Group VI; Pb²⁺ – Group I (PbCl₂ with dil. HCl); Al³⁺ – Group III (hydroxide with NH₄Cl/NH₄OH). ⇒ A-III, B-IV, C-I, D-II.",
+"e_hi": "Co²⁺ – समूह IV; Mg²⁺ – समूह VI; Pb²⁺ – समूह I (PbCl₂); Al³⁺ – समूह III (Al(OH)₃)। ⇒ A-III, B-IV, C-I, D-II।",
+"oh": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-IV, C-I, D-II",
+"A-III, B-II, C-IV, D-I",
+"A-III, B-II, C-I, D-IV"
+],
+"ans": [
+2
+]
+},
+{
+"n": 49,
+"sec": "Chemistry",
+"fig": [
+11,
+290,
+520,
+1215,
+1265
+],
+"q_en": "Predict the major product 'P' in the following sequence of reactions: 1-methylcyclopentene → (i) HBr, benzoyl peroxide (ii) KCN (iii) Na(Hg)/C₂H₅OH → P (Major)",
+"q_hi": "निम्न अभिक्रिया अनुक्रम में मुख्य उत्पाद 'P' बताइए: 1-मेथिलसाइक्लोपेन्टीन → (i) HBr, बेन्ज़ॉयल परॉक्साइड (ii) KCN (iii) Na(Hg)/C₂H₅OH → P (मुख्य)",
+"o": [
+"(2-Methylcyclopentyl)methanamine [ring: CH₃ and CH₂NH₂ on adjacent carbons]",
+"(1-Methylcyclopentyl)methanamine [CH₃ and CH₂NH₂ on the same carbon]",
+"1-Isocyano-2-methylcyclopentane [CH₃ and –NC on adjacent carbons]",
+"1-Isocyano-1-methylcyclopentane [CH₃ and –NC on the same carbon]"
+],
+"oh": [
+"(2-मेथिलसाइक्लोपेन्टिल)मेथेनेमीन [CH₃ व CH₂NH₂ आसन्न कार्बनों पर]",
+"(1-मेथिलसाइक्लोपेन्टिल)मेथेनेमीन [CH₃ व CH₂NH₂ एक ही कार्बन पर]",
+"1-आइसोसायनो-2-मेथिलसाइक्लोपेन्टेन",
+"1-आइसोसायनो-1-मेथिलसाइक्लोपेन्टेन"
+],
+"e_en": "(i) HBr/peroxide: anti-Markovnikov (free radical) addition ⇒ Br goes to the less substituted ring carbon C-2 → 1-bromo-2-methylcyclopentane. (ii) KCN (SN2) ⇒ nitrile (–C≡N, not isocyanide). (iii) Na(Hg)/C₂H₅OH (Mendius reduction) ⇒ –CH₂NH₂. P = (2-methylcyclopentyl)methanamine.",
+"e_hi": "(i) HBr/परॉक्साइड: मार्कोनीकॉफ-विरोधी योग ⇒ Br कम प्रतिस्थापित C-2 पर। (ii) KCN ⇒ नाइट्राइल। (iii) Na(Hg)/C₂H₅OH (मेंडियस अपचयन) ⇒ –CH₂NH₂। P = (2-मेथिलसाइक्लोपेन्टिल)मेथेनेमीन।",
+"ans": [
+1
+]
+},
+{
+"n": 50,
+"sec": "Chemistry",
+"q_en": "Energy and radius of first Bohr orbit of He⁺ and Li²⁺ are [Given R_H = 2.18×10⁻¹⁸ J, a₀ = 52.9 pm]",
+"q_hi": "He⁺ तथा Li²⁺ की प्रथम बोर कक्षा की ऊर्जा तथा त्रिज्या हैं [R_H = 2.18×10⁻¹⁸ J, a₀ = 52.9 pm]",
+"o": [
+"E(Li²⁺) = −19.62×10⁻¹⁸ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −8.72×10⁻¹⁸ J; r(He⁺) = 26.4 pm",
+"E(Li²⁺) = −8.72×10⁻¹⁸ J; r(Li²⁺) = 26.4 pm; E(He⁺) = −19.62×10⁻¹⁸ J; r(He⁺) = 17.6 pm",
+"E(Li²⁺) = −19.62×10⁻¹⁶ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −8.72×10⁻¹⁶ J; r(He⁺) = 26.4 pm",
+"E(Li²⁺) = −8.72×10⁻¹⁶ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −19.62×10⁻¹⁶ J; r(He⁺) = 17.6 pm"
+],
+"e_en": "E₁ = −R_H·Z², r₁ = a₀/Z. Li²⁺ (Z = 3): E = −9 × 2.18×10⁻¹⁸ = −19.62×10⁻¹⁸ J, r = 52.9/3 = 17.6 pm. He⁺ (Z = 2): E = −4 × 2.18×10⁻¹⁸ = −8.72×10⁻¹⁸ J, r = 26.4 pm.",
+"e_hi": "E₁ = −R_H·Z², r₁ = a₀/Z। Li²⁺: −19.62×10⁻¹⁸ J, 17.6 pm; He⁺: −8.72×10⁻¹⁸ J, 26.4 pm।",
+"oh": [
+"E(Li²⁺) = −19.62×10⁻¹⁸ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −8.72×10⁻¹⁸ J; r(He⁺) = 26.4 pm",
+"E(Li²⁺) = −8.72×10⁻¹⁸ J; r(Li²⁺) = 26.4 pm; E(He⁺) = −19.62×10⁻¹⁸ J; r(He⁺) = 17.6 pm",
+"E(Li²⁺) = −19.62×10⁻¹⁶ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −8.72×10⁻¹⁶ J; r(He⁺) = 26.4 pm",
+"E(Li²⁺) = −8.72×10⁻¹⁶ J; r(Li²⁺) = 17.6 pm; E(He⁺) = −19.62×10⁻¹⁶ J; r(He⁺) = 17.6 pm"
+],
+"ans": [
+1
+]
+},
+{
+"n": 51,
+"sec": "Chemistry",
+"q_en": "Which of the following are paramagnetic? A. [NiCl₄]²⁻ B. Ni(CO)₄ C. [Ni(CN)₄]²⁻ D. [Ni(H₂O)₆]²⁺ E. Ni(PPh₃)₄. Choose the correct answer from the options given below:",
+"q_hi": "निम्न में से कौन-से अनुचुंबकीय हैं? A. [NiCl₄]²⁻ B. Ni(CO)₄ C. [Ni(CN)₄]²⁻ D. [Ni(H₂O)₆]²⁺ E. Ni(PPh₃)₄। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"A and C only",
+"B and E only",
+"A and D only",
+"A, D and E only"
+],
+"oh": [
+"केवल A तथा C",
+"केवल B तथा E",
+"केवल A तथा D",
+"केवल A, D तथा E"
+],
+"e_en": "[NiCl₄]²⁻: Ni²⁺ d⁸, weak-field Cl⁻, sp³ tetrahedral, 2 unpaired ⇒ paramagnetic. [Ni(H₂O)₆]²⁺: d⁸ octahedral, 2 unpaired ⇒ paramagnetic. [Ni(CN)₄]²⁻: dsp² square planar, diamagnetic. Ni(CO)₄ and Ni(PPh₃)₄: Ni(0) d¹⁰, diamagnetic. Answer: A and D.",
+"e_hi": "[NiCl₄]²⁻ (sp³, 2 अयुग्मित) तथा [Ni(H₂O)₆]²⁺ (d⁸ अष्टफलकीय, 2 अयुग्मित) अनुचुंबकीय। [Ni(CN)₄]²⁻ (dsp²), Ni(CO)₄, Ni(PPh₃)₄ (d¹⁰) प्रतिचुंबकीय।",
+"ans": [
+3
+]
+},
+{
+"n": 52,
+"sec": "Chemistry",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: Like nitrogen that can form ammonia, arsenic can form arsine. Statement II: Antimony cannot form antimony pentoxide. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: जैसे नाइट्रोजन अमोनिया बनाता है, वैसे ही आर्सेनिक आर्सीन बना सकता है। कथन II: एंटीमनी, एंटीमनी पेन्टॉक्साइड नहीं बना सकता। उपरोक्त कथनों के आलोक में नीचे दिए विकल्पों में से सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Statement I correct: all group-15 elements form hydrides EH₃ (NH₃, PH₃, AsH₃ – arsine). Statement II incorrect: Sb forms Sb₂O₅ (and Sb₂O₃); the +5 state is still accessible for Sb.",
+"e_hi": "कथन I सही: समूह-15 के सभी तत्व EH₃ बनाते हैं (AsH₃ – आर्सीन)। कथन II गलत: Sb, Sb₂O₅ बनाता है।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+3
+]
+},
+{
+"n": 53,
+"sec": "Chemistry",
+"q_en": "Which among the following electronic configurations belong to main group elements? A. [Ne]3s¹ B. [Ar]3d³4s² C. [Kr]4d¹⁰5s²5p⁵ D. [Ar]3d¹⁰4s¹ E. [Rn]5f⁰6d²7s². Choose the correct answer from the option given below:",
+"q_hi": "निम्न में से कौन-से इलेक्ट्रॉनिक विन्यास मुख्य समूह तत्वों के हैं? A. [Ne]3s¹ B. [Ar]3d³4s² C. [Kr]4d¹⁰5s²5p⁵ D. [Ar]3d¹⁰4s¹ E. [Rn]5f⁰6d²7s²। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"B and E only",
+"A and C only",
+"D and E only",
+"A, C and D only"
+],
+"oh": [
+"केवल B तथा E",
+"केवल A तथा C",
+"केवल D तथा E",
+"केवल A, C तथा D"
+],
+"e_en": "Main group = s- and p-block. A (Na, s-block) and C (I, p-block) are main group. B (V), D (Cu, group 11, d-block) and E (Th) are transition/inner-transition. Answer: A and C.",
+"e_hi": "मुख्य समूह = s तथा p ब्लॉक। A (Na) तथा C (I) मुख्य समूह; B (V), D (Cu) d-ब्लॉक, E (Th) f-ब्लॉक।",
+"ans": [
+2
+]
+},
+{
+"n": 54,
+"sec": "Chemistry",
+"q_en": "Dalton's Atomic theory could not explain which of the following?",
+"q_hi": "डाल्टन का परमाणु सिद्धांत निम्न में से किसकी व्याख्या नहीं कर सका?",
+"o": [
+"Law of conservation of mass",
+"Law of constant proportion",
+"Law of multiple proportion",
+"Law of gaseous volume"
+],
+"oh": [
+"द्रव्यमान संरक्षण का नियम",
+"स्थिर अनुपात का नियम",
+"गुणित अनुपात का नियम",
+"गैसीय आयतन का नियम"
+],
+"e_en": "Dalton's theory explained the laws of conservation of mass, constant proportions and multiple proportions. It could not explain Gay-Lussac's law of gaseous volumes (explained later by Avogadro's hypothesis of molecules).",
+"e_hi": "डाल्टन सिद्धांत द्रव्यमान संरक्षण, स्थिर अनुपात तथा गुणित अनुपात के नियमों की व्याख्या करता है, पर गे-लुसाक के गैसीय आयतन नियम की नहीं (अवोगाद्रो परिकल्पना से समझाया गया)।",
+"ans": [
+4
+]
+},
+{
+"n": 55,
+"sec": "Chemistry",
+"q_en": "Consider the following compounds: KO₂, H₂O₂ and H₂SO₄. The oxidation states of the underlined elements (K in KO₂, O in H₂O₂ and S in H₂SO₄) in them are, respectively,",
+"q_hi": "निम्न यौगिकों पर विचार कीजिए: KO₂, H₂O₂ तथा H₂SO₄। रेखांकित तत्वों (KO₂ में K, H₂O₂ में O तथा H₂SO₄ में S) की ऑक्सीकरण अवस्थाएँ क्रमशः हैं,",
+"o": [
+"+1, −1, and +6",
+"+2, −2, and +6",
+"+1, −2, and +4",
+"+4, −4, and +6"
+],
+"e_en": "KO₂ is potassium superoxide (K⁺O₂⁻) ⇒ K = +1. H₂O₂ is a peroxide ⇒ O = −1. H₂SO₄: 2(+1) + S + 4(−2) = 0 ⇒ S = +6.",
+"e_hi": "KO₂ सुपरऑक्साइड ⇒ K = +1; H₂O₂ परॉक्साइड ⇒ O = −1; H₂SO₄ में S = +6।",
+"oh": [
+"+1, −1, and +6",
+"+2, −2, and +6",
+"+1, −2, and +4",
+"+4, −4, and +6"
+],
+"ans": [
+1
+]
+},
+{
+"n": 56,
+"sec": "Chemistry",
+"q_en": "If the half-life (t₁/₂) for a first order reaction is 1 minute, then the time required for 99.9% completion of the reaction is closest to:",
+"q_hi": "यदि एक प्रथम कोटि अभिक्रिया का अर्धायु काल (t₁/₂) 1 मिनट है, तो अभिक्रिया के 99.9% पूर्ण होने में लगा समय लगभग है:",
+"o": [
+"2 minutes",
+"4 minutes",
+"5 minutes",
+"10 minutes"
+],
+"oh": [
+"2 मिनट",
+"4 मिनट",
+"5 मिनट",
+"10 मिनट"
+],
+"e_en": "t(99.9%) = (2.303/k) log(1000) = (2.303 × 3/0.693) t₁/₂ ≈ 9.97 t₁/₂ ≈ 10 minutes.",
+"e_hi": "t(99.9%) = (2.303/k) log1000 ≈ 10 t₁/₂ = 10 मिनट।",
+"ans": [
+4
+]
+},
+{
+"n": 57,
+"sec": "Chemistry",
+"q_en": "The correct order of the wavelength of light absorbed by the following complexes is, A. [Co(NH₃)₆]³⁺ B. [Co(CN)₆]³⁻ C. [Cu(H₂O)₄]²⁺ D. [Ti(H₂O)₆]³⁺. Choose the correct answer from the options given below:",
+"q_hi": "निम्न संकुलों द्वारा अवशोषित प्रकाश की तरंगदैर्ध्य का सही क्रम है, A. [Co(NH₃)₆]³⁺ B. [Co(CN)₆]³⁻ C. [Cu(H₂O)₄]²⁺ D. [Ti(H₂O)₆]³⁺। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"B < D < A < C",
+"B < A < D < C",
+"C < D < A < B",
+"C < A < D < B"
+],
+"e_en": "Larger Δ (CFSE) ⇒ shorter wavelength absorbed. CN⁻ > NH₃ > H₂O in field strength; Co³⁺ complexes have large Δ. [Co(CN)₆]³⁻ largest Δ (smallest λ), then [Co(NH₃)₆]³⁺, then [Ti(H₂O)₆]³⁺ (~500 nm), and [Cu(H₂O)₄]²⁺ absorbs the longest λ (~800 nm). Order: B < A < D < C.",
+"e_hi": "Δ अधिक ⇒ अवशोषित λ कम। [Co(CN)₆]³⁻ (सबसे कम λ) < [Co(NH₃)₆]³⁺ < [Ti(H₂O)₆]³⁺ < [Cu(H₂O)₄]²⁺ (सबसे अधिक λ)। B < A < D < C।",
+"oh": [
+"B < D < A < C",
+"B < A < D < C",
+"C < D < A < B",
+"C < A < D < B"
+],
+"ans": [
+2
+]
+},
+{
+"n": 58,
+"sec": "Chemistry",
+"q_en": "Which one of the following compounds can exist as cis-trans isomers?",
+"q_hi": "निम्न में से कौन-सा यौगिक समपक्ष-विपक्ष (cis-trans) समावयवों के रूप में रह सकता है?",
+"o": [
+"Pent-1-ene",
+"2-Methylhex-2-ene",
+"1,1-Dimethylcyclopropane",
+"1,2-Dimethylcyclohexane"
+],
+"oh": [
+"पेन्ट-1-ईन",
+"2-मेथिलहेक्स-2-ईन",
+"1,1-डाइमेथिलसाइक्लोप्रोपेन",
+"1,2-डाइमेथिलसाइक्लोहेक्सेन"
+],
+"e_en": "Geometrical isomerism needs two different groups on each of the two restricted carbons. Pent-1-ene (=CH₂) and 2-methylhex-2-ene (C-2 has two CH₃) fail; 1,1-dimethylcyclopropane has both CH₃ on one carbon. 1,2-Dimethylcyclohexane has CH₃ on two ring carbons ⇒ cis and trans forms.",
+"e_hi": "ज्यामितीय समावयवता हेतु दोनों प्रतिबंधित कार्बनों पर भिन्न समूह चाहिए। 1,2-डाइमेथिलसाइक्लोहेक्सेन में दो वलय कार्बनों पर CH₃ ⇒ cis व trans। अन्य विकल्पों में यह शर्त पूरी नहीं होती।",
+"ans": [
+4
+]
+},
+{
+"n": 59,
+"sec": "Chemistry",
+"q_en": "Phosphoric acid ionizes in three steps with their ionization constant values Ka₁, Ka₂ and Ka₃, respectively, while K is the overall ionization constant. Which of the following statements are true? A. log K = log Ka₁ + log Ka₂ + log Ka₃ B. H₃PO₄ is a stronger acid than H₂PO₄⁻ and HPO₄²⁻. C. Ka₁ > Ka₂ > Ka₃ D. Ka₁ = (Ka₃ + Ka₂)/2. Choose the correct answer from the options given below:",
+"q_hi": "फॉस्फोरिक अम्ल तीन चरणों में आयनित होता है जिनके आयनन स्थिरांक क्रमशः Ka₁, Ka₂ तथा Ka₃ हैं, जबकि K समग्र आयनन स्थिरांक है। निम्न में से कौन-से कथन सत्य हैं? A. log K = log Ka₁ + log Ka₂ + log Ka₃ B. H₃PO₄, H₂PO₄⁻ तथा HPO₄²⁻ से प्रबल अम्ल है। C. Ka₁ > Ka₂ > Ka₃ D. Ka₁ = (Ka₃ + Ka₂)/2। नीचे दिए विकल्पों में से सही उत्तर चुनिए:",
+"o": [
+"A and B only",
+"A and C only",
+"B, C and D only",
+"A, B and C only"
+],
+"oh": [
+"केवल A तथा B",
+"केवल A तथा C",
+"केवल B, C तथा D",
+"केवल A, B तथा C"
+],
+"e_en": "K = Ka₁·Ka₂·Ka₃ ⇒ log K = sum of logs (A true). Removing H⁺ from an increasingly negative species is harder ⇒ Ka₁ > Ka₂ > Ka₃ (C true) and H₃PO₄ is the strongest acid (B true). D has no basis. Answer: A, B and C.",
+"e_hi": "K = Ka₁Ka₂Ka₃ ⇒ A सत्य। ऋणात्मक स्पीशीज से H⁺ हटाना कठिन ⇒ Ka₁ > Ka₂ > Ka₃ (C) तथा H₃PO₄ सबसे प्रबल (B)। D निराधार।",
+"ans": [
+4
+]
+},
+{
+"n": 60,
+"sec": "Chemistry",
+"q_en": "Which one of the following reactions does NOT give benzene as the product?",
+"q_hi": "निम्न में से कौन-सी अभिक्रिया उत्पाद के रूप में बेंज़ीन नहीं देती?",
+"o": [
+"Sodium benzoate (C₆H₅COONa) + sodalime, heat",
+"n-Hexane, Mo₂O₃, 773 K, 10–20 atm",
+"H–C≡C–H passed through red hot iron tube at 873 K",
+"Benzenediazonium chloride (C₆H₅N₂⁺Cl⁻) + H₂O, warm"
+],
+"oh": [
+"सोडियम बेन्ज़ोएट + सोडालाइम, गर्म",
+"n-हेक्सेन, Mo₂O₃, 773 K, 10–20 atm",
+"एथाइन को 873 K पर लाल तप्त लोहे की नली से प्रवाहित करना",
+"बेन्ज़ीनडाइएज़ोनियम क्लोराइड + H₂O, गुनगुना"
+],
+"e_en": "(1) Decarboxylation gives benzene. (2) Aromatisation of n-hexane gives benzene. (3) Cyclic trimerisation of ethyne gives benzene. (4) Warming a diazonium salt with water gives phenol (C₆H₅OH + N₂ + HCl), not benzene.",
+"e_hi": "(1) विकार्बोक्सिलन से बेंज़ीन, (2) ऐरोमैटीकरण से बेंज़ीन, (3) एथाइन के त्रिलकीकरण से बेंज़ीन। (4) डाइएज़ोनियम लवण + गुनगुना जल ⇒ फीनॉल।",
+"ans": [
+4
+]
+},
+{
+"n": 61,
+"sec": "Chemistry",
+"q_en": "If the molar conductivity (Λm) of a 0.050 mol L⁻¹ solution of a monobasic weak acid is 90 S cm² mol⁻¹, its extent (degree) of dissociation will be [Assume λ°₊ = 349.6 S cm² mol⁻¹ and λ°₋ = 50.4 S cm² mol⁻¹.]",
+"q_hi": "यदि एक एकक्षारकी दुर्बल अम्ल के 0.050 mol L⁻¹ विलयन की मोलर चालकता (Λm) 90 S cm² mol⁻¹ है, तो इसकी वियोजन की मात्रा होगी [λ°₊ = 349.6 S cm² mol⁻¹ तथा λ°₋ = 50.4 S cm² mol⁻¹ मानें।]",
+"o": [
+"0.115",
+"0.125",
+"0.225",
+"0.215"
+],
+"e_en": "Λ°m = 349.6 + 50.4 = 400 S cm² mol⁻¹ (Kohlrausch). α = Λm/Λ°m = 90/400 = 0.225.",
+"e_hi": "Λ°m = 349.6 + 50.4 = 400। α = 90/400 = 0.225।",
+"oh": [
+"0.115",
+"0.125",
+"0.225",
+"0.215"
+],
+"ans": [
+3
+]
+},
+{
+"n": 62,
+"sec": "Chemistry",
+"o": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"q_en": "Given below are two statements: Statement I: A hypothetical diatomic molecule with bond order zero is quite stable. Statement II: As bond order increases, the bond length increases. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: आबंध कोटि शून्य वाला एक काल्पनिक द्विपरमाणुक अणु काफी स्थायी होता है। कथन II: आबंध कोटि बढ़ने पर आबंध लंबाई बढ़ती है। उपरोक्त कथनों के आलोक में सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Bond order zero means no net bonding (e.g. He₂) ⇒ the molecule does not exist/unstable — Statement I false. Bond length is inversely related to bond order (N≡N shorter than N=N) — Statement II false.",
+"e_hi": "आबंध कोटि शून्य ⇒ अणु अस्तित्व में नहीं (He₂) — कथन I असत्य। आबंध कोटि बढ़ने पर आबंध लंबाई घटती है — कथन II असत्य।",
+"oh": [
+"कथन I तथा कथन II दोनों सत्य हैं",
+"कथन I तथा कथन II दोनों असत्य हैं",
+"कथन I सत्य है पर कथन II असत्य है",
+"कथन I असत्य है पर कथन II सत्य है"
+],
+"ans": [
+2
+]
+},
+{
+"n": 63,
+"sec": "Chemistry",
+"q_en": "Out of the following complex compounds, which of the compound will be having the minimum conductance in solution?",
+"q_hi": "निम्न संकुल यौगिकों में से किसकी विलयन में चालकता न्यूनतम होगी?",
+"o": [
+"[Co(NH₃)₃Cl₃]",
+"[Co(NH₃)₄Cl₂]",
+"[Co(NH₃)₆]Cl₃",
+"[Co(NH₃)₅Cl]Cl"
+],
+"e_en": "Conductance depends on the number of ions produced. [Co(NH₃)₃Cl₃] and [Co(NH₃)₄Cl₂] (as written, neutral – no counter ion) give no ions ⇒ minimum conductance. [Co(NH₃)₆]Cl₃ gives 4 ions, [Co(NH₃)₅Cl]Cl gives 2 ions. NTA's final key accepts both (1) and (2).",
+"e_hi": "चालकता आयनों की संख्या पर निर्भर। [Co(NH₃)₃Cl₃] तथा लिखे रूप में [Co(NH₃)₄Cl₂] दोनों उदासीन ⇒ कोई आयन नहीं ⇒ न्यूनतम चालकता। NTA अंतिम कुंजी में (1) व (2) दोनों सही।",
+"oh": [
+"[Co(NH₃)₃Cl₃]",
+"[Co(NH₃)₄Cl₂]",
+"[Co(NH₃)₆]Cl₃",
+"[Co(NH₃)₅Cl]Cl"
+],
+"ans": [
+1,
+2
+]
+},
+{
+"n": 64,
+"sec": "Chemistry",
+"q_en": "Match List-I with List-II. List-I: A. XeO₃ B. XeF₂ C. XeOF₄ D. XeF₆. List-II: I. sp³d; linear II. sp³; pyramidal III. sp³d³; distorted octahedral IV. sp³d²; square pyramidal. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. XeO₃ B. XeF₂ C. XeOF₄ D. XeF₆। सूची-II: I. sp³d; रैखिक II. sp³; पिरामिडी III. sp³d³; विकृत अष्टफलकीय IV. sp³d²; वर्ग पिरामिडी। सही उत्तर चुनिए:",
+"o": [
+"A-II, B-I, C-IV, D-III",
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-II, C-III, D-I",
+"A-IV, B-II, C-I, D-III"
+],
+"e_en": "XeO₃: 3 bp + 1 lp ⇒ sp³, pyramidal. XeF₂: 2 bp + 3 lp ⇒ sp³d, linear. XeOF₄: 5 bp + 1 lp ⇒ sp³d², square pyramidal. XeF₆: 6 bp + 1 lp ⇒ sp³d³, distorted octahedral. ⇒ A-II, B-I, C-IV, D-III.",
+"e_hi": "XeO₃ sp³ पिरामिडी; XeF₂ sp³d रैखिक; XeOF₄ sp³d² वर्ग पिरामिडी; XeF₆ sp³d³ विकृत अष्टफलकीय।",
+"oh": [
+"A-II, B-I, C-IV, D-III",
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-II, C-III, D-I",
+"A-IV, B-II, C-I, D-III"
+],
+"ans": [
+1
+]
+},
+{
+"n": 65,
+"sec": "Chemistry",
+"fig": "q65",
+"q_en": "C(s) + 2H₂(g) → CH₄(g); ΔH = −74.8 kJ mol⁻¹. Which of the following diagrams gives an accurate representation of the above reaction? [R → reactants; P → products]",
+"q_hi": "C(s) + 2H₂(g) → CH₄(g); ΔH = −74.8 kJ mol⁻¹। निम्न में से कौन-सा आरेख उपरोक्त अभिक्रिया का सही निरूपण करता है? [R → अभिकारक; P → उत्पाद]",
+"o": [
+"Diagram (1): P lies 74.8 kJ mol⁻¹ below R (gap marked between R and P levels)",
+"Diagram (2): P lies above R; 74.8 marked from peak to P",
+"Diagram (3): P lies below R; 74.8 marked as height of the barrier above R",
+"Diagram (4): P lies 74.8 kJ mol⁻¹ above R"
+],
+"oh": [
+"आरेख (1): P, R से 74.8 kJ mol⁻¹ नीचे (R व P स्तरों के बीच अंतर)",
+"आरेख (2): P, R से ऊपर; 74.8 शिखर से P तक",
+"आरेख (3): P, R से नीचे; 74.8 को R से ऊपर अवरोध की ऊँचाई दर्शाया",
+"आरेख (4): P, R से 74.8 kJ mol⁻¹ ऊपर"
+],
+"e_en": "ΔH is negative (exothermic) ⇒ products lie below reactants and ΔH equals the energy difference between the R and P levels (not the activation barrier). Only diagram (1) shows 74.8 kJ mol⁻¹ as the R–P gap with P lower.",
+"e_hi": "ΔH ऋणात्मक (ऊष्माक्षेपी) ⇒ P, R से नीचे तथा ΔH = R व P स्तरों का अंतर (सक्रियण अवरोध नहीं)। केवल आरेख (1) सही।",
+"ans": [
+1
+]
+},
+{
+"n": 66,
+"sec": "Chemistry",
+"q_en": "Match List-I with List-II. List-I (Example): A. Humidity B. Alloys C. Amalgams D. Smoke. List-II (Type of Solution): I. Solid in solid II. Liquid in gas III. Solid in gas IV. Liquid in solid. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I (उदाहरण): A. आर्द्रता B. मिश्रधातु C. अमलगम D. धुआँ। सूची-II (विलयन का प्रकार): I. ठोस में ठोस II. गैस में द्रव III. गैस में ठोस IV. ठोस में द्रव। सही उत्तर चुनिए:",
+"o": [
+"A-II, B-IV, C-I, D-III",
+"A-II, B-I, C-IV, D-III",
+"A-III, B-I, C-IV, D-II",
+"A-III, B-II, C-I, D-IV"
+],
+"e_en": "Humidity: water (liquid) in air (gas) – II. Alloys: solid in solid – I. Amalgam (Hg in Na/metal): liquid in solid – IV. Smoke: solid particles in gas – III. ⇒ A-II, B-I, C-IV, D-III.",
+"e_hi": "आर्द्रता – गैस में द्रव (II); मिश्रधातु – ठोस में ठोस (I); अमलगम – ठोस में द्रव (IV); धुआँ – गैस में ठोस (III)।",
+"oh": [
+"A-II, B-IV, C-I, D-III",
+"A-II, B-I, C-IV, D-III",
+"A-III, B-I, C-IV, D-II",
+"A-III, B-II, C-I, D-IV"
+],
+"ans": [
+2
+]
+},
+{
+"n": 67,
+"sec": "Chemistry",
+"q_en": "The correct order of decreasing basic strength of the given amines is:",
+"q_hi": "दी गई ऐमीनों की क्षारकीय प्रबलता का घटता सही क्रम है:",
+"o": [
+"N-methylaniline > benzenamine > ethanamine > N-ethylethanamine",
+"N-ethylethanamine > ethanamine > benzenamine > N-methylaniline",
+"N-ethylethanamine > ethanamine > N-methylaniline > benzenamine",
+"benzenamine > ethanamine > N-methylaniline > N-ethylethanamine"
+],
+"oh": [
+"N-मेथिलऐनिलीन > बेन्ज़ीनेमीन > एथेनेमीन > N-एथिलएथेनेमीन",
+"N-एथिलएथेनेमीन > एथेनेमीन > बेन्ज़ीनेमीन > N-मेथिलऐनिलीन",
+"N-एथिलएथेनेमीन > एथेनेमीन > N-मेथिलऐनिलीन > बेन्ज़ीनेमीन",
+"बेन्ज़ीनेमीन > एथेनेमीन > N-मेथिलऐनिलीन > N-एथिलएथेनेमीन"
+],
+"e_en": "Aliphatic amines are stronger bases than aryl amines (lone pair delocalised into the ring). Among aliphatic, the 2° amine (C₂H₅)₂NH > 1° C₂H₅NH₂ (+I effect, aqueous). Among aryl, N-methylaniline > aniline (+I of CH₃). Order: N-ethylethanamine > ethanamine > N-methylaniline > benzenamine.",
+"e_hi": "ऐलिफैटिक ऐमीन, ऐरिल ऐमीनों से प्रबल क्षारक। (C₂H₅)₂NH > C₂H₅NH₂; ऐरिल में N-मेथिलऐनिलीन > ऐनिलीन (CH₃ का +I)।",
+"ans": [
+3
+]
+},
+{
+"n": 68,
+"sec": "Chemistry",
+"q_en": "Among the following, choose the ones with equal number of atoms. A. 212 g of Na₂CO₃(s) [molar mass = 106 g] B. 248 g of Na₂O(s) [molar mass = 62 g] C. 240 g of NaOH(s) [molar mass = 40 g] D. 12 g of H₂(g) [molar mass = 2 g] E. 220 g of CO₂(g) [molar mass = 44 g]. Choose the correct answer from the options given below:",
+"q_hi": "निम्न में से समान परमाणु संख्या वाले चुनिए। A. 212 g Na₂CO₃(s) [मोलर द्रव्यमान = 106 g] B. 248 g Na₂O(s) [62 g] C. 240 g NaOH(s) [40 g] D. 12 g H₂(g) [2 g] E. 220 g CO₂(g) [44 g]। सही उत्तर चुनिए:",
+"o": [
+"A, B, and C only",
+"A, B, and D only",
+"B, C, and D only",
+"B, D, and E only"
+],
+"oh": [
+"केवल A, B तथा C",
+"केवल A, B तथा D",
+"केवल B, C तथा D",
+"केवल B, D तथा E"
+],
+"e_en": "Moles of atoms: A 2 mol × 6 = 12; B 4 mol × 3 = 12; C 6 mol × 3 = 18; D 6 mol × 2 = 12; E 5 mol × 3 = 15. Equal (12 Nₐ atoms): A, B and D.",
+"e_hi": "परमाणु मोल: A 2×6 = 12; B 4×3 = 12; C 6×3 = 18; D 6×2 = 12; E 5×3 = 15। समान: A, B, D।",
+"ans": [
+2
+]
+},
+{
+"n": 69,
+"sec": "Chemistry",
+"q_en": "Match List I with List II. List I (Name of Vitamin): A. Vitamin B₁₂ B. Vitamin D C. Vitamin B₂ D. Vitamin B₆. List II (Deficiency disease): I. Cheilosis II. Convulsions III. Rickets IV. Pernicious anaemia. Choose the correct answer from the options given below:",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I (विटामिन): A. विटामिन B₁₂ B. विटामिन D C. विटामिन B₂ D. विटामिन B₆। सूची II (अपूर्णता रोग): I. कीलोसिस II. ऐंठन III. रिकेट्स IV. प्रणाशी रक्ताल्पता। सही उत्तर चुनिए:",
+"o": [
+"A-I, B-III, C-II, D-IV",
+"A-IV, B-III, C-I, D-II",
+"A-II, B-III, C-I, D-IV",
+"A-IV, B-III, C-II, D-I"
+],
+"e_en": "B₁₂ – pernicious anaemia; D – rickets; B₂ (riboflavin) – cheilosis; B₆ (pyridoxine) – convulsions. ⇒ A-IV, B-III, C-I, D-II.",
+"e_hi": "B₁₂ – प्रणाशी रक्ताल्पता; D – रिकेट्स; B₂ – कीलोसिस; B₆ – ऐंठन।",
+"oh": [
+"A-I, B-III, C-II, D-IV",
+"A-IV, B-III, C-I, D-II",
+"A-II, B-III, C-I, D-IV",
+"A-IV, B-III, C-II, D-I"
+],
+"ans": [
+2
+]
+},
+{
+"n": 70,
+"sec": "Chemistry",
+"q_en": "The correct order of decreasing acidity of the following aliphatic acids is:",
+"q_hi": "निम्न ऐलिफैटिक अम्लों की अम्लता का घटता सही क्रम है:",
+"o": [
+"(CH₃)₃CCOOH > (CH₃)₂CHCOOH > CH₃COOH > HCOOH",
+"CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH > HCOOH",
+"HCOOH > CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH",
+"HCOOH > (CH₃)₃CCOOH > (CH₃)₂CHCOOH > CH₃COOH"
+],
+"e_en": "Alkyl groups (+I) destabilise the carboxylate ion and decrease acidity; more alkyl groups ⇒ weaker acid. HCOOH (no alkyl) is strongest. Order: HCOOH > CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH.",
+"e_hi": "ऐल्किल समूह (+I) कार्बोक्सिलेट आयन को अस्थायी करते हैं ⇒ अम्लता घटती है। HCOOH > CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH।",
+"oh": [
+"(CH₃)₃CCOOH > (CH₃)₂CHCOOH > CH₃COOH > HCOOH",
+"CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH > HCOOH",
+"HCOOH > CH₃COOH > (CH₃)₂CHCOOH > (CH₃)₃CCOOH",
+"HCOOH > (CH₃)₃CCOOH > (CH₃)₂CHCOOH > CH₃COOH"
+],
+"ans": [
+3
+]
+},
+{
+"n": 71,
+"sec": "Chemistry",
+"o": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"q_en": "Given below are two statements: Statement I: Ferromagnetism is considered as an extreme form of paramagnetism. Statement II: The number of unpaired electrons in a Cr²⁺ ion (Z = 24) is the same as that of a Nd³⁺ ion (Z = 60). In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: लौहचुंबकत्व को अनुचुंबकत्व का चरम रूप माना जाता है। कथन II: Cr²⁺ आयन (Z = 24) में अयुग्मित इलेक्ट्रॉनों की संख्या Nd³⁺ आयन (Z = 60) के समान है। सही उत्तर चुनिए:",
+"e_en": "Statement I true (NCERT: ferromagnetism is an extreme form of paramagnetism). Statement II false: Cr²⁺ = [Ar]3d⁴ ⇒ 4 unpaired; Nd³⁺ = [Xe]4f³ ⇒ 3 unpaired.",
+"e_hi": "कथन I सत्य। कथन II असत्य: Cr²⁺ (3d⁴) में 4, Nd³⁺ (4f³) में 3 अयुग्मित इलेक्ट्रॉन।",
+"oh": [
+"कथन I तथा कथन II दोनों सत्य हैं",
+"कथन I तथा कथन II दोनों असत्य हैं",
+"कथन I सत्य है पर कथन II असत्य है",
+"कथन I असत्य है पर कथन II सत्य है"
+],
+"ans": [
+3
+]
+},
+{
+"n": 72,
+"sec": "Chemistry",
+"q_en": "Match List I with List II. List I (Mixture): A. CHCl₃ + C₆H₅NH₂ B. Crude oil in petroleum industry C. Glycerol from spent-lye D. Aniline – water. List II (Method of Separation): I. Distillation under reduced pressure II. Steam distillation III. Fractional distillation IV. Simple distillation. Choose the correct answer from the options given below:",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I (मिश्रण): A. CHCl₃ + C₆H₅NH₂ B. पेट्रोलियम उद्योग में कच्चा तेल C. स्पेंट-लाई से ग्लिसरॉल D. ऐनिलीन – जल। सूची II (पृथक्करण विधि): I. कम दाब पर आसवन II. भाप आसवन III. प्रभाजी आसवन IV. साधारण आसवन। सही उत्तर चुनिए:",
+"o": [
+"A-IV, B-III, C-I, D-II",
+"A-IV, B-III, C-II, D-I",
+"A-III, B-IV, C-I, D-II",
+"A-III, B-IV, C-II, D-I"
+],
+"e_en": "CHCl₃ (b.p. 334 K) and aniline (457 K) differ widely in b.p. ⇒ simple distillation (IV). Crude oil fractions ⇒ fractional distillation (III). Glycerol decomposes at its b.p. ⇒ distillation under reduced pressure (I). Aniline–water (steam volatile, immiscible) ⇒ steam distillation (II).",
+"e_hi": "CHCl₃ + ऐनिलीन – साधारण आसवन; कच्चा तेल – प्रभाजी आसवन; ग्लिसरॉल – कम दाब पर आसवन; ऐनिलीन–जल – भाप आसवन।",
+"oh": [
+"A-IV, B-III, C-I, D-II",
+"A-IV, B-III, C-II, D-I",
+"A-III, B-IV, C-I, D-II",
+"A-III, B-IV, C-II, D-I"
+],
+"ans": [
+1
+]
+},
+{
+"n": 73,
+"sec": "Chemistry",
+"q_en": "For the reaction A(g) ⇌ 2B(g), the backward reaction rate constant is higher than the forward reaction rate constant by a factor of 2500, at 1000 K. [Given: R = 0.0831 L atm mol⁻¹ K⁻¹] Kp for the reaction at 1000 K is",
+"q_hi": "अभिक्रिया A(g) ⇌ 2B(g) के लिए 1000 K पर पश्च अभिक्रिया का वेग स्थिरांक अग्र अभिक्रिया के वेग स्थिरांक से 2500 गुना अधिक है। [R = 0.0831 L atm mol⁻¹ K⁻¹] 1000 K पर अभिक्रिया का Kp है",
+"o": [
+"83.1",
+"2.077 × 10⁵",
+"0.033",
+"0.021"
+],
+"e_en": "Kc = k_f/k_b = 1/2500 = 4×10⁻⁴. Δn_g = 2 − 1 = 1 ⇒ Kp = Kc(RT) = 4×10⁻⁴ × 0.0831 × 1000 = 0.0332 ≈ 0.033.",
+"e_hi": "Kc = 1/2500 = 4×10⁻⁴; Δn = 1 ⇒ Kp = Kc·RT = 4×10⁻⁴ × 83.1 ≈ 0.033।",
+"oh": [
+"83.1",
+"2.077 × 10⁵",
+"0.033",
+"0.021"
+],
+"ans": [
+3
+]
+},
+{
+"n": 74,
+"sec": "Chemistry",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: Benzenediazonium salt is prepared by the reaction of aniline with nitrous acid at 273–278 K. It decomposes easily in the dry state. Statement II: Insertion of iodine into the benzene ring is difficult and hence iodobenzene is prepared through the reaction of benzenediazonium salt with KI. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: बेन्ज़ीनडाइएज़ोनियम लवण ऐनिलीन की नाइट्रस अम्ल से 273–278 K पर अभिक्रिया से बनाया जाता है। यह शुष्क अवस्था में आसानी से विघटित होता है। कथन II: बेंज़ीन वलय में आयोडीन का प्रवेश कठिन है, अतः आयोडोबेंज़ीन बेन्ज़ीनडाइएज़ोनियम लवण की KI से अभिक्रिया द्वारा बनाया जाता है। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Both correct. Diazotisation is done at 273–278 K; dry diazonium salts are unstable/explosive. Direct iodination is reversible (HI reduces the product), so iodobenzene is made from ArN₂⁺ + KI.",
+"e_hi": "दोनों सही। डाइएज़ोटीकरण 273–278 K पर; शुष्क लवण अस्थायी। सीधा आयोडीनीकरण उत्क्रमणीय, अतः ArN₂⁺ + KI से आयोडोबेंज़ीन।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 75,
+"sec": "Chemistry",
+"q_en": "How many products (including stereoisomers) are expected from monochlorination of the following compound? (CH₃)₂CH–CH₂–CH₃ (2-methylbutane)",
+"q_hi": "निम्न यौगिक (CH₃)₂CH–CH₂–CH₃ (2-मेथिलब्यूटेन) के एकक्लोरीनन से कितने उत्पाद (त्रिविम समावयवों सहित) अपेक्षित हैं?",
+"o": [
+"2",
+"3",
+"5",
+"6"
+],
+"e_en": "Four structural products: 1-chloro-2-methylbutane (chiral, 2 enantiomers), 2-chloro-2-methylbutane (achiral), 2-chloro-3-methylbutane (chiral, 2 enantiomers), 1-chloro-3-methylbutane (achiral). Total = 2 + 1 + 2 + 1 = 6.",
+"e_hi": "1-क्लोरो-2-मेथिलब्यूटेन (2), 2-क्लोरो-2-मेथिलब्यूटेन (1), 2-क्लोरो-3-मेथिलब्यूटेन (2), 1-क्लोरो-3-मेथिलब्यूटेन (1) ⇒ कुल 6।",
+"oh": [
+"2",
+"3",
+"5",
+"6"
+],
+"ans": [
+4
+]
+},
+{
+"n": 76,
+"sec": "Chemistry",
+"fig": [
+15,
+1330,
+1700,
+2165,
+2060
+],
+"q_en": "Among the given compounds I–III, the correct order of bond dissociation energy of C–H bond marked with * is: I. benzene (aromatic C–H) II. phenylacetylene (terminal ≡C–H) III. cyclopropene (sp³ CH₂ C–H)",
+"q_hi": "दिए गए यौगिकों I–III में * से चिह्नित C–H आबंध की आबंध वियोजन ऊर्जा का सही क्रम है: I. बेंज़ीन (ऐरोमैटिक C–H) II. फेनिलऐसीटिलीन (≡C–H) III. साइक्लोप्रोपीन (sp³ CH₂ का C–H)",
+"o": [
+"II > I > III",
+"I > II > III",
+"III > II > I",
+"II > III > I"
+],
+"e_en": "BDE increases with s-character of carbon: sp (II, ~50% s) > sp² (I) > sp³ (III). Also the C–H in III is allylic, so its radical is resonance-stabilised and the bond is weakest. Order: II > I > III.",
+"e_hi": "s-लक्षण बढ़ने पर BDE बढ़ती है: sp (II) > sp² (I) > sp³ (III); III का C–H ऐलिलिक है, अतः सबसे दुर्बल।",
+"oh": [
+"II > I > III",
+"I > II > III",
+"III > II > I",
+"II > III > I"
+],
+"ans": [
+1
+]
+},
+{
+"n": 77,
+"sec": "Chemistry",
+"q_en": "Which one of the following compounds does not decolourize bromine water?",
+"q_hi": "निम्न में से कौन-सा यौगिक ब्रोमीन जल को रंगहीन नहीं करता?",
+"o": [
+"Cyclohexane",
+"Phenol (C₆H₅OH)",
+"Styrene (C₆H₅CH=CH₂)",
+"Aniline (C₆H₅NH₂)"
+],
+"oh": [
+"साइक्लोहेक्सेन",
+"फीनॉल (C₆H₅OH)",
+"स्टाइरीन (C₆H₅CH=CH₂)",
+"ऐनिलीन (C₆H₅NH₂)"
+],
+"e_en": "Phenol and aniline undergo rapid electrophilic substitution (white tribromo precipitates) and styrene adds Br₂ across C=C — all decolourise bromine water. Cyclohexane is saturated and does not react.",
+"e_hi": "फीनॉल व ऐनिलीन (त्रिब्रोमो अवक्षेप) तथा स्टाइरीन (C=C पर योग) ब्रोमीन जल रंगहीन करते हैं; साइक्लोहेक्सेन संतृप्त, कोई अभिक्रिया नहीं।",
+"ans": [
+1
+]
+},
+{
+"n": 78,
+"sec": "Chemistry",
+"fig": [
+16,
+350,
+490,
+1130,
+1720
+],
+"q_en": "The major product of the following reaction is: C₆H₅–CO–CH₂–CH₂–CN (4-oxo-4-phenylbutanenitrile) → (i) CH₃MgBr (excess) (ii) H₃O⁺",
+"q_hi": "निम्न अभिक्रिया का मुख्य उत्पाद है: C₆H₅–CO–CH₂–CH₂–CN (4-ऑक्सो-4-फेनिलब्यूटेननाइट्राइल) → (i) CH₃MgBr (आधिक्य) (ii) H₃O⁺",
+"o": [
+"C₆H₅C(OH)(CH₃)CH₂CH₂CN (4-hydroxy-4-phenylpentanenitrile)",
+"C₆H₅C(OH)(CH₃)CH₂CH₂COCH₃ (5-hydroxy-5-phenylhexan-2-one)",
+"C₆H₅C(OH)(CH₃)CH₂CH₂C(OH)(CH₃)₂ (2-methyl-5-phenylhexane-2,5-diol)",
+"C₆H₅COCH₂CH₂COCH₃ (1-phenylpentane-1,4-dione)"
+],
+"oh": [
+"C₆H₅C(OH)(CH₃)CH₂CH₂CN",
+"C₆H₅C(OH)(CH₃)CH₂CH₂COCH₃",
+"C₆H₅C(OH)(CH₃)CH₂CH₂C(OH)(CH₃)₂",
+"C₆H₅COCH₂CH₂COCH₃"
+],
+"e_en": "Excess CH₃MgBr attacks both electrophilic groups: the ketone C=O gives a tertiary alkoxide (→ 3° alcohol), and the –C≡N gives an imine magnesium salt which does not react further; on H₃O⁺ hydrolysis it becomes a methyl ketone. Product: C₆H₅C(OH)(CH₃)CH₂CH₂COCH₃.",
+"e_hi": "आधिक्य CH₃MgBr: कीटोन → तृतीयक ऐल्कोहॉल; –C≡N → इमीन लवण (आगे अभिक्रिया नहीं) → जल-अपघटन पर मेथिल कीटोन। उत्पाद: C₆H₅C(OH)(CH₃)CH₂CH₂COCH₃।",
+"ans": [
+2
+]
+},
+{
+"n": 79,
+"sec": "Chemistry",
+"q_en": "Which of the following aqueous solution will exhibit highest boiling point?",
+"q_hi": "निम्न में से किस जलीय विलयन का क्वथनांक सर्वाधिक होगा?",
+"o": [
+"0.01 M Urea",
+"0.01 M KNO₃",
+"0.01 M Na₂SO₄",
+"0.015 M C₆H₁₂O₆"
+],
+"e_en": "ΔTb ∝ i·m. Urea 0.01; KNO₃ 2 × 0.01 = 0.02; Na₂SO₄ 3 × 0.01 = 0.03; glucose 0.015. Highest: Na₂SO₄.",
+"e_hi": "ΔTb ∝ i·m: यूरिया 0.01, KNO₃ 0.02, Na₂SO₄ 0.03, ग्लूकोज़ 0.015 ⇒ Na₂SO₄ सर्वाधिक।",
+"oh": [
+"0.01 M Urea",
+"0.01 M KNO₃",
+"0.01 M Na₂SO₄",
+"0.015 M C₆H₁₂O₆"
+],
+"ans": [
+3
+]
+},
+{
+"n": 80,
+"sec": "Chemistry",
+"q_en": "Match List-I with List-II. List-I: A. Haber process B. Wacker oxidation C. Wilkinson catalyst D. Ziegler catalyst. List-II: I. Fe catalyst II. PdCl₂ III. [(PPh₃)₃RhCl] IV. TiCl₄ with Al(CH₃)₃. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. हैबर प्रक्रम B. वैकर ऑक्सीकरण C. विल्किन्सन उत्प्रेरक D. ज़ीग्लर उत्प्रेरक। सूची-II: I. Fe उत्प्रेरक II. PdCl₂ III. [(PPh₃)₃RhCl] IV. TiCl₄ + Al(CH₃)₃। सही उत्तर चुनिए:",
+"o": [
+"A-I, B-II, C-IV, D-III",
+"A-II, B-III, C-I, D-IV",
+"A-I, B-II, C-III, D-IV",
+"A-I, B-IV, C-III, D-II"
+],
+"e_en": "Haber (NH₃) – iron catalyst; Wacker (ethene → ethanal) – PdCl₂; Wilkinson – [RhCl(PPh₃)₃]; Ziegler–Natta – TiCl₄ + trialkylaluminium. ⇒ A-I, B-II, C-III, D-IV.",
+"e_hi": "हैबर – Fe; वैकर – PdCl₂; विल्किन्सन – [RhCl(PPh₃)₃]; ज़ीग्लर – TiCl₄ + Al(CH₃)₃।",
+"oh": [
+"A-I, B-II, C-IV, D-III",
+"A-II, B-III, C-I, D-IV",
+"A-I, B-II, C-III, D-IV",
+"A-I, B-IV, C-III, D-II"
+],
+"ans": [
+3
+]
+},
+{
+"n": 81,
+"sec": "Chemistry",
+"q_en": "5 moles of liquid X and 10 moles of liquid Y make a solution having a vapour pressure of 70 torr. The vapour pressures of pure X and Y are 63 torr and 78 torr respectively. Which of the following is true regarding the described solution?",
+"q_hi": "द्रव X के 5 मोल तथा द्रव Y के 10 मोल से बने विलयन का वाष्प दाब 70 torr है। शुद्ध X तथा Y के वाष्प दाब क्रमशः 63 torr तथा 78 torr हैं। वर्णित विलयन के बारे में क्या सत्य है?",
+"o": [
+"The solution shows positive deviation.",
+"The solution shows negative deviation.",
+"The solution is ideal.",
+"The solution has volume greater than the sum of individual volumes."
+],
+"oh": [
+"विलयन धनात्मक विचलन दर्शाता है।",
+"विलयन ऋणात्मक विचलन दर्शाता है।",
+"विलयन आदर्श है।",
+"विलयन का आयतन अलग-अलग आयतनों के योग से अधिक है।"
+],
+"e_en": "Raoult's law (ideal): P = (5/15)(63) + (10/15)(78) = 21 + 52 = 73 torr. Observed 70 torr < 73 ⇒ negative deviation (stronger X–Y attraction, ΔV_mix < 0, so option 4 is also wrong).",
+"e_hi": "आदर्श P = (1/3)63 + (2/3)78 = 73 torr। प्रेक्षित 70 < 73 ⇒ ऋणात्मक विचलन।",
+"ans": [
+2
+]
+},
+{
+"n": 82,
+"sec": "Chemistry",
+"q_en": "Sugar 'X' A. is found in honey. B. is a keto sugar. C. exists in α and β-anomeric forms. D. is laevorotatory. 'X' is:",
+"q_hi": "शर्करा 'X' A. शहद में पाई जाती है। B. एक कीटो शर्करा है। C. α तथा β ऐनोमरी रूपों में रहती है। D. वामावर्ती है। 'X' है:",
+"o": [
+"D-Glucose",
+"D-Fructose",
+"Maltose",
+"Sucrose"
+],
+"oh": [
+"D-ग्लूकोज़",
+"D-फ्रक्टोज़",
+"माल्टोज़",
+"सुक्रोज़"
+],
+"e_en": "D-Fructose is a ketohexose present in honey and fruits, is laevorotatory (hence 'laevulose'), and exists as α- and β-furanose anomers.",
+"e_hi": "D-फ्रक्टोज़: कीटोहेक्सोज़, शहद में, वामावर्ती, α व β ऐनोमर।",
+"ans": [
+2
+]
+},
+{
+"n": 83,
+"sec": "Chemistry",
+"q_en": "Identify the suitable reagent for the following conversion: C₆H₅COOCH₃ (methyl benzoate) → C₆H₅CHO (benzaldehyde)",
+"q_hi": "निम्न रूपांतरण के लिए उपयुक्त अभिकर्मक पहचानिए: C₆H₅COOCH₃ (मेथिल बेन्ज़ोएट) → C₆H₅CHO (बेन्ज़ैल्डिहाइड)",
+"o": [
+"(i) LiAlH₄ (ii) H⁺/H₂O",
+"(i) AlH(iBu)₂ (ii) H₂O",
+"(i) NaBH₄ (ii) H⁺/H₂O",
+"H₂/Pd-BaSO₄"
+],
+"e_en": "DIBAL-H [AlH(iBu)₂] at low temperature reduces esters only up to aldehydes. LiAlH₄ goes all the way to the alcohol; NaBH₄ hardly reduces esters; Rosenmund H₂/Pd-BaSO₄ is for acid chlorides.",
+"e_hi": "DIBAL-H एस्टर को केवल ऐल्डिहाइड तक अपचयित करता है। LiAlH₄ ऐल्कोहॉल देता है; NaBH₄ एस्टर पर लगभग निष्क्रिय; H₂/Pd-BaSO₄ ऐसिड क्लोराइड हेतु।",
+"oh": [
+"(i) LiAlH₄ (ii) H⁺/H₂O",
+"(i) AlH(iBu)₂ (ii) H₂O",
+"(i) NaBH₄ (ii) H⁺/H₂O",
+"H₂/Pd-BaSO₄"
+],
+"ans": [
+2
+]
+},
+{
+"n": 84,
+"sec": "Chemistry",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): 1-Iodobutane (CH₃CH₂CH₂CH₂–I) undergoes SN2 reaction faster than 1-chlorobutane (CH₃CH₂CH₂CH₂–Cl). Reason (R): Iodine is a better leaving group because of its large size. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: एक अभिकथन (A) तथा दूसरा कारण (R)। अभिकथन (A): 1-आयोडोब्यूटेन, 1-क्लोरोब्यूटेन की तुलना में SN2 अभिक्रिया तेज़ी से करता है। कारण (R): बड़े आकार के कारण आयोडीन बेहतर अवशिष्ट समूह है। सही उत्तर चुनिए:",
+"e_en": "Both true and R explains A. The large, highly polarisable I⁻ stabilises the negative charge well and the C–I bond is the weakest, so I⁻ leaves easily ⇒ R–I > R–Br > R–Cl in SN2 rate.",
+"e_hi": "दोनों सत्य तथा R, A की सही व्याख्या। बड़ा, ध्रुवणीय I⁻ स्थायी तथा C–I आबंध दुर्बल ⇒ SN2 वेग R–I > R–Cl।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 85,
+"sec": "Chemistry",
+"q_en": "The standard heat of formation, in kcal/mol of Ba²⁺ is: [Given: standard heat of formation of SO₄²⁻ ion (aq) = −216 kcal/mol, standard heat of crystallisation of BaSO₄(s) = −4.5 kcal/mol, standard heat of formation of BaSO₄(s) = −349 kcal/mol]",
+"q_hi": "Ba²⁺ की मानक संभवन ऊष्मा (kcal/mol में) है: [SO₄²⁻ (aq) की मानक संभवन ऊष्मा = −216 kcal/mol, BaSO₄(s) की मानक क्रिस्टलन ऊष्मा = −4.5 kcal/mol, BaSO₄(s) की मानक संभवन ऊष्मा = −349 kcal/mol]",
+"o": [
+"−128.5",
+"−133.0",
+"+133.0",
+"+220.5"
+],
+"e_en": "Crystallisation: Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s), ΔH = −4.5 = ΔfH(BaSO₄) − [ΔfH(Ba²⁺) + ΔfH(SO₄²⁻)] ⇒ −4.5 = −349 − x + 216 ⇒ x = −128.5 kcal/mol.",
+"e_hi": "Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s): −4.5 = −349 − (x − 216) ⇒ x = −128.5 kcal/mol।",
+"oh": [
+"−128.5",
+"−133.0",
+"+133.0",
+"+220.5"
+],
+"ans": [
+1
+]
+},
+{
+"n": 86,
+"sec": "Chemistry",
+"q_en": "Total number of possible isomers (both structural as well as stereoisomers) of cyclic ethers of molecular formula C₄H₈O is:",
+"q_hi": "अणुसूत्र C₄H₈O वाले चक्रीय ईथरों के संभव समावयवों (संरचनात्मक तथा त्रिविम दोनों) की कुल संख्या है:",
+"o": [
+"6",
+"8",
+"10",
+"11"
+],
+"e_en": "5-membered: oxolane (THF) – 1. 4-membered: 2-methyloxetane (chiral, 2), 3-methyloxetane – 1. 3-membered: 2-ethyloxirane (chiral, 2), 2,2-dimethyloxirane – 1, 2,3-dimethyloxirane (cis/meso 1 + trans pair 2 = 3). Total = 1 + 3 + 3 + 3 = 10.",
+"e_hi": "ऑक्सोलेन 1; 2-मेथिलऑक्सीटेन 2, 3-मेथिलऑक्सीटेन 1; 2-एथिलऑक्सिरेन 2, 2,2-डाइमेथिल 1, 2,3-डाइमेथिल 3 ⇒ कुल 10।",
+"oh": [
+"6",
+"8",
+"10",
+"11"
+],
+"ans": [
+3
+]
+},
+{
+"n": 87,
+"sec": "Chemistry",
+"q_en": "Identify the correct orders against the property mentioned: A. H₂O > NH₃ > CHCl₃ – dipole moment B. XeF₄ > XeO₃ > XeF₂ – number of lone pairs on central atom C. O–H > C–H > N–O – bond length D. N₂ > O₂ > H₂ – bond enthalpy. Choose the correct answer from the options given below:",
+"q_hi": "उल्लिखित गुण के सापेक्ष सही क्रम पहचानिए: A. H₂O > NH₃ > CHCl₃ – द्विध्रुव आघूर्ण B. XeF₄ > XeO₃ > XeF₂ – केंद्रीय परमाणु पर एकाकी युग्म C. O–H > C–H > N–O – आबंध लंबाई D. N₂ > O₂ > H₂ – आबंध एन्थैल्पी। सही उत्तर चुनिए:",
+"o": [
+"A, D only",
+"B, D only",
+"A, C only",
+"B, C only"
+],
+"oh": [
+"केवल A, D",
+"केवल B, D",
+"केवल A, C",
+"केवल B, C"
+],
+"e_en": "A correct: 1.85 D > 1.47 D > 1.04 D. B wrong: lone pairs XeF₄ = 2, XeO₃ = 1, XeF₂ = 3. C wrong: O–H (~96 pm) < C–H (~109 pm) < N–O (~136 pm). D correct: N≡N 946 > O=O 498 > H–H 436 kJ/mol. Answer: A, D.",
+"e_hi": "A सही; B गलत (XeF₂ में 3 एकाकी युग्म); C गलत (O–H सबसे छोटा); D सही (946 > 498 > 436)।",
+"ans": [
+1
+]
+},
+{
+"n": 88,
+"sec": "Chemistry",
+"q_en": "Higher yield of NO in N₂(g) + O₂(g) ⇌ 2NO(g) can be obtained at [ΔH of the reaction = +180.7 kJ mol⁻¹] A. higher temperature B. lower temperature C. higher concentration of N₂ D. higher concentration of O₂. Choose the correct answer from the options given below:",
+"q_hi": "N₂(g) + O₂(g) ⇌ 2NO(g) में NO की अधिक लब्धि किस पर प्राप्त होगी [ΔH = +180.7 kJ mol⁻¹] A. उच्च ताप B. निम्न ताप C. N₂ की उच्च सांद्रता D. O₂ की उच्च सांद्रता। सही उत्तर चुनिए:",
+"o": [
+"A, D only",
+"B, C only",
+"B, C, D only",
+"A, C, D only"
+],
+"oh": [
+"केवल A, D",
+"केवल B, C",
+"केवल B, C, D",
+"केवल A, C, D"
+],
+"e_en": "Endothermic ⇒ higher T shifts equilibrium forward (Le Chatelier). Adding either reactant (N₂ or O₂) also shifts it forward. Δn = 0 so pressure has no effect. Answer: A, C, D.",
+"e_hi": "ऊष्माशोषी ⇒ उच्च ताप पर अग्र दिशा। N₂ या O₂ बढ़ाने से भी अग्र दिशा। उत्तर A, C, D।",
+"ans": [
+4
+]
+},
+{
+"n": 89,
+"sec": "Chemistry",
+"q_en": "If the rate constant of a reaction is 0.03 s⁻¹, how much time does it take for 7.2 mol L⁻¹ concentration of the reactant to get reduced to 0.9 mol L⁻¹? (Given: log 2 = 0.301)",
+"q_hi": "यदि किसी अभिक्रिया का वेग स्थिरांक 0.03 s⁻¹ है, तो अभिकारक की 7.2 mol L⁻¹ सांद्रता को 0.9 mol L⁻¹ तक घटने में कितना समय लगेगा? (log 2 = 0.301)",
+"o": [
+"69.3 s",
+"23.1 s",
+"210 s",
+"21.0 s"
+],
+"e_en": "Unit s⁻¹ ⇒ first order. 7.2 → 0.9 is 1/8 ⇒ 3 half-lives. t₁/₂ = 0.693/0.03 = 23.1 s ⇒ t = 69.3 s. [Or t = (2.303/0.03) log 8 = 76.77 × 0.903 = 69.3 s.]",
+"e_hi": "s⁻¹ ⇒ प्रथम कोटि। 7.2 → 0.9 = 1/8 ⇒ 3 अर्धायु। t₁/₂ = 23.1 s ⇒ t = 69.3 s।",
+"oh": [
+"69.3 s",
+"23.1 s",
+"210 s",
+"21.0 s"
+],
+"ans": [
+1
+]
+},
+{
+"n": 90,
+"sec": "Chemistry",
+"q_en": "Which one of the following reactions does NOT belong to \"Lassaigne's test\"?",
+"q_hi": "निम्न में से कौन-सी अभिक्रिया \"लैसें परीक्षण\" से संबंधित नहीं है?",
+"o": [
+"Na + C + N → NaCN (heat)",
+"2Na + S → Na₂S (heat)",
+"Na + X → NaX (heat)",
+"2CuO + C → 2Cu + CO₂ (heat)"
+],
+"e_en": "Lassaigne's (sodium fusion) test converts N, S and halogens into NaCN, Na₂S and NaX. Heating with CuO (C → CO₂) is the test for carbon (and H), not part of Lassaigne's test.",
+"e_hi": "लैसें परीक्षण में N, S, X क्रमशः NaCN, Na₂S, NaX में बदलते हैं। CuO के साथ गर्म करना कार्बन का परीक्षण है।",
+"oh": [
+"Na + C + N → NaCN (heat)",
+"2Na + S → Na₂S (heat)",
+"Na + X → NaX (heat)",
+"2CuO + C → 2Cu + CO₂ (heat)"
+],
+"ans": [
+4
+]
+},
+{
+"n": 91,
+"sec": "Biology",
+"q_en": "The complex II of mitochondrial electron transport chain is also known as",
+"q_hi": "माइटोकॉन्ड्रियल इलेक्ट्रॉन परिवहन तंत्र का संकुल II किस नाम से भी जाना जाता है?",
+"o": [
+"Cytochrome bc₁",
+"Succinate dehydrogenase",
+"Cytochrome c oxidase",
+"NADH dehydrogenase"
+],
+"oh": [
+"साइटोक्रोम bc₁",
+"सक्सिनेट डिहाइड्रोजिनेज",
+"साइटोक्रोम c ऑक्सीडेज",
+"NADH डिहाइड्रोजिनेज"
+],
+"e_en": "Complex I – NADH dehydrogenase; Complex II – succinate dehydrogenase (FADH₂ enters here); Complex III – cytochrome bc₁; Complex IV – cytochrome c oxidase.",
+"e_hi": "संकुल I – NADH डिहाइड्रोजिनेज; II – सक्सिनेट डिहाइड्रोजिनेज; III – साइटोक्रोम bc₁; IV – साइटोक्रोम c ऑक्सीडेज।",
+"ans": [
+2
+]
+},
+{
+"n": 92,
+"sec": "Biology",
+"q_en": "Polymerase chain reaction (PCR) amplifies DNA following the equation.",
+"q_hi": "पॉलिमरेज़ श्रृंखला अभिक्रिया (PCR) किस समीकरण के अनुसार DNA का प्रवर्धन करती है?",
+"o": [
+"N²",
+"2ⁿ",
+"2n + 1",
+"2N²"
+],
+"e_en": "Each PCR cycle doubles the DNA, so after n cycles one template gives 2ⁿ copies (exponential amplification; ~1 billion copies after 30 cycles).",
+"e_hi": "प्रत्येक चक्र में DNA दोगुना ⇒ n चक्रों के बाद 2ⁿ प्रतियाँ।",
+"oh": [
+"N²",
+"2ⁿ",
+"2n + 1",
+"2N²"
+],
+"ans": [
+2
+]
+},
+{
+"n": 93,
+"sec": "Biology",
+"q_en": "What are the potential drawbacks in adoption of the IVF method? A. High fatality risk to mother B. Expensive instruments and reagents C. Husband/wife necessary for being donors D. Less adoption of orphans E. Not available in India F. Possibility that the early embryo does not survive. Choose the correct answer from the options given below:",
+"q_hi": "IVF विधि अपनाने की संभावित कमियाँ क्या हैं? A. माँ को उच्च मृत्यु जोखिम B. महँगे उपकरण तथा अभिकर्मक C. दाता के रूप में पति/पत्नी आवश्यक D. अनाथों को गोद लेने में कमी E. भारत में उपलब्ध नहीं F. प्रारंभिक भ्रूण के जीवित न रहने की संभावना। सही उत्तर चुनिए:",
+"o": [
+"B, D, F only",
+"A, C, D, F only",
+"A, B, C, D only",
+"A, B, C, E, F only"
+],
+"oh": [
+"केवल B, D, F",
+"केवल A, C, D, F",
+"केवल A, B, C, D",
+"केवल A, B, C, E, F"
+],
+"e_en": "IVF needs costly equipment (B), may discourage adopting orphans (D) and the early embryo may fail to survive/implant (F). It is not highly fatal to the mother, donors need not be the couple, and it is widely available in India.",
+"e_hi": "महँगा (B), अनाथ गोद लेने में कमी (D), भ्रूण के जीवित न रहने की संभावना (F)। माँ को उच्च मृत्यु जोखिम नहीं, दाता पति/पत्नी होना आवश्यक नहीं, भारत में उपलब्ध है।",
+"ans": [
+1
+]
+},
+{
+"n": 94,
+"sec": "Biology",
+"q_en": "What is the name of the blood vessel that carries deoxygenated blood from the body to the heart in a frog?",
+"q_hi": "मेंढक में शरीर से हृदय तक विऑक्सीजनित रुधिर ले जाने वाली रुधिर वाहिका का नाम क्या है?",
+"o": [
+"Aorta",
+"Pulmonary artery",
+"Pulmonary vein",
+"Vena cava"
+],
+"oh": [
+"महाधमनी",
+"फुफ्फुस धमनी",
+"फुफ्फुस शिरा",
+"महाशिरा (वेना कावा)"
+],
+"e_en": "In frog, the venae cavae (two precavals and one postcaval) bring deoxygenated blood from the body to the sinus venosus → right atrium.",
+"e_hi": "मेंढक में महाशिराएँ (वेना कावा) शरीर से विऑक्सीजनित रुधिर शिरा कोटर → दायाँ अलिंद तक लाती हैं।",
+"ans": [
+4
+]
+},
+{
+"n": 95,
+"sec": "Biology",
+"q_en": "Which one of the following statements refers to Reductionist Biology?",
+"q_hi": "निम्न में से कौन-सा कथन न्यूनीकरणवादी जीवविज्ञान (Reductionist Biology) को दर्शाता है?",
+"o": [
+"Physico-chemical approach to study and understand living organisms.",
+"Physiological approach to study and understand living organisms.",
+"Chemical approach to study and understand living organisms.",
+"Behavioural approach to study and understand living organisms."
+],
+"oh": [
+"जीवों के अध्ययन व समझ हेतु भौतिक-रासायनिक दृष्टिकोण।",
+"जीवों के अध्ययन हेतु कार्यिकीय दृष्टिकोण।",
+"जीवों के अध्ययन हेतु रासायनिक दृष्टिकोण।",
+"जीवों के अध्ययन हेतु व्यवहारात्मक दृष्टिकोण।"
+],
+"e_en": "Reductionist biology studies living systems by breaking them into components and applying physics and chemistry — the physico-chemical approach (NCERT, Principles of Inheritance / Biomolecules context).",
+"e_hi": "न्यूनीकरणवादी जीवविज्ञान जीवों को घटकों में तोड़कर भौतिकी व रसायन से समझता है — भौतिक-रासायनिक दृष्टिकोण।",
+"ans": [
+1
+]
+},
+{
+"n": 96,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: In the RNA world, RNA is considered the first genetic material evolved to carry out essential life processes. RNA acts as a genetic material and also as a catalyst for some important biochemical reactions in living systems. Being reactive, RNA is unstable. Statement II: DNA evolved from RNA and is a more stable genetic material. Its double helical strands being complementary, resist changes by evolving repairing mechanism. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: RNA विश्व में RNA को आवश्यक जीवन प्रक्रियाओं हेतु विकसित प्रथम आनुवंशिक पदार्थ माना जाता है। RNA आनुवंशिक पदार्थ तथा कुछ महत्त्वपूर्ण जैव-रासायनिक अभिक्रियाओं में उत्प्रेरक दोनों का कार्य करता है। अभिक्रियाशील होने के कारण RNA अस्थायी है। कथन II: DNA, RNA से विकसित हुआ तथा अधिक स्थायी आनुवंशिक पदार्थ है। इसके पूरक द्विकुंडलित रज्जुक मरम्मत क्रियाविधि द्वारा परिवर्तनों का प्रतिरोध करते हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Both correct (NCERT Molecular Basis of Inheritance – RNA world): RNA was the first genetic material and acts as catalyst (ribozyme); its 2'-OH makes it reactive/unstable. DNA evolved from RNA, is chemically more stable, and its complementary double strands allow repair.",
+"e_hi": "दोनों सही (NCERT – RNA विश्व): RNA प्रथम आनुवंशिक पदार्थ व उत्प्रेरक, 2'-OH के कारण अस्थायी। DNA, RNA से विकसित, अधिक स्थायी, पूरक रज्जुक मरम्मत संभव करते हैं।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 97,
+"sec": "Biology",
+"q_en": "Epiphytes that are growing on a mango branch is an example of which of the following?",
+"q_hi": "आम की शाखा पर उगने वाले अधिपादप निम्न में से किसका उदाहरण हैं?",
+"o": [
+"Commensalism",
+"Mutualism",
+"Predation",
+"Amensalism"
+],
+"oh": [
+"सहभोजिता",
+"सहोपकारिता",
+"परभक्षण",
+"असहभोजिता (एमेन्सलिज़्म)"
+],
+"e_en": "Epiphytes (orchids) gain support and sunlight from the mango tree, while the tree is neither benefited nor harmed ⇒ commensalism (+, 0).",
+"e_hi": "अधिपादप (ऑर्किड) को लाभ, आम के वृक्ष पर कोई प्रभाव नहीं ⇒ सहभोजिता (+, 0)।",
+"ans": [
+1
+]
+},
+{
+"n": 98,
+"sec": "Biology",
+"q_en": "From the statements given below choose the correct option: A. The eukaryotic ribosomes are 80S and prokaryotic ribosomes are 70S. B. Each ribosome has two sub-units. C. The two sub-units of 80S ribosome are 60S and 40S while that of 70S are 50S and 30S. D. The two sub-units of 80S ribosome are 60S and 20S and that of 70S are 50S and 20S. E. The two sub-units of 80S are 60S and 30S and that of 70S are 50S and 30S.",
+"q_hi": "नीचे दिए कथनों में से सही विकल्प चुनिए: A. यूकैरियोटिक राइबोसोम 80S तथा प्रोकैरियोटिक 70S होते हैं। B. प्रत्येक राइबोसोम में दो उप-इकाइयाँ होती हैं। C. 80S की उप-इकाइयाँ 60S व 40S तथा 70S की 50S व 30S हैं। D. 80S की उप-इकाइयाँ 60S व 20S तथा 70S की 50S व 20S हैं। E. 80S की उप-इकाइयाँ 60S व 30S तथा 70S की 50S व 30S हैं।",
+"o": [
+"A, B, C are true",
+"A, B, D are true",
+"A, B, E are true",
+"B, D, E are true"
+],
+"oh": [
+"A, B, C सत्य हैं",
+"A, B, D सत्य हैं",
+"A, B, E सत्य हैं",
+"B, D, E सत्य हैं"
+],
+"e_en": "80S = 60S + 40S; 70S = 50S + 30S (S values are not additive). Both types have a large and a small subunit. A, B and C are true.",
+"e_hi": "80S = 60S + 40S; 70S = 50S + 30S। A, B, C सत्य।",
+"ans": [
+1
+]
+},
+{
+"n": 99,
+"sec": "Biology",
+"q_en": "Which one of the following is an example of ex-situ conservation?",
+"q_hi": "निम्न में से कौन-सा बाह्य-स्थाने (ex-situ) संरक्षण का उदाहरण है?",
+"o": [
+"National Park",
+"Wildlife Sanctuary",
+"Zoos and botanical gardens",
+"Protected areas"
+],
+"oh": [
+"राष्ट्रीय उद्यान",
+"वन्यजीव अभयारण्य",
+"चिड़ियाघर तथा वनस्पति उद्यान",
+"संरक्षित क्षेत्र"
+],
+"e_en": "Ex-situ = conservation outside the natural habitat: zoos, botanical gardens, seed/gene banks, cryopreservation. National parks, sanctuaries and protected areas are in-situ.",
+"e_hi": "बाह्य-स्थाने = प्राकृतिक आवास के बाहर: चिड़ियाघर, वनस्पति उद्यान, बीज बैंक। राष्ट्रीय उद्यान, अभयारण्य स्व-स्थाने हैं।",
+"ans": [
+3
+]
+},
+{
+"n": 100,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: The primary source of energy in an ecosystem is solar energy. Statement II: The rate of production of organic matter during photosynthesis in an ecosystem is called net primary productivity (NPP). In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: पारितंत्र में ऊर्जा का प्राथमिक स्रोत सौर ऊर्जा है। कथन II: पारितंत्र में प्रकाश-संश्लेषण के दौरान कार्बनिक पदार्थ के उत्पादन की दर को शुद्ध प्राथमिक उत्पादकता (NPP) कहते हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Statement I correct. Statement II incorrect: the total rate of production of organic matter by photosynthesis is Gross Primary Productivity (GPP); NPP = GPP − respiration losses (R).",
+"e_hi": "कथन I सही। कथन II गलत: प्रकाश-संश्लेषण से कार्बनिक पदार्थ उत्पादन की दर सकल प्राथमिक उत्पादकता (GPP) है; NPP = GPP − R।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+3
+]
+},
+{
+"n": 101,
+"sec": "Biology",
+"q_en": "Match List-I with List-II. List-I: A. Emphysema B. Angina Pectoris C. Glomerulonephritis D. Tetany. List-II: I. Rapid spasms in muscle due to low Ca⁺⁺ in body fluid II. Damaged alveolar walls and decreased respiratory surface III. Acute chest pain when not enough oxygen is reaching to heart muscle IV. Inflammation of glomeruli of kidney. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. वातस्फीति (एम्फाइसीमा) B. एंजाइना पेक्टोरिस C. ग्लोमेरुलोनेफ्राइटिस D. अपतानिका (टिटेनी)। सूची-II: I. शरीर द्रव में Ca⁺⁺ कमी से पेशी में तीव्र ऐंठन II. क्षतिग्रस्त कूपिका भित्तियाँ व घटा श्वसन सतह III. हृदय पेशी तक पर्याप्त ऑक्सीजन न पहुँचने पर तीव्र वक्ष पीड़ा IV. वृक्क के ग्लोमेरुलस की सूजन। सही उत्तर चुनिए:",
+"o": [
+"A-III, B-I, C-IV, D-II",
+"A-III, B-I, C-II, D-IV",
+"A-II, B-IV, C-III, D-I",
+"A-II, B-III, C-IV, D-I"
+],
+"e_en": "Emphysema – damaged alveolar walls (II); Angina – chest pain from inadequate O₂ to heart muscle (III); Glomerulonephritis – inflammation of glomeruli (IV); Tetany – spasms due to low Ca²⁺ (I).",
+"e_hi": "एम्फाइसीमा – II; एंजाइना – III; ग्लोमेरुलोनेफ्राइटिस – IV; टिटेनी – I।",
+"oh": [
+"A-III, B-I, C-IV, D-II",
+"A-III, B-I, C-II, D-IV",
+"A-II, B-IV, C-III, D-I",
+"A-II, B-III, C-IV, D-I"
+],
+"ans": [
+4
+]
+},
+{
+"n": 102,
+"sec": "Biology",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Both wind and water pollinated flowers are not very colourful and do not produce nectar. Reason (R): The flowers produce enormous amount of pollen grains in wind and water pollinated flowers. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: एक अभिकथन (A) तथा दूसरा कारण (R)। अभिकथन (A): वायु तथा जल परागित दोनों पुष्प बहुत रंगीन नहीं होते तथा मकरंद उत्पन्न नहीं करते। कारण (R): वायु तथा जल परागित पुष्प अत्यधिक मात्रा में परागकण उत्पन्न करते हैं। सही उत्तर चुनिए:",
+"e_en": "Both statements are true (NCERT). But the lack of colour and nectar is because these flowers do not need to attract animal pollinators — not because they make many pollen grains. So R is not the correct explanation of A.",
+"e_hi": "दोनों सत्य। पर रंग व मकरंद का अभाव इसलिए है कि इन्हें प्राणी परागणकों को आकर्षित नहीं करना पड़ता, न कि अधिक परागकणों के कारण ⇒ R, A की सही व्याख्या नहीं।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+2
+]
+},
+{
+"n": 103,
+"sec": "Biology",
+"q_en": "Which of the following is an example of non-distilled alcoholic beverage produced by yeast?",
+"q_hi": "निम्न में से कौन यीस्ट द्वारा उत्पादित अनासवित ऐल्कोहॉली पेय का उदाहरण है?",
+"o": [
+"Whisky",
+"Brandy",
+"Beer",
+"Rum"
+],
+"oh": [
+"व्हिस्की",
+"ब्रांडी",
+"बियर",
+"रम"
+],
+"e_en": "Wine and beer are produced without distillation; whisky, brandy and rum are made by distillation of the fermented broth (NCERT, Microbes in Human Welfare).",
+"e_hi": "वाइन व बियर बिना आसवन; व्हिस्की, ब्रांडी व रम किण्वित द्रव के आसवन से बनते हैं।",
+"ans": [
+3
+]
+},
+{
+"n": 104,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: In a floral formula ⊕ stands for zygomorphic nature of the flower, and G̲ (G with a line below) stands for inferior ovary. Statement II: In a floral formula ⊕ stands for actinomorphic nature of the flower and G̲ stands for superior ovary. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: पुष्प सूत्र में ⊕ पुष्प की एकव्यास सममित प्रकृति तथा G̲ (G के नीचे रेखा) अधोवर्ती अंडाशय को दर्शाता है। कथन II: पुष्प सूत्र में ⊕ त्रिज्यासममित पुष्प तथा G̲ ऊर्ध्ववर्ती अंडाशय को दर्शाता है। सही उत्तर चुनिए:",
+"e_en": "⊕ = actinomorphic (% = zygomorphic). A line below G (G̲) = superior ovary; a line above G = inferior ovary. Statement I incorrect, Statement II correct.",
+"e_hi": "⊕ = त्रिज्यासममित; G̲ (नीचे रेखा) = ऊर्ध्ववर्ती अंडाशय। कथन I गलत, कथन II सही।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+4
+]
+},
+{
+"n": 105,
+"sec": "Biology",
+"q_en": "Streptokinase produced by bacterium Streptococcus is used for",
+"q_hi": "जीवाणु स्ट्रेप्टोकोकस द्वारा उत्पादित स्ट्रेप्टोकाइनेज़ का उपयोग किसके लिए होता है?",
+"o": [
+"Curd production",
+"Ethanol production",
+"Liver disease treatment",
+"Removing clots from blood vessels"
+],
+"oh": [
+"दही उत्पादन",
+"एथेनॉल उत्पादन",
+"यकृत रोग उपचार",
+"रुधिर वाहिकाओं से थक्के हटाना"
+],
+"e_en": "Streptokinase (modified by genetic engineering) is used as a 'clot buster' to dissolve clots in blood vessels of patients who have had myocardial infarction.",
+"e_hi": "स्ट्रेप्टोकाइनेज़ 'थक्का विघटक' है — हृदयाघात रोगियों की रुधिर वाहिकाओं से थक्के हटाने में।",
+"ans": [
+4
+]
+},
+{
+"n": 106,
+"sec": "Biology",
+"q_en": "Which chromosome in the human genome has the highest number of genes?",
+"q_hi": "मानव जीनोम में किस गुणसूत्र पर जीनों की संख्या सर्वाधिक है?",
+"o": [
+"Chromosome X",
+"Chromosome Y",
+"Chromosome 1",
+"Chromosome 10"
+],
+"oh": [
+"गुणसूत्र X",
+"गुणसूत्र Y",
+"गुणसूत्र 1",
+"गुणसूत्र 10"
+],
+"e_en": "HGP: Chromosome 1 has the most genes (2968), and the Y chromosome has the fewest (231).",
+"e_hi": "मानव जीनोम परियोजना: गुणसूत्र 1 पर सर्वाधिक (2968) तथा Y पर न्यूनतम (231) जीन।",
+"ans": [
+3
+]
+},
+{
+"n": 107,
+"sec": "Biology",
+"q_en": "Which of the following statement is correct about location of the male frog copulatory pad?",
+"q_hi": "नर मेंढक के मैथुन पैड (copulatory pad) की स्थिति के बारे में कौन-सा कथन सही है?",
+"o": [
+"First and Second digit of fore limb",
+"First digit of hind limb",
+"Second digit of fore limb",
+"First digit of the fore limb"
+],
+"oh": [
+"अग्रपाद की पहली व दूसरी अंगुली",
+"पश्चपाद की पहली अंगुली",
+"अग्रपाद की दूसरी अंगुली",
+"अग्रपाद की पहली अंगुली"
+],
+"e_en": "Male frogs have a copulatory (nuptial) pad on the first digit of each fore limb, used to grip the female during amplexus (NCERT).",
+"e_hi": "नर मेंढक में मैथुन पैड अग्रपाद की पहली अंगुली पर होता है।",
+"ans": [
+4
+]
+},
+{
+"n": 108,
+"sec": "Biology",
+"q_en": "Which one of the following phytohormones promotes nutrient mobilization which helps in the delay of leaf senescence in plants?",
+"q_hi": "निम्न में से कौन-सा पादप हॉर्मोन पोषक संचलन को बढ़ावा देता है जो पौधों में पर्ण जीर्णता में विलंब करता है?",
+"o": [
+"Ethylene",
+"Abscisic acid",
+"Gibberellin",
+"Cytokinin"
+],
+"oh": [
+"एथिलीन",
+"ऐब्सिसिक अम्ल",
+"जिबरेलिन",
+"साइटोकाइनिन"
+],
+"e_en": "Cytokinins delay leaf senescence by promoting nutrient mobilisation (Richmond–Lang effect). Ethylene and ABA promote senescence.",
+"e_hi": "साइटोकाइनिन पोषक संचलन बढ़ाकर पर्ण जीर्णता में विलंब करता है (रिचमंड-लैंग प्रभाव)।",
+"ans": [
+4
+]
+},
+{
+"n": 109,
+"sec": "Biology",
+"q_en": "While trying to find out the characteristic of a newly found animal, a researcher did the histology of adult animal and observed a cavity with presence of mesodermal tissue towards the body wall but no mesodermal tissue was observed towards the alimentary canal. What could be the possible coelome of that animal?",
+"q_hi": "एक नए खोजे गए प्राणी के लक्षण जानने हेतु शोधकर्ता ने वयस्क प्राणी का ऊतकविज्ञान किया तथा एक गुहा देखी जिसमें देह भित्ति की ओर मध्यजनस्तरी ऊतक था पर आहारनाल की ओर कोई मध्यजनस्तरी ऊतक नहीं था। उस प्राणी की संभावित देहगुहा क्या हो सकती है?",
+"o": [
+"Acoelomate",
+"Pseudocoelomate",
+"Schizocoelomate",
+"Spongocoelomate"
+],
+"oh": [
+"अगुहीय",
+"कूटगुहीय",
+"दीर्णगुहीय",
+"स्पंजगुहीय"
+],
+"e_en": "In a pseudocoelom the mesoderm is present as scattered pouches between ectoderm and endoderm — lining the body wall side only, not the gut. A true coelom (schizocoel) is lined by mesoderm on both sides.",
+"e_hi": "कूटगुहा में मध्यजनस्तर केवल देह भित्ति की ओर, आहारनाल की ओर नहीं। वास्तविक देहगुहा दोनों ओर मध्यजनस्तर से आस्तरित।",
+"ans": [
+2
+]
+},
+{
+"n": 110,
+"sec": "Biology",
+"q_en": "Match List-I with List-II (parts of a human sperm). List-I: A. Head B. Middle piece C. Acrosome D. Tail. List-II: I. Enzymes II. Sperm motility III. Energy IV. Genetic material. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए (मानव शुक्राणु)। सूची-I: A. शीर्ष B. मध्य भाग C. एक्रोसोम D. पूँछ। सूची-II: I. एंज़ाइम II. शुक्राणु गतिशीलता III. ऊर्जा IV. आनुवंशिक पदार्थ। सही उत्तर चुनिए:",
+"o": [
+"A-IV, B-III, C-I, D-II",
+"A-IV, B-III, C-II, D-I",
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-I, D-IV"
+],
+"e_en": "Head – haploid nucleus (genetic material); middle piece – mitochondria (energy); acrosome – enzymes for fertilisation; tail – motility.",
+"e_hi": "शीर्ष – केंद्रक (आनुवंशिक पदार्थ); मध्य भाग – माइटोकॉन्ड्रिया (ऊर्जा); एक्रोसोम – एंज़ाइम; पूँछ – गतिशीलता।",
+"oh": [
+"A-IV, B-III, C-I, D-II",
+"A-IV, B-III, C-II, D-I",
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-I, D-IV"
+],
+"ans": [
+1
+]
+},
+{
+"n": 111,
+"sec": "Biology",
+"q_en": "Given below are the stages in the life cycle of pteridophytes. Arrange the following stages in the correct sequence. A. Prothallus stage B. Meiosis in spore mother cells C. Fertilisation D. Formation of archegonia and antheridia in gametophyte E. Transfer of antherozoids to the archegonia in presence of water. Choose the correct answer from the options given below:",
+"q_hi": "टेरिडोफाइट्स के जीवन चक्र की अवस्थाएँ नीचे दी गई हैं। इन्हें सही क्रम में व्यवस्थित कीजिए। A. प्रोथैलस अवस्था B. बीजाणु मातृ कोशिकाओं में अर्धसूत्रण C. निषेचन D. युग्मकोद्भिद पर स्त्रीधानी व पुंधानी बनना E. जल की उपस्थिति में पुंमणुओं का स्त्रीधानी तक स्थानांतरण। सही उत्तर चुनिए:",
+"o": [
+"B, A, D, E, C",
+"B, A, E, C, D",
+"D, E, C, A, B",
+"E, D, C, B, A"
+],
+"e_en": "Sporophyte: spore mother cells undergo meiosis (B) → spores germinate into prothallus (A) → sex organs form (D) → antherozoids swim to archegonia in water (E) → fertilisation (C). Sequence: B, A, D, E, C.",
+"e_hi": "अर्धसूत्रण (B) → प्रोथैलस (A) → लैंगिक अंग (D) → जल में पुंमणु स्थानांतरण (E) → निषेचन (C)।",
+"oh": [
+"B, A, D, E, C",
+"B, A, E, C, D",
+"D, E, C, A, B",
+"E, D, C, B, A"
+],
+"ans": [
+1
+]
+},
+{
+"n": 112,
+"sec": "Biology",
+"q_en": "Cardiac activities of the heart are regulated by: A. Nodal tissue B. A special neural centre in the medulla oblongata C. Adrenal medullary hormones D. Adrenal cortical hormones. Choose the correct answer from the options given below:",
+"q_hi": "हृदय की हृदयी क्रियाएँ किसके द्वारा नियंत्रित होती हैं: A. नोडल ऊतक B. मेड्यूला ऑब्लांगेटा में एक विशेष तंत्रिका केंद्र C. अधिवृक्क मध्यांश हॉर्मोन D. अधिवृक्क वल्कुट हॉर्मोन। सही उत्तर चुनिए:",
+"o": [
+"A, B and C only",
+"A, B, C and D",
+"A, C and D only",
+"A, B and D only"
+],
+"oh": [
+"केवल A, B तथा C",
+"A, B, C तथा D",
+"केवल A, C तथा D",
+"केवल A, B तथा D"
+],
+"e_en": "Heart is myogenic (nodal tissue – SAN/AVN); the cardiovascular centre in the medulla modifies the rate via ANS; adrenal medullary hormones (adrenaline/noradrenaline) increase cardiac output. Adrenal cortical hormones do not directly regulate cardiac activity (NCERT).",
+"e_hi": "नोडल ऊतक (SAN), मेड्यूला का तंत्रिका केंद्र तथा अधिवृक्क मध्यांश हॉर्मोन (एड्रीनेलिन) हृदय क्रिया नियंत्रित करते हैं। वल्कुट हॉर्मोन नहीं।",
+"ans": [
+1
+]
+},
+{
+"n": 113,
+"sec": "Biology",
+"q_en": "Which of following organisms cannot fix nitrogen? A. Azotobacter B. Oscillatoria C. Anabaena D. Volvox E. Nostoc. Choose the correct answer from the options given below:",
+"q_hi": "निम्न में से कौन-सा जीव नाइट्रोजन स्थिरीकरण नहीं कर सकता? A. एज़ोटोबैक्टर B. ऑसिलेटोरिया C. एनाबीना D. वॉल्वॉक्स E. नॉस्टॉक। सही उत्तर चुनिए:",
+"o": [
+"A only",
+"D only",
+"B only",
+"E only"
+],
+"oh": [
+"केवल A",
+"केवल D",
+"केवल B",
+"केवल E"
+],
+"e_en": "Azotobacter (free-living bacterium), Anabaena, Nostoc and Oscillatoria (cyanobacteria) can fix N₂. Volvox is a colonial green alga (eukaryote) — eukaryotes lack nitrogenase.",
+"e_hi": "एज़ोटोबैक्टर, एनाबीना, नॉस्टॉक व ऑसिलेटोरिया N₂ स्थिर करते हैं। वॉल्वॉक्स हरा शैवाल (यूकैरियोट) — नाइट्रोजिनेज़ नहीं।",
+"ans": [
+2
+]
+},
+{
+"n": 114,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: Transfer RNAs and ribosomal RNA do not interact with mRNA. Statement II: RNA interference (RNAi) takes place in all eukaryotic organisms as a method of cellular defence. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: स्थानांतरण RNA तथा राइबोसोमल RNA, mRNA से अन्योन्यक्रिया नहीं करते। कथन II: RNA अंतरक्षेप (RNAi) सभी यूकैरियोटिक जीवों में कोशिकीय रक्षा की विधि के रूप में होता है। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Statement I incorrect: tRNA anticodons pair with mRNA codons and rRNA binds mRNA during translation. Statement II correct (NCERT): RNAi occurs in all eukaryotes as cellular defence.",
+"e_hi": "कथन I गलत: tRNA प्रतिकोडॉन mRNA कोडॉन से युग्मित होते हैं, rRNA भी mRNA से जुड़ता है। कथन II सही।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+4
+]
+},
+{
+"n": 115,
+"sec": "Biology",
+"fig": [
+21,
+260,
+2050,
+1180,
+2540
+],
+"q_en": "In the represented plasmid (with Ori, amp, Tet R, BamHI site and an EcoRI site within the β-galactosidase gene) an alien piece of DNA is inserted at EcoRI site. Which of the following strategies will be chosen to select the recombinant colonies?",
+"q_hi": "दर्शाए गए प्लाज़्मिड (Ori, amp, Tet R, BamHI स्थल तथा β-गैलेक्टोसिडेज़ जीन के भीतर EcoRI स्थल) में EcoRI स्थल पर एक विजातीय DNA खंड प्रविष्ट किया जाता है। पुनर्योगज कॉलोनियों के चयन हेतु कौन-सी रणनीति चुनी जाएगी?",
+"o": [
+"Using ampicillin & tetracyclin containing medium plate.",
+"Blue color colonies will be selected.",
+"White color colonies will be selected.",
+"Blue color colonies grown on ampicillin plates can be selected."
+],
+"oh": [
+"ऐम्पिसिलिन व टेट्रासाइक्लिन युक्त माध्यम प्लेट का उपयोग।",
+"नीली कॉलोनियाँ चुनी जाएँगी।",
+"सफ़ेद कॉलोनियाँ चुनी जाएँगी।",
+"ऐम्पिसिलिन प्लेट पर उगी नीली कॉलोनियाँ चुनी जा सकती हैं।"
+],
+"e_en": "Insertion at EcoRI inactivates the β-galactosidase gene (insertional inactivation). On a chromogenic substrate (X-gal), recombinants cannot make the enzyme and give white colonies; non-recombinants give blue colonies.",
+"e_hi": "EcoRI पर प्रवेश से β-गैलेक्टोसिडेज़ जीन निष्क्रिय (निवेशी निष्क्रियता) ⇒ पुनर्योगज सफ़ेद, अपुनर्योगज नीली कॉलोनियाँ।",
+"ans": [
+3
+]
+},
+{
+"n": 116,
+"sec": "Biology",
+"q_en": "Which of the following genetically engineered organisms was used by Eli Lilly to prepare human insulin?",
+"q_hi": "एली लिली द्वारा मानव इंसुलिन बनाने हेतु किस आनुवंशिकतः रूपांतरित जीव का उपयोग किया गया?",
+"o": [
+"Bacterium",
+"Yeast",
+"Virus",
+"Phage"
+],
+"oh": [
+"जीवाणु",
+"यीस्ट",
+"विषाणु",
+"फ़ेज"
+],
+"e_en": "In 1983 Eli Lilly prepared DNA sequences for chains A and B, introduced them into plasmids of E. coli (a bacterium) and produced the chains separately, then joined them by disulphide bonds.",
+"e_hi": "1983 में एली लिली ने A व B श्रृंखलाओं के DNA को E. coli (जीवाणु) के प्लाज़्मिड में डालकर इंसुलिन बनाया।",
+"ans": [
+1
+]
+},
+{
+"n": 117,
+"sec": "Biology",
+"q_en": "Name the class of enzyme that usually catalyze the following reaction: S–G + S# → S + S#–G, where G → a group other than hydrogen, S → a substrate, S# → another substrate",
+"q_hi": "निम्न अभिक्रिया को सामान्यतः उत्प्रेरित करने वाले एंज़ाइम वर्ग का नाम बताइए: S–G + S# → S + S#–G, जहाँ G → हाइड्रोजन के अतिरिक्त समूह, S → एक क्रियाधार, S# → अन्य क्रियाधार",
+"o": [
+"Hydrolase",
+"Lyase",
+"Transferase",
+"Ligase"
+],
+"oh": [
+"हाइड्रोलेज़",
+"लायेज़",
+"ट्रांसफ़रेज़",
+"लाइगेज़"
+],
+"e_en": "Transferases catalyse the transfer of a group G (other than hydrogen) from one substrate to another (NCERT Biomolecules).",
+"e_hi": "ट्रांसफ़रेज़ एक क्रियाधार से दूसरे पर समूह G (हाइड्रोजन के अतिरिक्त) का स्थानांतरण करते हैं।",
+"ans": [
+3
+]
+},
+{
+"n": 118,
+"sec": "Biology",
+"q_en": "Find the statement that is NOT correct with regard to the structure of monocot stem.",
+"q_hi": "एकबीजपत्री तने की संरचना के संबंध में असत्य कथन ज्ञात कीजिए।",
+"o": [
+"Hypodermis is parenchymatous.",
+"Vascular bundles are scattered.",
+"Vascular bundles are conjoint and closed.",
+"Phloem parenchyma is absent."
+],
+"oh": [
+"अधस्त्वचा मृदूतकी है।",
+"संवहन बंडल बिखरे होते हैं।",
+"संवहन बंडल संयुक्त व बंद होते हैं।",
+"फ्लोएम मृदूतक अनुपस्थित है।"
+],
+"e_en": "In monocot stem the hypodermis is sclerenchymatous, not parenchymatous. Scattered, conjoint, closed vascular bundles and absence of phloem parenchyma are correct features.",
+"e_hi": "एकबीजपत्री तने में अधस्त्वचा दृढ़ोतकी होती है, मृदूतकी नहीं। अन्य कथन सही।",
+"ans": [
+1
+]
+},
+{
+"n": 119,
+"sec": "Biology",
+"q_en": "The correct sequence of events in the life cycle of bryophytes is A. Fusion of antherozoid with egg. B. Attachment of gametophyte to substratum. C. Reduction division to produce haploid spores. D. Formation of sporophyte. E. Release of antherozoids into water. Choose the correct answer from the options given below:",
+"q_hi": "ब्रायोफाइट्स के जीवन चक्र में घटनाओं का सही क्रम है A. पुंमणु का अंड से संलयन B. युग्मकोद्भिद का आधार से जुड़ना C. अगुणित बीजाणु बनाने हेतु न्यूनीकरण विभाजन D. बीजाणुद्भिद का निर्माण E. पुंमणुओं का जल में मुक्त होना। सही उत्तर चुनिए:",
+"o": [
+"D, E, A, C, B",
+"B, E, A, C, D",
+"B, E, A, D, C",
+"D, E, A, B, C"
+],
+"e_en": "The dominant gametophyte attaches to the substratum by rhizoids (B) → antherozoids released into water (E) → fuse with egg (A) → zygote forms the sporophyte (D) → meiosis in the capsule produces haploid spores (C).",
+"e_hi": "युग्मकोद्भिद आधार से जुड़ता (B) → पुंमणु जल में (E) → निषेचन (A) → बीजाणुद्भिद (D) → अर्धसूत्रण से बीजाणु (C)।",
+"oh": [
+"D, E, A, C, B",
+"B, E, A, C, D",
+"B, E, A, D, C",
+"D, E, A, B, C"
+],
+"ans": [
+3
+]
+},
+{
+"n": 120,
+"sec": "Biology",
+"q_en": "Which are correct: A. Computed tomography and magnetic resonance imaging detect cancers of internal organs. B. Chemotherapeutic drugs are used to kill non-cancerous cells. C. α-interferon activate the cancer patients' immune system and helps in destroying the tumour. D. Chemotherapeutic drugs are biological response modifiers. E. In the case of leukaemia blood cell counts are decreased. Choose the correct answer from the options given below:",
+"q_hi": "कौन-से सही हैं: A. कंप्यूटेड टोमोग्राफी तथा चुंबकीय अनुनाद प्रतिबिंबन आंतरिक अंगों के कैंसर का पता लगाते हैं। B. रसायनचिकित्सीय औषधियाँ अकैंसरी कोशिकाओं को मारने हेतु प्रयुक्त होती हैं। C. α-इंटरफ़ेरॉन कैंसर रोगी के प्रतिरक्षा तंत्र को सक्रिय कर अर्बुद नष्ट करने में सहायता करता है। D. रसायनचिकित्सीय औषधियाँ जैविक अनुक्रिया रूपांतरक हैं। E. ल्यूकीमिया में रुधिर कोशिका संख्या घट जाती है। सही उत्तर चुनिए:",
+"o": [
+"B and D only",
+"D and E only",
+"C and D only",
+"A and C only"
+],
+"oh": [
+"केवल B तथा D",
+"केवल D तथा E",
+"केवल C तथा D",
+"केवल A तथा C"
+],
+"e_en": "A true (CT and MRI detect internal cancers). C true (α-interferon is a biological response modifier activating immunity). B false – chemotherapy kills cancerous cells. D false – α-interferon, not chemotherapeutic drugs, is the biological response modifier. E false – in leukaemia WBC counts increase. Answer: A and C.",
+"e_hi": "A सत्य, C सत्य (α-इंटरफ़ेरॉन जैविक अनुक्रिया रूपांतरक)। B गलत (कैंसर कोशिकाएँ मारी जाती हैं), D गलत, E गलत (ल्यूकीमिया में WBC बढ़ती हैं)।",
+"ans": [
+4
+]
+},
+{
+"n": 121,
+"sec": "Biology",
+"q_en": "Match List-I with List-II. List-I: A. Centromere B. Cilium C. Cristae D. Cell membrane. List-II: I. Mitochondrion II. Cell division III. Cell movement IV. Phospholipid Bilayer. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. गुणसूत्रबिंदु B. पक्ष्माभ C. क्रिस्टी D. कोशिका झिल्ली। सूची-II: I. माइटोकॉन्ड्रिया II. कोशिका विभाजन III. कोशिका गति IV. फॉस्फोलिपिड द्विस्तर। सही उत्तर चुनिए:",
+"o": [
+"A-I, B-II, C-III, D-IV",
+"A-II, B-I, C-IV, D-III",
+"A-IV, B-II, C-III, D-I",
+"A-II, B-III, C-I, D-IV"
+],
+"e_en": "Centromere – holds chromatids, spindle attachment in cell division (II); cilium – cell movement (III); cristae – infoldings of inner mitochondrial membrane (I); cell membrane – phospholipid bilayer (IV).",
+"e_hi": "गुणसूत्रबिंदु – कोशिका विभाजन; पक्ष्माभ – गति; क्रिस्टी – माइटोकॉन्ड्रिया; कोशिका झिल्ली – फॉस्फोलिपिड द्विस्तर।",
+"oh": [
+"A-I, B-II, C-III, D-IV",
+"A-II, B-I, C-IV, D-III",
+"A-IV, B-II, C-III, D-I",
+"A-II, B-III, C-I, D-IV"
+],
+"ans": [
+4
+]
+},
+{
+"n": 122,
+"sec": "Biology",
+"q_en": "Match List I with List II. List I: A. Chlorophyll a B. Chlorophyll b C. Xanthophylls D. Carotenoids. List II: I. Yellow-green II. Yellow III. Blue-green IV. Yellow to Yellow-orange. Choose the option with all correct matches.",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I: A. क्लोरोफ़िल a B. क्लोरोफ़िल b C. ज़ैंथोफ़िल D. कैरोटिनॉयड। सूची II: I. पीला-हरा II. पीला III. नीला-हरा IV. पीले से पीला-नारंगी। सभी सही मिलान वाला विकल्प चुनिए।",
+"o": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-I, C-II, D-IV",
+"A-I, B-II, C-IV, D-III",
+"A-I, B-IV, C-III, D-II"
+],
+"e_en": "Paper chromatography (NCERT): chlorophyll a – bright/blue-green; chlorophyll b – yellow-green; xanthophylls – yellow; carotenoids – yellow to yellow-orange.",
+"e_hi": "क्लोरोफ़िल a – नीला-हरा; b – पीला-हरा; ज़ैंथोफ़िल – पीला; कैरोटिनॉयड – पीले से पीला-नारंगी।",
+"oh": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-I, C-II, D-IV",
+"A-I, B-II, C-IV, D-III",
+"A-I, B-IV, C-III, D-II"
+],
+"ans": [
+2
+]
+},
+{
+"n": 123,
+"sec": "Biology",
+"q_en": "Find the correct statements: A. In human pregnancy, the major organ systems are formed at the end of 12 weeks. B. In human pregnancy the major organ systems are formed at the end of 8 weeks. C. In human pregnancy heart is formed after one month of gestation. D. In human pregnancy, limbs and digits develop by the end of second month. E. In human pregnancy the appearance of hair is usually observed in the fifth month. Choose the correct answer from the options given below:",
+"q_hi": "सही कथन ज्ञात कीजिए: A. मानव गर्भावस्था में प्रमुख अंग तंत्र 12 सप्ताह के अंत तक बनते हैं। B. मानव गर्भावस्था में प्रमुख अंग तंत्र 8 सप्ताह के अंत तक बनते हैं। C. गर्भावधि के एक माह बाद हृदय बनता है। D. दूसरे माह के अंत तक पाद व अंगुलियाँ विकसित होती हैं। E. पाँचवें माह में बाल दिखाई देते हैं। सही उत्तर चुनिए:",
+"o": [
+"A and E Only",
+"B and C Only",
+"B, C, D and E Only",
+"A, C, D and E Only"
+],
+"oh": [
+"केवल A तथा E",
+"केवल B तथा C",
+"केवल B, C, D तथा E",
+"केवल A, C, D तथा E"
+],
+"e_en": "NCERT: after one month the embryo's heart forms (C); by end of second month limbs and digits develop (D); by the end of 12 weeks (first trimester) most major organ systems are formed (A); in the fifth month first movements and hair appear (E). B is incorrect.",
+"e_hi": "NCERT: एक माह बाद हृदय (C); दूसरे माह के अंत तक पाद-अंगुलियाँ (D); 12 सप्ताह तक प्रमुख अंग तंत्र (A); पाँचवें माह में बाल (E)। B गलत।",
+"ans": [
+4
+]
+},
+{
+"n": 124,
+"sec": "Biology",
+"q_en": "In the seeds of cereals, the outer covering of endosperm separates the embryo by a protein-rich layer called:",
+"q_hi": "अनाज के बीजों में भ्रूणपोष का बाहरी आवरण एक प्रोटीन-समृद्ध परत द्वारा भ्रूण को पृथक करता है, जिसे कहते हैं:",
+"o": [
+"Coleoptile",
+"Coleorhiza",
+"Integument",
+"Aleurone layer"
+],
+"oh": [
+"प्रांकुरचोल",
+"मूलांकुरचोल",
+"अध्यावरण",
+"एल्यूरोन परत"
+],
+"e_en": "In cereal grains (maize) the outer covering of the endosperm is a proteinaceous layer called the aleurone layer, which separates it from the embryo (NCERT Morphology).",
+"e_hi": "अनाज में भ्रूणपोष का बाहरी प्रोटीनयुक्त आवरण एल्यूरोन परत कहलाता है।",
+"ans": [
+4
+]
+},
+{
+"n": 125,
+"sec": "Biology",
+"fig": [
+22,
+1490,
+1950,
+2380,
+3110
+],
+"q_en": "Which of the following diagrams is correct with regard to the proximal (P) and distal (D) tubule of the Nephron? (Upward arrows = reabsorption from lumen; arrows into the lumen = secretion.)",
+"q_hi": "वृक्काणु की समीपस्थ (P) तथा दूरस्थ (D) नलिका के संबंध में कौन-सा आरेख सही है? (ऊपर तीर = पुनरवशोषण; अवकाशिका में तीर = स्रावण)",
+"o": [
+"P: reabsorbs HCO₃⁻, NaCl; secretes H⁺, H₂O | D: reabsorbs NaCl, H₂O, HCO₃⁻; secretes K⁺, H⁺",
+"P: reabsorbs HCO₃⁻, NaCl, H₂O; secretes H⁺, NH₃ | D: reabsorbs NaCl, H₂O, HCO₃⁻; secretes K⁺, H⁺",
+"P: reabsorbs HCO₃⁻, NaCl, H₂O; secretes H⁺, NH₃ | D: reabsorbs H₂O, HCO₃⁻; secretes NaCl, H⁺",
+"P: reabsorbs NaCl, HCO₃⁻; secretes H⁺, H₂O | D: reabsorbs NaCl, NH₃; secretes K⁺, H₂O"
+],
+"oh": [
+"P: HCO₃⁻, NaCl पुनरवशोषण; H⁺, H₂O स्रावण | D: NaCl, H₂O, HCO₃⁻ पुनरवशोषण; K⁺, H⁺ स्रावण",
+"P: HCO₃⁻, NaCl, H₂O पुनरवशोषण; H⁺, NH₃ स्रावण | D: NaCl, H₂O, HCO₃⁻ पुनरवशोषण; K⁺, H⁺ स्रावण",
+"P: HCO₃⁻, NaCl, H₂O पुनरवशोषण; H⁺, NH₃ स्रावण | D: H₂O, HCO₃⁻ पुनरवशोषण; NaCl, H⁺ स्रावण",
+"P: NaCl, HCO₃⁻ पुनरवशोषण; H⁺, H₂O स्रावण | D: NaCl, NH₃ पुनरवशोषण; K⁺, H₂O स्रावण"
+],
+"e_en": "NCERT figure: PCT reabsorbs HCO₃⁻, NaCl, H₂O (and nutrients) and secretes H⁺ and NH₃. DCT reabsorbs NaCl, H₂O and HCO₃⁻ (conditionally) and secretes K⁺ and H⁺. Only diagram (2) matches. Water and NaCl are never secreted into the lumen.",
+"e_hi": "PCT: HCO₃⁻, NaCl, H₂O पुनरवशोषण; H⁺, NH₃ स्रावण। DCT: NaCl, H₂O, HCO₃⁻ पुनरवशोषण; K⁺, H⁺ स्रावण ⇒ आरेख (2)।",
+"ans": [
+2
+]
+},
+{
+"n": 126,
+"sec": "Biology",
+"fig": [
+23,
+260,
+520,
+700,
+1080
+],
+"q_en": "Identify the part of a bio-reactor which is used as a foam breaker from the given figure (stirred-tank bioreactor with parts labelled A, B, C and D).",
+"q_hi": "दिए गए चित्र (A, B, C, D नामांकित विलोडित-टंकी जैव-रिएक्टर) में फेन तोड़क (foam breaker) के रूप में प्रयुक्त भाग पहचानिए।",
+"o": [
+"A",
+"B",
+"C",
+"D"
+],
+"e_en": "In the NCERT stirred-tank bioreactor figure, the foam breaker is the paddle at the top of the shaft just below the lid (C); A is the flat-bladed impeller, B the motor drive, and D the sterile air sparger/ inlet at the bottom.",
+"e_hi": "NCERT के विलोडित-टंकी जैव-रिएक्टर चित्र में ढक्कन के ठीक नीचे शाफ़्ट पर लगा भाग (C) फेन तोड़क है; A प्ररित्र, B मोटर, D वायु प्रवेश।",
+"oh": [
+"A",
+"B",
+"C",
+"D"
+],
+"ans": [
+4
+]
+},
+{
+"n": 127,
+"sec": "Biology",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): A typical unfertilised, angiosperm embryo sac at maturity is 8 nucleate and 7-celled. Reason (R): The egg apparatus has 2 polar nuclei. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: एक अभिकथन (A) तथा दूसरा कारण (R)। अभिकथन (A): एक प्रारूपी अनिषेचित आवृतबीजी भ्रूणकोष परिपक्वता पर 8 केंद्रकीय तथा 7 कोशिकीय होता है। कारण (R): अंड उपकरण में 2 ध्रुवीय केंद्रक होते हैं। सही उत्तर चुनिए:",
+"e_en": "A true: 3 antipodals + 3-celled egg apparatus + 1 central cell with 2 polar nuclei = 8 nuclei, 7 cells. R false: the egg apparatus consists of the egg and two synergids; the 2 polar nuclei are in the central cell.",
+"e_hi": "A सत्य (8 केंद्रक, 7 कोशिकाएँ)। R असत्य: अंड उपकरण = अंड + 2 सहायक कोशिकाएँ; ध्रुवीय केंद्रक केंद्रीय कोशिका में।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+3
+]
+},
+{
+"n": 128,
+"sec": "Biology",
+"q_en": "A specialised membranous structure in a prokaryotic cell which helps in cell wall formation, DNA replication and respiration is:",
+"q_hi": "प्रोकैरियोटिक कोशिका में एक विशिष्ट झिल्लीमय संरचना जो कोशिका भित्ति निर्माण, DNA प्रतिकृतीयन तथा श्वसन में सहायता करती है:",
+"o": [
+"Mesosome",
+"Chromatophores",
+"Cristae",
+"Endoplasmic Reticulum"
+],
+"oh": [
+"मीसोसोम",
+"क्रोमैटोफ़ोर",
+"क्रिस्टी",
+"अंतर्द्रव्यी जालिका"
+],
+"e_en": "Mesosomes are infoldings of the plasma membrane in bacteria that help in cell wall formation, DNA replication and distribution to daughter cells, respiration and secretion (NCERT).",
+"e_hi": "मीसोसोम जीवाणु की प्लाज़्मा झिल्ली के अंतर्वलन हैं — भित्ति निर्माण, DNA प्रतिकृतीयन, श्वसन में सहायक।",
+"ans": [
+1
+]
+},
+{
+"n": 129,
+"sec": "Biology",
+"q_en": "Which of the following are the post-transcriptional events in an eukaryotic cell? A. Transport of pre-mRNA to cytoplasm prior to splicing. B. Removal of introns and joining of exons. C. Addition of methyl group at 5' end of hnRNA. D. Addition of adenine residues at 3' end of hnRNA. E. Base pairing of two complementary RNAs. Choose the correct answer from the options given below:",
+"q_hi": "यूकैरियोटिक कोशिका में पश्च-अनुलेखन घटनाएँ कौन-सी हैं? A. स्प्लाइसिंग से पहले pre-mRNA का कोशिकाद्रव्य में परिवहन B. इंट्रॉन हटाना व एक्सॉन जोड़ना C. hnRNA के 5' सिरे पर मेथिल समूह जोड़ना (कैपिंग) D. hnRNA के 3' सिरे पर ऐडेनीन अवशेष जोड़ना (टेलिंग) E. दो पूरक RNA का क्षार युग्मन। सही उत्तर चुनिए:",
+"o": [
+"A, B, C only",
+"B, C, D only",
+"B, C, E only",
+"C, D, E only"
+],
+"oh": [
+"केवल A, B, C",
+"केवल B, C, D",
+"केवल B, C, E",
+"केवल C, D, E"
+],
+"e_en": "hnRNA processing in the nucleus: splicing (B), capping with methyl guanosine triphosphate at 5' (C) and polyadenylation at 3' (D). Splicing occurs before transport to cytoplasm, so A is wrong; E is not a processing step.",
+"e_hi": "hnRNA प्रसंस्करण: स्प्लाइसिंग (B), 5' कैपिंग (C), 3' पॉली-A टेलिंग (D)। परिवहन स्प्लाइसिंग के बाद, अतः A गलत।",
+"ans": [
+2
+]
+},
+{
+"n": 130,
+"sec": "Biology",
+"q_en": "What is the pattern of inheritance for polygenic trait?",
+"q_hi": "बहुजीनी लक्षण की वंशागति का प्रतिरूप क्या है?",
+"o": [
+"Mendelian inheritance pattern",
+"Non-mendelian inheritance pattern",
+"Autosomal dominant pattern",
+"X-linked recessive inheritance pattern"
+],
+"oh": [
+"मेंडेलीय वंशागति प्रतिरूप",
+"अमेंडेलीय वंशागति प्रतिरूप",
+"अलिंगसूत्री प्रभावी प्रतिरूप",
+"X-सहलग्न अप्रभावी प्रतिरूप"
+],
+"e_en": "Polygenic traits (e.g. human skin colour) are controlled by several genes with additive effect and show continuous variation — they do not follow simple Mendelian ratios ⇒ non-Mendelian inheritance.",
+"e_hi": "बहुजीनी लक्षण कई जीनों के योगात्मक प्रभाव से, सतत विविधता — सरल मेंडेलीय अनुपात नहीं ⇒ अमेंडेलीय।",
+"ans": [
+2
+]
+},
+{
+"n": 131,
+"sec": "Biology",
+"q_en": "Which one of the following enzymes contains 'Haem' as the prosthetic group?",
+"q_hi": "निम्न में से किस एंज़ाइम में 'हीम' प्रोस्थेटिक समूह होता है?",
+"o": [
+"RuBisCo",
+"Carbonic anhydrase",
+"Succinate dehydrogenase",
+"Catalase"
+],
+"oh": [
+"रूबिस्को",
+"कार्बोनिक ऐनहाइड्रेज़",
+"सक्सिनेट डिहाइड्रोजिनेज",
+"केटालेज़"
+],
+"e_en": "Peroxidase and catalase contain haem as a prosthetic group (NCERT Biomolecules). Carbonic anhydrase has Zn²⁺; succinate dehydrogenase has FAD/Fe–S; RuBisCO needs Mg²⁺.",
+"e_hi": "परॉक्सीडेज़ व केटालेज़ में हीम प्रोस्थेटिक समूह। कार्बोनिक ऐनहाइड्रेज़ में Zn²⁺।",
+"ans": [
+4
+]
+},
+{
+"n": 132,
+"sec": "Biology",
+"q_en": "Each of the following characteristics represent a Kingdom proposed by Whittaker. Arrange the following in increasing order of complexity of body organization. A. Multicellular heterotrophs with cell wall made of chitin. B. Heterotrophs with tissue/organ/organ system level of body organization. C. Prokaryotes with cell wall made of polysaccharides and amino acids. D. Eukaryotic autotrophs with tissue/organ level of body organization. E. Eukaryotes with cellular body organization. Choose the correct answer from the options given below:",
+"q_hi": "निम्न प्रत्येक लक्षण व्हिटेकर द्वारा प्रस्तावित एक जगत को दर्शाता है। इन्हें शारीरिक संगठन की जटिलता के बढ़ते क्रम में व्यवस्थित कीजिए। A. काइटिन की कोशिका भित्ति वाले बहुकोशिकीय परपोषी B. ऊतक/अंग/अंग तंत्र स्तर के परपोषी C. पॉलीसैकेराइड व ऐमीनो अम्ल की भित्ति वाले प्रोकैरियोट D. ऊतक/अंग स्तर के यूकैरियोटिक स्वपोषी E. कोशिकीय शारीरिक संगठन वाले यूकैरियोट। सही उत्तर चुनिए:",
+"o": [
+"A, C, E, B, D",
+"C, E, A, D, B",
+"A, C, E, D, B",
+"C, E, A, B, D"
+],
+"e_en": "C = Monera (cellular, prokaryotic) < E = Protista (cellular eukaryotes) < A = Fungi (multicellular/loose tissue) < D = Plantae (tissue/organ) < B = Animalia (tissue/organ/organ system). Order: C, E, A, D, B.",
+"e_hi": "मोनेरा (C) < प्रोटिस्टा (E) < कवक (A) < पादप (D) < जंतु (B)।",
+"oh": [
+"A, C, E, B, D",
+"C, E, A, D, B",
+"A, C, E, D, B",
+"C, E, A, B, D"
+],
+"ans": [
+2
+]
+},
+{
+"n": 133,
+"sec": "Biology",
+"q_en": "Who is known as the father of Ecology in India?",
+"q_hi": "भारत में पारिस्थितिकी के जनक के रूप में किसे जाना जाता है?",
+"o": [
+"S. R. Kashyap",
+"Ramdeo Misra",
+"Ram Udar",
+"Birbal Sahni"
+],
+"oh": [
+"एस. आर. कश्यप",
+"रामदेव मिश्र",
+"राम उदार",
+"बीरबल साहनी"
+],
+"e_en": "Prof. Ramdeo Misra is regarded as the father of Ecology in India (NCERT Organisms and Populations/Ecosystem). S.R. Kashyap – Indian bryology; Birbal Sahni – palaeobotany.",
+"e_hi": "प्रो. रामदेव मिश्र भारत में पारिस्थितिकी के जनक माने जाते हैं।",
+"ans": [
+2
+]
+},
+{
+"n": 134,
+"sec": "Biology",
+"q_en": "Match List I with List II. List-I: A. Alfred Hershey and Martha Chase B. Euchromatin C. Frederick Griffith D. Heterochromatin. List-II: I. Streptococcus pneumoniae II. Densely packed and dark-stained III. Loosely packed and light-stained IV. DNA as genetic material confirmation. Choose the correct answer from the options given below:",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची-I: A. अल्फ्रेड हर्शे व मार्था चेज़ B. सुगुणसूत्रिका (यूक्रोमैटिन) C. फ्रेडरिक ग्रिफ़िथ D. विषमगुणसूत्रिका (हेटरोक्रोमैटिन)। सूची-II: I. स्ट्रेप्टोकोकस न्यूमोनी II. सघन पैक व गहरी अभिरंजित III. ढीली पैक व हल्की अभिरंजित IV. DNA के आनुवंशिक पदार्थ होने की पुष्टि। सही उत्तर चुनिए:",
+"o": [
+"A-II, B-IV, C-I, D-III",
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-II, C-IV, D-I"
+],
+"e_en": "Hershey–Chase (bacteriophage experiment) – proved DNA is the genetic material (IV); euchromatin – loosely packed, light-stained, active (III); Griffith – transformation in Streptococcus pneumoniae (I); heterochromatin – densely packed, dark-stained (II).",
+"e_hi": "हर्शे-चेज़ – IV; यूक्रोमैटिन – III; ग्रिफ़िथ – I; हेटरोक्रोमैटिन – II।",
+"oh": [
+"A-II, B-IV, C-I, D-III",
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-II, C-IV, D-I"
+],
+"ans": [
+3
+]
+},
+{
+"n": 135,
+"sec": "Biology",
+"q_en": "Neoplastic characteristics of cells refer to: A. A mass of proliferating cell B. Rapid growth of cells C. Invasion and damage to the surrounding tissue D. Those confined to original location. Choose the correct answer from the options given below:",
+"q_hi": "कोशिकाओं के नियोप्लास्टिक लक्षण से तात्पर्य है: A. प्रचुरोद्भवी कोशिकाओं का पिंड B. कोशिकाओं की तीव्र वृद्धि C. आसपास के ऊतकों पर आक्रमण व क्षति D. वे जो मूल स्थान तक सीमित रहते हैं। सही उत्तर चुनिए:",
+"o": [
+"A, B only",
+"A, B, C only",
+"A, B, D only",
+"B, C, D only"
+],
+"oh": [
+"केवल A, B",
+"केवल A, B, C",
+"केवल A, B, D",
+"केवल B, C, D"
+],
+"e_en": "Malignant (neoplastic) tumours are masses of proliferating cells that grow rapidly, invade and damage surrounding tissue (and metastasise). Remaining confined to the original location is a feature of benign tumours.",
+"e_hi": "घातक (नियोप्लास्टिक) अर्बुद: प्रचुरोद्भवी कोशिका पिंड, तीव्र वृद्धि, आसपास के ऊतक पर आक्रमण। मूल स्थान तक सीमित रहना सुदम अर्बुद का लक्षण है।",
+"ans": [
+2
+]
+},
+{
+"n": 136,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: The DNA fragments extracted from gel electrophoresis can be used in construction of recombinant DNA. Statement II: Smaller size DNA fragments are observed near anode while larger fragments are found near the wells in an agarose gel. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: जेल वैद्युतकण संचलन से निकाले गए DNA खंड पुनर्योगज DNA निर्माण में प्रयुक्त हो सकते हैं। कथन II: ऐगारोज़ जेल में छोटे DNA खंड ऐनोड के पास तथा बड़े खंड कुओं (wells) के पास दिखाई देते हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Both correct. Bands cut out (elution) are purified and used to make recombinant DNA. DNA is negatively charged and moves towards the anode; smaller fragments move farther (towards anode), larger ones stay near the wells (sieving effect).",
+"e_hi": "दोनों सही। निक्षालित खंड पुनर्योगज DNA में उपयोग। DNA ऐनोड की ओर, छोटे खंड अधिक दूर, बड़े कुओं के पास।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 137,
+"sec": "Biology",
+"q_en": "Match List I with List II. List I: A. Adenosine B. Adenylic acid C. Adenine D. Alanine. List II: I. Nitrogen base II. Nucleotide III. Nucleoside IV. Amino acid. Choose the option with all correct matches.",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I: A. ऐडेनोसिन B. ऐडेनिलिक अम्ल C. ऐडेनीन D. ऐलानिन। सूची II: I. नाइट्रोजनी क्षार II. न्यूक्लियोटाइड III. न्यूक्लियोसाइड IV. ऐमीनो अम्ल। सभी सही मिलान वाला विकल्प चुनिए।",
+"o": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-IV, D-I",
+"A-III, B-II, C-I, D-IV",
+"A-II, B-III, C-I, D-IV"
+],
+"e_en": "Adenosine = adenine + ribose (nucleoside); adenylic acid (AMP) = nucleoside + phosphate (nucleotide); adenine = nitrogen base (purine); alanine = amino acid.",
+"e_hi": "ऐडेनोसिन – न्यूक्लियोसाइड; ऐडेनिलिक अम्ल – न्यूक्लियोटाइड; ऐडेनीन – क्षार; ऐलानिन – ऐमीनो अम्ल।",
+"oh": [
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-IV, D-I",
+"A-III, B-II, C-I, D-IV",
+"A-II, B-III, C-I, D-IV"
+],
+"ans": [
+3
+]
+},
+{
+"n": 138,
+"sec": "Biology",
+"q_en": "Consider the following: A. The reductive division for the human female gametogenesis starts earlier than that of the male gametogenesis. B. The gap between the first meiotic division and the second meiotic division is much shorter for males compared to females. C. The first polar body is associated with the formation of the primary oocyte. D. Luteinizing Hormone (LH) surge leads to disintegration of the endometrium and onset of menstrual bleeding. Choose the correct answer from the options given below:",
+"q_hi": "निम्न पर विचार कीजिए: A. मानव मादा युग्मकजनन में न्यूनीकरण विभाजन नर युग्मकजनन से पहले प्रारंभ होता है। B. प्रथम व द्वितीय अर्धसूत्री विभाजन के बीच का अंतराल नर में मादा की तुलना में बहुत कम है। C. प्रथम ध्रुवीय काय प्राथमिक अंडक के निर्माण से संबंधित है। D. LH उछाल से गर्भाशय अंतःस्तर का विघटन तथा आर्तव स्राव प्रारंभ होता है। सही उत्तर चुनिए:",
+"o": [
+"A and B are true",
+"A and C are true",
+"B and D are true",
+"B and C are true"
+],
+"oh": [
+"A तथा B सत्य हैं",
+"A तथा C सत्य हैं",
+"B तथा D सत्य हैं",
+"B तथा C सत्य हैं"
+],
+"e_en": "A true: oogenesis begins in the foetus (primary oocytes enter meiosis-I before birth), spermatogenesis meiosis begins at puberty. B true: in males meiosis II follows meiosis I quickly; in females meiosis I completes at ovulation and meiosis II only after sperm entry. C false: the first polar body forms when the primary oocyte divides into the secondary oocyte. D false: LH surge causes ovulation; menstruation is due to fall in progesterone.",
+"e_hi": "A सत्य (अंडजनन भ्रूणावस्था में प्रारंभ)। B सत्य। C असत्य (प्रथम ध्रुवीय काय द्वितीयक अंडक बनते समय)। D असत्य (LH उछाल ⇒ अंडोत्सर्ग)।",
+"ans": [
+1
+]
+},
+{
+"n": 139,
+"sec": "Biology",
+"q_en": "All living members of the class Cyclostomata are:",
+"q_hi": "वर्ग साइक्लोस्टोमेटा के सभी जीवित सदस्य हैं:",
+"o": [
+"Free living",
+"Endoparasite",
+"Symbiotic",
+"Ectoparasite"
+],
+"oh": [
+"स्वतंत्रजीवी",
+"अंतःपरजीवी",
+"सहजीवी",
+"बाह्यपरजीवी"
+],
+"e_en": "NCERT: all living members of Cyclostomata (lampreys, hagfishes) are ectoparasites on some fishes.",
+"e_hi": "NCERT: साइक्लोस्टोमेटा (लैम्प्रे, हैगफ़िश) के सभी जीवित सदस्य कुछ मछलियों पर बाह्यपरजीवी हैं।",
+"ans": [
+4
+]
+},
+{
+"n": 140,
+"sec": "Biology",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): The primary function of the Golgi apparatus is to package the materials made by the endoplasmic reticulum and deliver it to intracellular targets and outside the cell. Reason (R): Vesicles containing materials made by the endoplasmic reticulum fuse with the cis face of the Golgi apparatus, and they are modified and released from the trans face of the Golgi apparatus. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: अभिकथन (A): गॉल्जी उपकरण का मुख्य कार्य अंतर्द्रव्यी जालिका द्वारा बनाए पदार्थों को पैक करके कोशिका के भीतरी लक्ष्यों तथा बाहर पहुँचाना है। कारण (R): ER द्वारा बने पदार्थों वाले पुटिका गॉल्जी के सिस फलक से संलयित होते हैं तथा रूपांतरित होकर ट्रांस फलक से मुक्त होते हैं। सही उत्तर चुनिए:",
+"e_en": "Both true and R explains A: materials from ER reach the cis (forming) face, are modified in the cisternae and leave from the trans (maturing) face as vesicles destined for intracellular targets or secretion.",
+"e_hi": "दोनों सत्य तथा R, A की सही व्याख्या: ER से पदार्थ सिस फलक पर आते, रूपांतरित होकर ट्रांस फलक से पुटिकाओं में निकलते हैं।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 141,
+"sec": "Biology",
+"q_en": "Match List I with List II. List I: A. Scutellum B. Non-albuminous seed C. Epiblast D. Perisperm. List II: I. Persistent nucellus II. Cotyledon of Monocot seed III. Groundnut IV. Rudimentary cotyledon. Choose the option with all correct matches.",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I: A. स्कुटेलम B. अभ्रूणपोषी बीज C. एपिब्लास्ट D. परिभ्रूणपोष। सूची II: I. स्थायी बीजांडकाय II. एकबीजपत्री बीज का बीजपत्र III. मूँगफली IV. अवशेषी बीजपत्र। सभी सही मिलान वाला विकल्प चुनिए।",
+"o": [
+"A-II, B-III, C-IV, D-I",
+"A-IV, B-III, C-II, D-I",
+"A-IV, B-III, C-I, D-II",
+"A-II, B-IV, C-III, D-I"
+],
+"e_en": "Scutellum – the single cotyledon of monocot (grass) embryo (II); non-albuminous seed – groundnut, pea (III); epiblast – rudimentary second cotyledon in some grasses (IV); perisperm – persistent nucellus (black pepper, beet) (I).",
+"e_hi": "स्कुटेलम – एकबीजपत्री बीजपत्र; अभ्रूणपोषी – मूँगफली; एपिब्लास्ट – अवशेषी बीजपत्र; परिभ्रूणपोष – स्थायी बीजांडकाय।",
+"oh": [
+"A-II, B-III, C-IV, D-I",
+"A-IV, B-III, C-II, D-I",
+"A-IV, B-III, C-I, D-II",
+"A-II, B-IV, C-III, D-I"
+],
+"ans": [
+1
+]
+},
+{
+"n": 142,
+"sec": "Biology",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): All vertebrates are chordates but all chordates are not vertebrate. Reason (R): The members of subphylum vertebrata possess notochord during the embryonic period, the notochord is replaced by a cartilaginous or bony vertebral column in adults. In the light of the above statements, choose the correct answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: अभिकथन (A): सभी कशेरुकी रज्जुकी हैं पर सभी रज्जुकी कशेरुकी नहीं। कारण (R): उपसंघ वर्टिब्रेटा के सदस्यों में भ्रूणावस्था में पृष्ठरज्जु होता है जो वयस्क में उपास्थिल या अस्थिल कशेरुक दंड से प्रतिस्थापित हो जाता है। सही उत्तर चुनिए:",
+"e_en": "Both true and R explains A (NCERT Animal Kingdom): vertebrates have a notochord in the embryo (so they are chordates), which is replaced by a vertebral column — protochordates keep the notochord and never form a vertebral column.",
+"e_hi": "दोनों सत्य तथा R, A की सही व्याख्या (NCERT)।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 143,
+"sec": "Biology",
+"q_en": "Identify the statement that is NOT correct.",
+"q_hi": "असत्य कथन को पहचानिए।",
+"o": [
+"Each antibody has two light and two heavy chains.",
+"The heavy and light chains are held together by disulfide bonds.",
+"Antigen binding site is located at C-terminal region of antibody molecules.",
+"Constant region of heavy and light chains are located at C-terminus of antibody molecules."
+],
+"oh": [
+"प्रत्येक प्रतिरक्षी में दो हल्की व दो भारी श्रृंखलाएँ होती हैं।",
+"भारी व हल्की श्रृंखलाएँ डाइसल्फ़ाइड आबंधों से जुड़ी होती हैं।",
+"प्रतिजन बंधन स्थल प्रतिरक्षी अणु के C-अंतस्थ क्षेत्र में होता है।",
+"भारी व हल्की श्रृंखलाओं के स्थिर क्षेत्र C-अंतस्थ पर होते हैं।"
+],
+"e_en": "The antigen-binding sites are in the variable regions at the N-terminal (amino) ends of the heavy and light chains, not at the C-terminus. The constant regions lie towards the C-terminus.",
+"e_hi": "प्रतिजन बंधन स्थल परिवर्ती क्षेत्र में N-अंतस्थ सिरे पर होता है, C-अंतस्थ पर नहीं। स्थिर क्षेत्र C-अंतस्थ की ओर।",
+"ans": [
+3
+]
+},
+{
+"n": 144,
+"sec": "Biology",
+"q_en": "Silencing of specific mRNA is possible via RNAi because of",
+"q_hi": "RNAi द्वारा विशिष्ट mRNA का निःशब्दन किसके कारण संभव है?",
+"o": [
+"Complementary dsRNA",
+"Inhibitory ssRNA",
+"Complementary tRNA",
+"Non-complementary ssRNA"
+],
+"oh": [
+"पूरक dsRNA",
+"निरोधी ssRNA",
+"पूरक tRNA",
+"अपूरक ssRNA"
+],
+"e_en": "RNAi involves silencing of a specific mRNA by a complementary double-stranded RNA molecule that binds to and prevents translation of the mRNA (NCERT, e.g. nematode-resistant tobacco).",
+"e_hi": "RNAi में पूरक द्विरज्जुकी RNA विशिष्ट mRNA से जुड़कर उसके स्थानांतरण को रोकता है।",
+"ans": [
+1
+]
+},
+{
+"n": 145,
+"sec": "Biology",
+"q_en": "Genes R and Y follow independent assortment. If RRYY produce round yellow seeds and rryy produce wrinkled green seeds, what will be the phenotypic ratio of the F2 generation?",
+"q_hi": "जीन R तथा Y स्वतंत्र अपव्यूहन का पालन करते हैं। यदि RRYY गोल पीले तथा rryy झुर्रीदार हरे बीज देते हैं, तो F2 पीढ़ी का लक्षणप्ररूपी अनुपात क्या होगा?",
+"o": [
+"Phenotypic ratio – 1 : 2 : 1",
+"Phenotypic ratio – 3 : 1",
+"Phenotypic ratio – 9 : 3 : 3 : 1",
+"Phenotypic ratio – 9 : 7"
+],
+"oh": [
+"लक्षणप्ररूपी अनुपात – 1 : 2 : 1",
+"लक्षणप्ररूपी अनुपात – 3 : 1",
+"लक्षणप्ररूपी अनुपात – 9 : 3 : 3 : 1",
+"लक्षणप्ररूपी अनुपात – 9 : 7"
+],
+"e_en": "Mendel's dihybrid cross RrYy × RrYy: 9 round yellow : 3 round green : 3 wrinkled yellow : 1 wrinkled green.",
+"e_hi": "द्विसंकर संकरण: 9 गोल पीले : 3 गोल हरे : 3 झुर्रीदार पीले : 1 झुर्रीदार हरा।",
+"ans": [
+3
+]
+},
+{
+"n": 146,
+"sec": "Biology",
+"q_en": "Histones are enriched with",
+"q_hi": "हिस्टोन किससे समृद्ध होते हैं?",
+"o": [
+"Lysine & Arginine",
+"Leucine & Lysine",
+"Phenylalanine & Leucine",
+"Phenylalanine & Arginine"
+],
+"oh": [
+"लाइसिन तथा आर्जिनिन",
+"ल्यूसिन तथा लाइसिन",
+"फ़ेनिलऐलानिन तथा ल्यूसिन",
+"फ़ेनिलऐलानिन तथा आर्जिनिन"
+],
+"e_en": "Histones are positively charged, basic proteins rich in the basic amino acid residues lysine and arginine, which bind the negatively charged DNA.",
+"e_hi": "हिस्टोन धनावेशित क्षारीय प्रोटीन हैं — लाइसिन व आर्जिनिन से समृद्ध।",
+"ans": [
+1
+]
+},
+{
+"n": 147,
+"sec": "Biology",
+"q_en": "The first menstruation is called:",
+"q_hi": "प्रथम ऋतुस्राव कहलाता है:",
+"o": [
+"Menopause",
+"Menarche",
+"Diapause",
+"Ovulation"
+],
+"oh": [
+"रजोनिवृत्ति",
+"रजोदर्शन",
+"डायापॉज़",
+"अंडोत्सर्ग"
+],
+"e_en": "The first menstruation at puberty is called menarche; cessation of menstruation (~50 years) is menopause.",
+"e_hi": "यौवनारंभ पर प्रथम ऋतुस्राव रजोदर्शन (मेनार्की) कहलाता है।",
+"ans": [
+2
+]
+},
+{
+"n": 148,
+"sec": "Biology",
+"q_en": "Match List-I with List-II. List-I: A. Heart B. Kidney C. Gastro-intestinal tract D. Adrenal Cortex. List-II: I. Erythropoietin II. Aldosterone III. Atrial natriuretic factor IV. Secretin. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. हृदय B. वृक्क C. जठरांत्र मार्ग D. अधिवृक्क वल्कुट। सूची-II: I. एरिथ्रोपोइटिन II. ऐल्डोस्टेरॉन III. एट्रियल नेट्रियूरेटिक कारक IV. सेक्रेटिन। सही उत्तर चुनिए:",
+"o": [
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-III, C-II, D-I",
+"A-I, B-III, C-IV, D-II",
+"A-III, B-I, C-IV, D-II"
+],
+"e_en": "Heart (atrial wall) – ANF; kidney (JG cells) – erythropoietin; GI tract – secretin (also gastrin, CCK, GIP); adrenal cortex – aldosterone.",
+"e_hi": "हृदय – ANF; वृक्क – एरिथ्रोपोइटिन; जठरांत्र – सेक्रेटिन; अधिवृक्क वल्कुट – ऐल्डोस्टेरॉन।",
+"oh": [
+"A-II, B-I, C-III, D-IV",
+"A-IV, B-III, C-II, D-I",
+"A-I, B-III, C-IV, D-II",
+"A-III, B-I, C-IV, D-II"
+],
+"ans": [
+4
+]
+},
+{
+"n": 149,
+"sec": "Biology",
+"q_en": "The protein portion of an enzyme is called:",
+"q_hi": "एंज़ाइम का प्रोटीन भाग कहलाता है:",
+"o": [
+"Cofactor",
+"Coenzyme",
+"Apoenzyme",
+"Prosthetic group"
+],
+"oh": [
+"सहकारक",
+"सहएंज़ाइम",
+"ऐपोएंज़ाइम",
+"प्रोस्थेटिक समूह"
+],
+"e_en": "Holoenzyme = apoenzyme (protein part) + cofactor (non-protein: prosthetic group, coenzyme or metal ion).",
+"e_hi": "होलोएंज़ाइम = ऐपोएंज़ाइम (प्रोटीन भाग) + सहकारक (अप्रोटीन)।",
+"ans": [
+3
+]
+},
+{
+"n": 150,
+"sec": "Biology",
+"q_en": "Which of the following is the unit of productivity of an Ecosystem?",
+"q_hi": "पारितंत्र की उत्पादकता का मात्रक कौन-सा है?",
+"o": [
+"g m⁻²",
+"kcal m⁻²",
+"kcal m⁻³",
+"(kcal m⁻²) yr⁻¹"
+],
+"e_en": "Productivity is a rate: biomass or energy produced per unit area per unit time — g m⁻² yr⁻¹ or (kcal m⁻²) yr⁻¹. g m⁻² or kcal m⁻² alone express standing crop/energy, not productivity.",
+"e_hi": "उत्पादकता एक दर है — प्रति इकाई क्षेत्र प्रति इकाई समय: (kcal m⁻²) yr⁻¹।",
+"oh": [
+"g m⁻²",
+"kcal m⁻²",
+"kcal m⁻³",
+"(kcal m⁻²) yr⁻¹"
+],
+"ans": [
+4
+]
+},
+{
+"n": 151,
+"sec": "Biology",
+"q_en": "Sweet potato and potato represent a certain type of evolution. Select the correct combination of terms to explain the evolution.",
+"q_hi": "शकरकंद तथा आलू एक प्रकार के विकास को दर्शाते हैं। इस विकास को समझाने हेतु शब्दों का सही संयोजन चुनिए।",
+"o": [
+"Analogy, convergent",
+"Homology, divergent",
+"Homology, convergent",
+"Analogy, divergent"
+],
+"oh": [
+"समरूपता, अभिसारी",
+"समजातता, अपसारी",
+"समजातता, अभिसारी",
+"समरूपता, अपसारी"
+],
+"e_en": "Sweet potato (modified root) and potato (modified stem) perform the same function (food storage) but have different origins ⇒ analogous organs, a result of convergent evolution (NCERT Evolution).",
+"e_hi": "शकरकंद (रूपांतरित जड़) व आलू (रूपांतरित तना) — समान कार्य, भिन्न उत्पत्ति ⇒ समरूप अंग, अभिसारी विकास।",
+"ans": [
+1
+]
+},
+{
+"n": 152,
+"sec": "Biology",
+"fig": [
+26,
+1350,
+2060,
+2130,
+2960
+],
+"q_en": "With the help of given pedigree, find out the probability for the birth of a child having no disease and being a carrier (has the disease mutation in one allele of the gene) in F₃ generation. (In F₂, a carrier female marries an affected male.)",
+"q_hi": "दिए गए वंशावली चार्ट की सहायता से F₃ पीढ़ी में ऐसे बच्चे के जन्म की प्रायिकता ज्ञात कीजिए जिसमें रोग न हो पर वह वाहक हो (जीन के एक युग्मविकल्पी में रोग उत्परिवर्तन)। (F₂ में एक वाहक स्त्री का विवाह एक रोगी पुरुष से होता है।)",
+"o": [
+"1/4",
+"1/2",
+"1/8",
+"Zero"
+],
+"oh": [
+"1/4",
+"1/2",
+"1/8",
+"शून्य"
+],
+"e_en": "Only females are carriers and affected females appear ⇒ X-linked recessive. Cross XᴬXᵃ (carrier) × XᵃY (affected): XᴬXᵃ (carrier, normal) 1/4, XᵃXᵃ (affected) 1/4, XᴬY (normal) 1/4, XᵃY (affected) 1/4. Probability of an unaffected carrier child = 1/4.",
+"e_hi": "X-सहलग्न अप्रभावी। XᴬXᵃ × XᵃY: XᴬXᵃ (वाहक, स्वस्थ) 1/4, XᵃXᵃ 1/4, XᴬY 1/4, XᵃY 1/4 ⇒ 1/4।",
+"ans": [
+1
+]
+},
+{
+"n": 153,
+"sec": "Biology",
+"o": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is NOT the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"q_en": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R). Assertion (A): Cells of the tapetum possess dense cytoplasm and generally have more than one nucleus. Reason (R): Presence of more than one nucleus in the tapetum increases the efficiency of nourishing the developing microspore mother cells. In light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: अभिकथन (A): टेपीटम की कोशिकाओं में सघन कोशिकाद्रव्य होता है तथा सामान्यतः एक से अधिक केंद्रक होते हैं। कारण (R): टेपीटम में एक से अधिक केंद्रक विकासशील लघुबीजाणु मातृ कोशिकाओं के पोषण की दक्षता बढ़ाते हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Both true and R explains A (NCERT): the tapetum nourishes the developing pollen; its dense cytoplasm and multinucleate cells (polyploidy) increase metabolic/nourishing efficiency.",
+"e_hi": "दोनों सत्य तथा R, A की सही व्याख्या: टेपीटम विकासशील परागकणों का पोषण करता है; बहुकेंद्रकता पोषण दक्षता बढ़ाती है।",
+"oh": [
+"A तथा R दोनों सत्य हैं तथा R, A की सही व्याख्या है",
+"A तथा R दोनों सत्य हैं पर R, A की सही व्याख्या नहीं है",
+"A सत्य है पर R असत्य है",
+"A असत्य है पर R सत्य है"
+],
+"ans": [
+1
+]
+},
+{
+"n": 154,
+"sec": "Biology",
+"q_en": "How many meiotic and mitotic divisions need to occur for the development of a mature female gametophyte from the megaspore mother cell in an angiosperm plant?",
+"q_hi": "आवृतबीजी पौधे में गुरुबीजाणु मातृ कोशिका से परिपक्व मादा युग्मकोद्भिद के विकास हेतु कितने अर्धसूत्री तथा समसूत्री विभाजन आवश्यक हैं?",
+"o": [
+"2 Meiosis and 3 Mitosis",
+"1 Meiosis and 2 Mitosis",
+"1 Meiosis and 3 Mitosis",
+"No Meiosis and 2 Mitosis"
+],
+"oh": [
+"2 अर्धसूत्रण तथा 3 समसूत्रण",
+"1 अर्धसूत्रण तथा 2 समसूत्रण",
+"1 अर्धसूत्रण तथा 3 समसूत्रण",
+"कोई अर्धसूत्रण नहीं तथा 2 समसूत्रण"
+],
+"e_en": "MMC undergoes one meiosis → 4 megaspores (1 functional). The functional megaspore nucleus divides mitotically three times (free nuclear) → 8-nucleate embryo sac. So 1 meiosis + 3 mitoses.",
+"e_hi": "MMC में 1 अर्धसूत्रण → क्रियाशील गुरुबीजाणु में 3 समसूत्री विभाजन → 8 केंद्रकीय भ्रूणकोष।",
+"ans": [
+3
+]
+},
+{
+"n": 155,
+"sec": "Biology",
+"q_en": "Which of the following is an example of a zygomorphic flower?",
+"q_hi": "निम्न में से कौन एकव्यास सममित (zygomorphic) पुष्प का उदाहरण है?",
+"o": [
+"Petunia",
+"Datura",
+"Pea",
+"Chilli"
+],
+"oh": [
+"पिटूनिया",
+"धतूरा",
+"मटर",
+"मिर्च"
+],
+"e_en": "Zygomorphic flowers can be divided into two similar halves only in one vertical plane — e.g. pea, gulmohur, bean, Cassia. Datura, chilli, mustard are actinomorphic (Petunia is also treated as actinomorphic in NCERT Solanaceae).",
+"e_hi": "एकव्यास सममित: मटर, गुलमोहर, सेम। धतूरा, मिर्च त्रिज्यासममित।",
+"ans": [
+3
+]
+},
+{
+"n": 156,
+"sec": "Biology",
+"q_en": "After maturation, in primary lymphoid organs, the lymphocytes migrate for interaction with antigens to secondary lymphoid organ(s)/tissue(s) like: A. thymus B. bone marrow C. spleen D. lymph nodes E. Peyer's patches. Choose the correct answer from the options given below:",
+"q_hi": "प्राथमिक लसीकाभ अंगों में परिपक्वन के बाद लसीकाणु प्रतिजनों से अन्योन्यक्रिया हेतु द्वितीयक लसीकाभ अंगों/ऊतकों में प्रवास करते हैं, जैसे: A. थाइमस B. अस्थि मज्जा C. प्लीहा D. लसीका पर्व E. पेयर पैच। सही उत्तर चुनिए:",
+"o": [
+"B, C, D only",
+"A, B, C only",
+"E, A, B only",
+"C, D, E only"
+],
+"oh": [
+"केवल B, C, D",
+"केवल A, B, C",
+"केवल E, A, B",
+"केवल C, D, E"
+],
+"e_en": "Primary lymphoid organs: bone marrow and thymus. Secondary lymphoid organs: spleen, lymph nodes, tonsils, Peyer's patches, appendix (MALT). Answer: C, D, E.",
+"e_hi": "प्राथमिक: अस्थि मज्जा, थाइमस। द्वितीयक: प्लीहा, लसीका पर्व, पेयर पैच, टॉन्सिल।",
+"ans": [
+4
+]
+},
+{
+"n": 157,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: Fig fruit is a non-vegetarian fruit as it has enclosed fig wasps in it. Statement II: Fig wasp and fig tree exhibit mutual relationship as fig wasp completes its life cycle in fig fruit and fig fruit gets pollinated by fig wasp. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: अंजीर एक मांसाहारी फल है क्योंकि इसमें अंजीर ततैया बंद रहते हैं। कथन II: अंजीर ततैया तथा अंजीर वृक्ष सहोपकारी संबंध दर्शाते हैं क्योंकि ततैया अपना जीवन चक्र अंजीर फल में पूरा करता है तथा अंजीर फल ततैया द्वारा परागित होता है। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Official NTA final key: (2) both statements incorrect. Statement I is wrong — a fig is a plant structure (syconium), not 'non-vegetarian'. For Statement II, NCERT describes the wasp pollinating the fig inflorescence while searching for egg-laying sites, and the fig provides developing seeds to nourish the wasp larvae — it is the inflorescence (not the fruit) that is pollinated, which is why NTA treated the statement as worded as incorrect.",
+"e_hi": "NTA अंतिम कुंजी: (2) दोनों कथन गलत। अंजीर पादप संरचना है, 'मांसाहारी' नहीं। NCERT के अनुसार ततैया अंडे देने के स्थान की खोज में अंजीर के पुष्पक्रम को परागित करता है — फल नहीं, पुष्पक्रम परागित होता है; अतः लिखित रूप में कथन II भी गलत माना गया।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+2
+]
+},
+{
+"n": 158,
+"sec": "Biology",
+"q_en": "What is the main function of the spindle fibers during mitosis?",
+"q_hi": "समसूत्रण के दौरान तर्कु तंतुओं का मुख्य कार्य क्या है?",
+"o": [
+"To separate the chromosomes",
+"To synthesize new DNA",
+"To repair damaged DNA",
+"To regulate cell growth"
+],
+"oh": [
+"गुणसूत्रों को पृथक करना",
+"नया DNA संश्लेषित करना",
+"क्षतिग्रस्त DNA की मरम्मत",
+"कोशिका वृद्धि का नियमन"
+],
+"e_en": "Spindle fibres attach to kinetochores and pull the sister chromatids to opposite poles during anaphase, separating the chromosomes.",
+"e_hi": "तर्कु तंतु काइनेटोकोर से जुड़कर पश्चावस्था में अर्धगुणसूत्रों को विपरीत ध्रुवों पर खींचते हैं।",
+"ans": [
+1
+]
+},
+{
+"n": 159,
+"sec": "Biology",
+"q_en": "Which one of the following is the characteristic feature of gymnosperms?",
+"q_hi": "निम्न में से कौन-सा अनावृतबीजियों का विशिष्ट लक्षण है?",
+"o": [
+"Seeds are enclosed in fruits.",
+"Seeds are naked.",
+"Seeds are absent.",
+"Gymnosperms have flowers for reproduction."
+],
+"oh": [
+"बीज फलों में बंद होते हैं।",
+"बीज नग्न होते हैं।",
+"बीज अनुपस्थित होते हैं।",
+"अनावृतबीजियों में जनन हेतु पुष्प होते हैं।"
+],
+"e_en": "Gymnosperms (gymnos = naked) have ovules not enclosed by an ovary wall, so seeds remain naked; there are no flowers or fruits.",
+"e_hi": "अनावृतबीजी: बीजांड अंडाशय भित्ति से ढके नहीं ⇒ नग्न बीज; पुष्प व फल नहीं।",
+"ans": [
+2
+]
+},
+{
+"n": 160,
+"sec": "Biology",
+"q_en": "Consider the following statements regarding function of adrenal medullary hormones: A. It causes pupilary constriction B. It is a hyperglycemic hormone C. It causes piloerection D. It increases strength of heart contraction. Choose the correct answer from the options given below:",
+"q_hi": "अधिवृक्क मध्यांश हॉर्मोनों के कार्य संबंधी निम्न कथनों पर विचार कीजिए: A. यह पुतली संकुचन करता है B. यह अतिग्लाइसीमिक हॉर्मोन है C. यह रोमहर्षण करता है D. यह हृदय संकुचन की शक्ति बढ़ाता है। सही उत्तर चुनिए:",
+"o": [
+"C and D Only",
+"B, C and D Only",
+"A, C and D Only",
+"D Only"
+],
+"oh": [
+"केवल C तथा D",
+"केवल B, C तथा D",
+"केवल A, C तथा D",
+"केवल D"
+],
+"e_en": "Adrenaline/noradrenaline ('fight or flight'): pupil dilation (not constriction), piloerection, sweating, increased heart rate and strength of contraction, and breakdown of glycogen ⇒ raised blood glucose (hyperglycaemic). Answer: B, C, D.",
+"e_hi": "एड्रीनेलिन: पुतली विस्फारण (संकुचन नहीं), रोमहर्षण, हृदय संकुचन शक्ति वृद्धि, ग्लाइकोजन विघटन ⇒ अतिग्लाइसीमिक। उत्तर B, C, D।",
+"ans": [
+2
+]
+},
+{
+"n": 161,
+"sec": "Biology",
+"q_en": "Why can't insulin be given orally to diabetic patients?",
+"q_hi": "मधुमेह रोगियों को इंसुलिन मुख से क्यों नहीं दिया जा सकता?",
+"o": [
+"Human body will elicit strong immune response",
+"It will be digested in Gastro-Intestinal (GI) tract",
+"Because of structural variation",
+"Its bioavailability will be increased"
+],
+"oh": [
+"मानव शरीर प्रबल प्रतिरक्षा अनुक्रिया देगा",
+"यह जठरांत्र मार्ग में पच जाएगा",
+"संरचनात्मक भिन्नता के कारण",
+"इसकी जैवउपलब्धता बढ़ जाएगी"
+],
+"e_en": "Insulin is a polypeptide hormone; taken orally it would be digested by proteolytic enzymes (pepsin, trypsin) in the GI tract, so it is injected.",
+"e_hi": "इंसुलिन पॉलिपेप्टाइड है — मुख से लेने पर जठरांत्र मार्ग के प्रोटीएज़ इसे पचा देंगे।",
+"ans": [
+2
+]
+},
+{
+"n": 162,
+"sec": "Biology",
+"q_en": "Match List I with List II. List I: A. Pteridophyte B. Bryophyte C. Angiosperm D. Gymnosperm. List II: I. Salvia II. Ginkgo III. Polytrichum IV. Salvinia. Choose the option with all correct matches.",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I: A. टेरिडोफाइट B. ब्रायोफाइट C. आवृतबीजी D. अनावृतबीजी। सूची II: I. साल्विया II. जिंकगो III. पॉलीट्राइकम IV. साल्विनिया। सभी सही मिलान वाला विकल्प चुनिए।",
+"o": [
+"A-III, B-IV, C-II, D-I",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-IV, C-I, D-II",
+"A-IV, B-III, C-II, D-I"
+],
+"e_en": "Salvinia – water fern (pteridophyte); Polytrichum – moss (bryophyte); Salvia – flowering plant (angiosperm); Ginkgo – gymnosperm. ⇒ A-IV, B-III, C-I, D-II.",
+"e_hi": "साल्विनिया – टेरिडोफाइट; पॉलीट्राइकम – ब्रायोफाइट; साल्विया – आवृतबीजी; जिंकगो – अनावृतबीजी।",
+"oh": [
+"A-III, B-IV, C-II, D-I",
+"A-IV, B-III, C-I, D-II",
+"A-III, B-IV, C-I, D-II",
+"A-IV, B-III, C-II, D-I"
+],
+"ans": [
+2
+]
+},
+{
+"n": 163,
+"sec": "Biology",
+"q_en": "Who proposed that the genetic code for amino acids should be made up of three nucleotides?",
+"q_hi": "किसने प्रस्तावित किया कि ऐमीनो अम्लों का आनुवंशिक कूट तीन न्यूक्लियोटाइडों से बना होना चाहिए?",
+"o": [
+"George Gamow",
+"Francis Crick",
+"Jacque Monod",
+"Franklin Stahl"
+],
+"oh": [
+"जॉर्ज गैमो",
+"फ्रांसिस क्रिक",
+"जैक मोनोड",
+"फ्रैंकलिन स्टाल"
+],
+"e_en": "Physicist George Gamow argued that to code 20 amino acids with 4 bases the code must be a triplet (4³ = 64 combinations) (NCERT).",
+"e_hi": "भौतिकविद् जॉर्ज गैमो: 4 क्षारों से 20 ऐमीनो अम्लों हेतु त्रिक कूट (4³ = 64) आवश्यक।",
+"ans": [
+1
+]
+},
+{
+"n": 164,
+"sec": "Biology",
+"q_en": "Match List I with List II. List I: A. The Evil Quartet B. Ex situ conservation C. Lantana camara D. Dodo. List II: I. Cryopreservation II. Alien species invasion III. Causes of biodiversity losses IV. Extinction. Choose the option with all correct matches.",
+"q_hi": "सूची I का सूची II से मिलान कीजिए। सूची I: A. दुष्ट चौकड़ी (Evil Quartet) B. बाह्य-स्थाने संरक्षण C. लैंटाना कमारा D. डोडो। सूची II: I. निम्नताप परिरक्षण II. विदेशी जाति आक्रमण III. जैव विविधता ह्रास के कारण IV. विलोपन। सभी सही मिलान वाला विकल्प चुनिए।",
+"o": [
+"A-III, B-II, C-I, D-IV",
+"A-III, B-I, C-II, D-IV",
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-IV, D-I"
+],
+"e_en": "Evil quartet – four causes of biodiversity loss (III); ex-situ – cryopreservation of gametes (I); Lantana camara – invasive alien weed (II); Dodo – extinct bird of Mauritius (IV).",
+"e_hi": "दुष्ट चौकड़ी – ह्रास के कारण; बाह्य-स्थाने – निम्नताप परिरक्षण; लैंटाना – विदेशी आक्रामक; डोडो – विलुप्त।",
+"oh": [
+"A-III, B-II, C-I, D-IV",
+"A-III, B-I, C-II, D-IV",
+"A-III, B-IV, C-II, D-I",
+"A-III, B-II, C-IV, D-I"
+],
+"ans": [
+2
+]
+},
+{
+"n": 165,
+"sec": "Biology",
+"q_en": "Which of the following hormones released from the pituitary is actually synthesized in the hypothalamus?",
+"q_hi": "पीयूष ग्रंथि से मुक्त होने वाला कौन-सा हॉर्मोन वास्तव में हाइपोथैलेमस में संश्लेषित होता है?",
+"o": [
+"Luteinizing hormone (LH)",
+"Anti-diuretic hormone (ADH)",
+"Follicle-stimulating hormone (FSH)",
+"Adrenocorticotrophic hormone (ACTH)"
+],
+"oh": [
+"ल्यूटिनाइज़िंग हॉर्मोन (LH)",
+"प्रतिमूत्रल हॉर्मोन (ADH)",
+"पुटक उद्दीपक हॉर्मोन (FSH)",
+"ऐड्रिनोकॉर्टिकोट्रॉपिक हॉर्मोन (ACTH)"
+],
+"e_en": "ADH (vasopressin) and oxytocin are synthesised by hypothalamic neurons and transported along axons to the neurohypophysis (posterior pituitary), from where they are released. LH, FSH and ACTH are made in the anterior pituitary.",
+"e_hi": "ADH व ऑक्सीटोसिन हाइपोथैलेमस में बनकर पश्च पीयूष से मुक्त होते हैं। LH, FSH, ACTH अग्र पीयूष में बनते हैं।",
+"ans": [
+2
+]
+},
+{
+"n": 166,
+"sec": "Biology",
+"q_en": "Role of the water vascular system in Echinoderms is: A. Respiration and Locomotion B. Excretion and Locomotion C. Capture and transport of food D. Digestion and Respiration E. Digestion and Excretion. Choose the correct answer from the options given below:",
+"q_hi": "इकाइनोडर्म्स में जल संवहन तंत्र की भूमिका है: A. श्वसन व चलन B. उत्सर्जन व चलन C. भोजन पकड़ना व परिवहन D. पाचन व श्वसन E. पाचन व उत्सर्जन। सही उत्तर चुनिए:",
+"o": [
+"A and B Only",
+"A and C Only",
+"B and C Only",
+"B, D and E Only"
+],
+"oh": [
+"केवल A तथा B",
+"केवल A तथा C",
+"केवल B तथा C",
+"केवल B, D तथा E"
+],
+"e_en": "NCERT: the water vascular system of echinoderms helps in locomotion, capture and transport of food and respiration. Excretory system is absent. Answer: A and C.",
+"e_hi": "NCERT: जल संवहन तंत्र – चलन, भोजन पकड़ना व परिवहन, श्वसन। उत्तर A तथा C।",
+"ans": [
+2
+]
+},
+{
+"n": 167,
+"sec": "Biology",
+"q_en": "Which of the following type of immunity is present at the time of birth and is a non-specific type of defence in the human body?",
+"q_hi": "निम्न में से किस प्रकार की प्रतिरक्षा जन्म के समय उपस्थित होती है तथा मानव शरीर में अविशिष्ट प्रकार की रक्षा है?",
+"o": [
+"Acquired Immunity",
+"Innate Immunity",
+"Cell-mediated Immunity",
+"Humoral Immunity"
+],
+"oh": [
+"उपार्जित प्रतिरक्षा",
+"सहज प्रतिरक्षा",
+"कोशिका-मध्यित प्रतिरक्षा",
+"तरल प्रतिरक्षा"
+],
+"e_en": "Innate immunity is non-specific and present from birth (physical, physiological, cellular and cytokine barriers). Acquired immunity is pathogen-specific with memory.",
+"e_hi": "सहज प्रतिरक्षा अविशिष्ट तथा जन्म से उपस्थित; उपार्जित प्रतिरक्षा विशिष्ट व स्मृतियुक्त।",
+"ans": [
+2
+]
+},
+{
+"n": 168,
+"sec": "Biology",
+"q_en": "In bryophytes, the gemmae help in which one of the following?",
+"q_hi": "ब्रायोफाइट्स में जेमा किसमें सहायता करते हैं?",
+"o": [
+"Sexual reproduction",
+"Asexual reproduction",
+"Nutrient absorption",
+"Gaseous exchange"
+],
+"oh": [
+"लैंगिक जनन",
+"अलैंगिक जनन",
+"पोषक अवशोषण",
+"गैसीय विनिमय"
+],
+"e_en": "Gemmae are green, multicellular asexual buds formed in gemma cups on the thallus of liverworts (Marchantia); they detach and grow into new individuals — asexual reproduction.",
+"e_hi": "जेमा हरी, बहुकोशिकीय अलैंगिक कलिकाएँ हैं (मार्केन्शिया) — अलैंगिक जनन।",
+"ans": [
+2
+]
+},
+{
+"n": 169,
+"sec": "Biology",
+"q_en": "In frog, the Renal portal system is a special venous connection that acts to link:",
+"q_hi": "मेंढक में वृक्क निवाहिका तंत्र एक विशेष शिरा संयोजन है जो किसे जोड़ता है:",
+"o": [
+"Liver and intestine",
+"Liver and kidney",
+"Kidney and intestine",
+"Kidney and lower part of body"
+],
+"oh": [
+"यकृत तथा आंत्र",
+"यकृत तथा वृक्क",
+"वृक्क तथा आंत्र",
+"वृक्क तथा शरीर का निचला भाग"
+],
+"e_en": "NCERT: hepatic portal system links liver and intestine; renal portal system links the kidney and the lower parts of the body.",
+"e_hi": "यकृत निवाहिका – यकृत व आंत्र; वृक्क निवाहिका – वृक्क व शरीर का निचला भाग।",
+"ans": [
+4
+]
+},
+{
+"n": 170,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "Given below are two statements: Statement I: In ecosystem, there is unidirectional flow of energy of sun from producers to consumers. Statement II: Ecosystems are exempted from 2nd law of thermodynamics. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीचे दो कथन दिए गए हैं: कथन I: पारितंत्र में सूर्य की ऊर्जा का प्रवाह उत्पादकों से उपभोक्ताओं की ओर एकदिशीय होता है। कथन II: पारितंत्र ऊष्मागतिकी के द्वितीय नियम से मुक्त हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "Statement I correct. Statement II incorrect: ecosystems are NOT exempt from the second law; they need a constant energy supply to synthesise molecules and counter the universal tendency towards disorder (NCERT).",
+"e_hi": "कथन I सही। कथन II गलत: पारितंत्र द्वितीय नियम से मुक्त नहीं; अव्यवस्था रोकने हेतु निरंतर ऊर्जा आपूर्ति चाहिए।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+3
+]
+},
+{
+"n": 171,
+"sec": "Biology",
+"q_en": "Which of the following statements about RuBisCO is true?",
+"q_hi": "RuBisCO के बारे में कौन-सा कथन सत्य है?",
+"o": [
+"It is active only in the dark.",
+"It has higher affinity for oxygen than carbon dioxide.",
+"It is an enzyme involved in the photolysis of water.",
+"It catalyzes the carboxylation of RuBP."
+],
+"oh": [
+"यह केवल अँधेरे में सक्रिय है।",
+"इसकी ऑक्सीजन के लिए बंधुता CO₂ से अधिक है।",
+"यह जल के प्रकाश-अपघटन का एंज़ाइम है।",
+"यह RuBP के कार्बोक्सिलीकरण को उत्प्रेरित करता है।"
+],
+"e_en": "RuBisCO (ribulose bisphosphate carboxylase-oxygenase) catalyses carboxylation of RuBP in the Calvin cycle; it is light-activated, has higher affinity for CO₂ than O₂, and has no role in photolysis of water.",
+"e_hi": "RuBisCO कैल्विन चक्र में RuBP का कार्बोक्सिलीकरण करता है; CO₂ के प्रति अधिक बंधुता।",
+"ans": [
+4
+]
+},
+{
+"n": 172,
+"sec": "Biology",
+"q_en": "Which of the following enzyme(s) are NOT essential for gene cloning? A. Restriction enzymes B. DNA ligase C. DNA mutase D. DNA recombinase E. DNA polymerase. Choose the correct answer from the options given below:",
+"q_hi": "जीन क्लोनिंग हेतु कौन-से एंज़ाइम आवश्यक नहीं हैं? A. प्रतिबंधन एंज़ाइम B. DNA लाइगेज़ C. DNA म्यूटेज़ D. DNA रीकॉम्बिनेज़ E. DNA पॉलिमरेज़। सही उत्तर चुनिए:",
+"o": [
+"C and D only",
+"A and B only",
+"D and E only",
+"B and C only"
+],
+"oh": [
+"केवल C तथा D",
+"केवल A तथा B",
+"केवल D तथा E",
+"केवल B तथा C"
+],
+"e_en": "Gene cloning needs restriction enzymes (cutting), DNA ligase (joining) and DNA polymerase (PCR/amplification). DNA mutase and DNA recombinase are not essential tools.",
+"e_hi": "आवश्यक: प्रतिबंधन एंज़ाइम, लाइगेज़, पॉलिमरेज़। DNA म्यूटेज़ व रीकॉम्बिनेज़ आवश्यक नहीं।",
+"ans": [
+1
+]
+},
+{
+"n": 173,
+"sec": "Biology",
+"q_en": "Read the following statements on plant growth and development. A. Parthenocarpy can be induced by auxins. B. Plant growth regulators can be involved in promotion as well as inhibition of growth. C. Dedifferentiation is a pre-requisite for re-differentiation. D. Abscisic acid is a plant growth promoter. E. Apical dominance promotes the growth of lateral buds. Choose the option with all correct statements.",
+"q_hi": "पादप वृद्धि एवं परिवर्धन संबंधी निम्न कथन पढ़िए। A. ऑक्सिन से अनिषेकफलन प्रेरित किया जा सकता है। B. पादप वृद्धि नियामक वृद्धि के संवर्धन व निरोध दोनों में शामिल हो सकते हैं। C. विभेदन-विलोपन पुनर्विभेदन की पूर्वापेक्षा है। D. ऐब्सिसिक अम्ल वृद्धि संवर्धक है। E. शीर्ष प्रभाविता पार्श्व कलिकाओं की वृद्धि बढ़ाती है। सभी सही कथनों वाला विकल्प चुनिए।",
+"o": [
+"A, B, C only",
+"A, C, E only",
+"A, D, E only",
+"B, D, E only"
+],
+"oh": [
+"केवल A, B, C",
+"केवल A, C, E",
+"केवल A, D, E",
+"केवल B, D, E"
+],
+"e_en": "A true (auxins induce parthenocarpy, e.g. tomato). B true (PGRs are promoters or inhibitors). C true (dedifferentiated cells redifferentiate). D false – ABA is a growth inhibitor. E false – apical dominance suppresses lateral buds.",
+"e_hi": "A, B, C सत्य। D गलत (ABA निरोधक), E गलत (शीर्ष प्रभाविता पार्श्व कलिकाओं को दबाती है)।",
+"ans": [
+1
+]
+},
+{
+"n": 174,
+"sec": "Biology",
+"q_en": "Which factor is important for termination of transcription?",
+"q_hi": "अनुलेखन की समाप्ति हेतु कौन-सा कारक महत्त्वपूर्ण है?",
+"o": [
+"α (alpha)",
+"σ (sigma)",
+"ρ (rho)",
+"γ (gamma)"
+],
+"e_en": "In bacteria, RNA polymerase associates with σ factor for initiation and with ρ (rho) factor for termination of transcription.",
+"e_hi": "प्रारंभन हेतु σ कारक तथा समाप्ति हेतु ρ (रो) कारक।",
+"oh": [
+"α (alpha)",
+"σ (sigma)",
+"ρ (rho)",
+"γ (gamma)"
+],
+"ans": [
+3
+]
+},
+{
+"n": 175,
+"sec": "Biology",
+"q_en": "Frogs respire in water by skin and buccal cavity and on land by skin, buccal cavity and lungs. Choose the correct answer from the following:",
+"q_hi": "मेंढक जल में त्वचा तथा मुख गुहा द्वारा और स्थल पर त्वचा, मुख गुहा तथा फेफड़ों द्वारा श्वसन करते हैं। सही उत्तर चुनिए:",
+"o": [
+"The statement is true for water but false for land",
+"The statement is true for both the environment",
+"The statement is false for water but true for land",
+"The statement is false for both the environment"
+],
+"oh": [
+"कथन जल के लिए सत्य पर स्थल के लिए असत्य",
+"कथन दोनों पर्यावरणों के लिए सत्य",
+"कथन जल के लिए असत्य पर स्थल के लिए सत्य",
+"कथन दोनों के लिए असत्य"
+],
+"e_en": "NCERT: in water, the frog respires through the skin only (cutaneous respiration); on land, the buccal cavity, skin and lungs act as respiratory organs. So the statement is false for water but true for land.",
+"e_hi": "NCERT: जल में केवल त्वचा से श्वसन; स्थल पर मुख गुहा, त्वचा व फेफड़े। अतः जल हेतु असत्य, स्थल हेतु सत्य।",
+"ans": [
+3
+]
+},
+{
+"n": 176,
+"sec": "Biology",
+"q_en": "Twins are born to a family that lives next door to you. The twins are a boy and a girl. Which of the following must be true?",
+"q_hi": "आपके पड़ोस में रहने वाले परिवार में जुड़वाँ बच्चे पैदा होते हैं — एक लड़का तथा एक लड़की। निम्न में से क्या अवश्य सत्य होगा?",
+"o": [
+"They are monozygotic twins.",
+"They are fraternal twins.",
+"They were conceived through in vitro fertilization.",
+"They have 75% identical genetic content."
+],
+"oh": [
+"वे एकयुग्मनजी जुड़वाँ हैं।",
+"वे भ्रातृ (द्वियुग्मनजी) जुड़वाँ हैं।",
+"वे IVF से गर्भधारित हुए।",
+"उनकी 75% आनुवंशिक सामग्री समान है।"
+],
+"e_en": "Monozygotic twins come from one zygote and are always of the same sex. A boy–girl pair must come from two separately fertilised eggs ⇒ fraternal (dizygotic) twins; they share on average ~50% genes, like siblings.",
+"e_hi": "एकयुग्मनजी जुड़वाँ सदा समान लिंग के। लड़का-लड़की ⇒ दो अलग निषेचित अंडों से ⇒ भ्रातृ जुड़वाँ।",
+"ans": [
+2
+]
+},
+{
+"n": 177,
+"sec": "Biology",
+"q_en": "Which of the following microbes is NOT involved in the preparation of household products? A. Aspergillus niger B. Lactobacillus C. Trichoderma polysporum D. Saccharomyces cerevisiae E. Propionibacterium sharmanii. Choose the correct answer from the options given below:",
+"q_hi": "निम्न में से कौन-से सूक्ष्मजीव घरेलू उत्पादों के निर्माण में शामिल नहीं हैं? A. ऐस्पर्जिलस नाइजर B. लैक्टोबैसिलस C. ट्राइकोडर्मा पॉलीस्पोरम D. सैकरोमाइसीज़ सेरेविसी E. प्रोपियोनीबैक्टीरियम शारमैनी। सही उत्तर चुनिए:",
+"o": [
+"A and B only",
+"A and C only",
+"C and D only",
+"C and E only"
+],
+"oh": [
+"केवल A तथा B",
+"केवल A तथा C",
+"केवल C तथा D",
+"केवल C तथा E"
+],
+"e_en": "Household products: Lactobacillus (curd), Saccharomyces (bread, idli), Propionibacterium sharmanii (Swiss cheese holes). Aspergillus niger (citric acid) and Trichoderma polysporum (cyclosporin A) are used in industrial products, not household ones.",
+"e_hi": "घरेलू: लैक्टोबैसिलस (दही), सैकरोमाइसीज़ (ब्रेड), प्रोपियोनीबैक्टीरियम (स्विस चीज़)। ऐस्पर्जिलस (सिट्रिक अम्ल) व ट्राइकोडर्मा (साइक्लोस्पोरिन) औद्योगिक।",
+"ans": [
+2
+]
+},
+{
+"n": 178,
+"sec": "Biology",
+"q_en": "Match List-I with List-II. List-I: A. Progesterone B. Relaxin C. Melanocyte stimulating hormone D. Catecholamines. List-II: I. Pars intermedia II. Ovary III. Adrenal Medulla IV. Corpus luteum. Choose the correct answer from the options given below:",
+"q_hi": "सूची-I का सूची-II से मिलान कीजिए। सूची-I: A. प्रोजेस्टेरॉन B. रिलैक्सिन C. मेलानोसाइट उद्दीपक हॉर्मोन D. कैटेकोलेमीन। सूची-II: I. पार्स इंटरमीडिया II. अंडाशय III. अधिवृक्क मध्यांश IV. पीतपिंड। सही उत्तर चुनिए:",
+"o": [
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-II, C-III, D-I",
+"A-II, B-IV, C-I, D-III",
+"A-III, B-II, C-IV, D-I"
+],
+"e_en": "Progesterone – corpus luteum; relaxin – ovary (NCERT: ovary secretes relaxin in later pregnancy); MSH – pars intermedia; catecholamines – adrenal medulla.",
+"e_hi": "प्रोजेस्टेरॉन – पीतपिंड; रिलैक्सिन – अंडाशय; MSH – पार्स इंटरमीडिया; कैटेकोलेमीन – अधिवृक्क मध्यांश।",
+"oh": [
+"A-IV, B-II, C-I, D-III",
+"A-IV, B-II, C-III, D-I",
+"A-II, B-IV, C-I, D-III",
+"A-III, B-II, C-IV, D-I"
+],
+"ans": [
+1
+]
+},
+{
+"n": 179,
+"sec": "Biology",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"q_en": "The blue and white selectable markers have been developed which differentiate recombinant colonies from non-recombinant colonies on the basis of their ability to produce colour in the presence of a chromogenic substrate. Given below are two statements about this method: Statement I: The blue coloured colonies have DNA insert in the plasmid and they are identified as recombinant colonies. Statement II: The colonies without blue colour have DNA insert in the plasmid and are identified as recombinant colonies. In the light of the above statements, choose the most appropriate answer from the options given below:",
+"q_hi": "नीले-सफ़ेद चयनयोग्य चिह्नक विकसित किए गए हैं जो वर्णजनक क्रियाधार की उपस्थिति में रंग उत्पन्न करने की क्षमता के आधार पर पुनर्योगज को अपुनर्योगज कॉलोनियों से अलग करते हैं। कथन I: नीली कॉलोनियों के प्लाज़्मिड में DNA निवेश होता है तथा वे पुनर्योगज मानी जाती हैं। कथन II: बिना नीले रंग वाली कॉलोनियों के प्लाज़्मिड में DNA निवेश होता है तथा वे पुनर्योगज मानी जाती हैं। सबसे उपयुक्त उत्तर चुनिए:",
+"e_en": "An insert in the lacZ (β-galactosidase) gene inactivates it, so recombinant colonies cannot cleave the chromogenic substrate and stay colourless (white). Blue colonies have no insert. Statement I incorrect, Statement II correct.",
+"e_hi": "lacZ में निवेश ⇒ एंज़ाइम निष्क्रिय ⇒ पुनर्योगज रंगहीन (सफ़ेद)। नीली कॉलोनियों में निवेश नहीं। कथन I गलत, II सही।",
+"oh": [
+"कथन I तथा कथन II दोनों सही हैं",
+"कथन I तथा कथन II दोनों गलत हैं",
+"कथन I सही है पर कथन II गलत है",
+"कथन I गलत है पर कथन II सही है"
+],
+"ans": [
+4
+]
+},
+{
+"n": 180,
+"sec": "Biology",
+"q_en": "Which one of the following equations represents the Verhulst-Pearl Logistic Growth of population?",
+"q_hi": "निम्न में से कौन-सा समीकरण जनसंख्या की वरहुल्स्ट-पर्ल लॉजिस्टिक वृद्धि को दर्शाता है?",
+"o": [
+"dN/dt = r(K − N)/K",
+"dN/dt = rN(K − N)/K",
+"dN/dt = rN(N − K)/N",
+"dN/dt = N(r − K)/K"
+],
+"e_en": "Logistic growth: dN/dt = rN[(K − N)/K], where r = intrinsic rate of natural increase and K = carrying capacity. Growth slows as N approaches K (sigmoid curve).",
+"e_hi": "लॉजिस्टिक वृद्धि: dN/dt = rN[(K − N)/K]; K = वहन क्षमता, r = प्राकृतिक वृद्धि की स्वाभाविक दर।",
+"oh": [
+"dN/dt = r(K − N)/K",
+"dN/dt = rN(K − N)/K",
+"dN/dt = rN(N − K)/N",
+"dN/dt = N(r − K)/K"
+],
+"ans": [
+2
+]
+}
+]
